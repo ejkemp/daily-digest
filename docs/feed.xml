@@ -2,13 +2,71 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-11-28T11:30:07.264497+00:00</updated>
+  <updated>2026-11-30T11:30:15.533091+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-30</id>
+    <title>Daily Digest — Monday, November 30, 2026</title>
+    <updated>2026-11-30T07:00:00-05:00</updated>
+    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;Topics in the news&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election"&gt;The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_final"&gt;In association football, the Court of Arbitration for Sport restores Senegal as the winner of the 2025 Africa Cup of Nations final, overturning the Confederation of African Football 's decision to declare Morocco as the winner of the tournament.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia reinstates Jensen Huang as CEO after a scandal in which he was allegedly targeted by a Chinese spy and had extramarital affairs.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/BepiColombo"&gt;The joint ESA – JAXA mission BepiColombo enters orbit around Mercury.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did you know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dudley_Laufman"&gt;... that the gravesite of dance caller Dudley Laufman (video shown) was marked by a bouquet of timothy grass ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pool_frog"&gt;... that England's native pool frog population died out because it was treated as non-native?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mich%C3%A8le_Barzach"&gt;... that French gynaecologist Michèle Barzach was recognised for her "political courage in the face of AIDS" as health minister?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kol_Yisrael_in_Arabic"&gt;... that an Israeli radio station played the song "Marhabtayn Marhabtayn" to tell an Iraqi pilot that his defection to Israel with a MiG-21 was a go?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Shubhalakshmi_Panse"&gt;... that Shubhalakshmi Panse switched her studies from embryology to banking and became the first woman to head one of India's public-sector banks ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kingston_Mill_Historic_District"&gt;... that an 18th-century owner of a historic property in New Jersey was named "Barefoot" after the man who broke his grandfather out of prison?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/John_Garris_(tenor)"&gt;... that tenor John Garris was murdered while on tour with the Metropolitan Opera?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Cat_Concerto"&gt;... that The Cat Concerto, featuring Tom and Jerry, was involved in a plagiarism dispute with the Bugs Bunny cartoon Rhapsody Rabbit ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Xin_Xin_(giant_panda)"&gt;... that Xin Xin is the only giant panda in Latin America?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On this day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Zanj_Rebellion"&gt;883 – Abu al-'Abbas celebrated the Abbasid victory over the Zanj Rebellion with a parade in Baghdad.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Sinop"&gt;1853 – Russian warships led by Pavel Nakhimov destroyed an Ottoman fleet of frigates at the Battle of Sinop, prompting France and the United Kingdom to enter the Crimean War.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Alan_Turing"&gt;1936 – English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Republicanism_in_Barbados"&gt;2021 – Barbados, a Commonwealth realm for 55 years since gaining independence on this day in 1966, became a republic, with Sandra Mason taking office as the inaugural President of Barbados.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"&gt;Why I can't sell you a €1 email inbox&lt;/a&gt; (868 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bannedfromgoogle.com/"&gt;Banned from Google?&lt;/a&gt; (621 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/complex_maths/status/2126864616538165581"&gt;Google account banned due to Gemini usage?&lt;/a&gt; (582 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/AndrewCurran_/status/2127127873802911864"&gt;Anthropic has made a major breakthrough in theoretical cryptanalysis&lt;/a&gt; (469 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bencane.com/posts/2026-11-25-failover-often/"&gt;If you want failover to work well, use it often&lt;/a&gt; (434 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"&gt;Claude and I found a dwarf planet candidate&lt;/a&gt; (389 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"&gt;Your family should have a shared two-factor authentication code&lt;/a&gt; (381 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"&gt;Comments on Anthropic's Strategy&lt;/a&gt; (142 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"&gt;the great consensual cuckolding&lt;/a&gt; (100 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"&gt;Opioid Withdrawal Is a Heartless Bitch&lt;/a&gt; (56 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=can-america-grow-its-way-out-of-debt"&gt;Can America grow its way out of debt?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=mike-love-rip"&gt;Mike Love, RIP&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=first-blood-drawn"&gt;First blood drawn&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-30.html"/>
+    <published>2026-11-30T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-11-28</id>
     <title>Daily Digest — Saturday, November 28, 2026</title>
@@ -1744,68 +1802,5 @@
 &lt;/ul&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-10-30.html"/>
     <published>2026-10-30T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-10-29</id>
-    <title>Daily Digest — Thursday, October 29, 2026</title>
-    <updated>2026-10-29T07:00:00-05:00</updated>
-    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Toledo_train_collision"&gt;At least 68 people are killed in a collision between two high-speed trains in Toledo province, Spain.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Brazilian_general_election"&gt;Luiz Inácio Lula da Silva is re-elected President of Brazil.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"&gt;In the Serbian parliamentary election, the Student List wins a majority of seats, defeating former president Aleksandar Vučić and his Serbian Progressive Party.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Karak_church_shooting"&gt;In Jordan, a mass shooting at a church leaves nine people dead.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Tibet_earthquake"&gt;At least 16 people are killed in a magnitude 7.0 earthquake in northern Tibet.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did You Know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/William_Hartnell"&gt;... that William Hartnell never knew his father, despite claiming in interviews that he was the son of a soldier, stockbroker, or dairy farmer?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Crud_(radioactive_waste)"&gt;... that, contrary to popular belief, " crud " does not stand for "Chalk River unidentified deposits"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Women%27s_football_in_North_Korea"&gt;... that North Korean women's football teams have won three Asian Cups, three U20 World Cups and four U17 World Cups, despite the country's international isolation?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Maudy_Koesnaedi"&gt;... that Maudy Koesnaedi avoided press inquiries by saying her husband was pregnant?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Concerns_and_controversies_at_the_46th_Chess_Olympiad"&gt;... that Israel forfeited their sixth-round matches at the 46th Chess Olympiad due to the observance of Yom Kippur by their players ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Miguel_de_Jes%C3%BAs_Ch%C3%A1zaro_Basa%C3%B1ez"&gt;... that Mexican botanist Miguel de Jesús Cházaro Basañez, who described 11 species of Agave, died while reading a book on plants?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Physint"&gt;... that Hideo Kojima decided to produce Physint due to fans constantly asking him about making a new Metal Gear game, while dealing with illness and surgery during the COVID-19 pandemic?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Adelio_Paucara"&gt;... that Adelio Paucara taught mathematics at rural schools before joining the Red Ponchos, a radical Aymara force that confronted the Bolivian military?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Furry_fandom"&gt;... that members of the furry fandom are overrepresented in the IT industry?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On This Day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1831_Bristol_riots"&gt;1831 – Rioting broke out in Bristol, England, after the Second Reform Bill failed during its passage through Parliament, causing 250 casualties and £300,000 of damage.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nanbu_clan"&gt;1868 – The Nanbu clan of Honshu surrendered to Japanese imperial forces during the Boshin War.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kafr_Qasim_massacre"&gt;1956 – Suez Crisis : The Israel Border Police massacred 48 Arab citizens in Kafr Qasim, among them women and children who were returning from work.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/951_Gaspra"&gt;1991 – Galileo became the first spacecraft to visit an asteroid when it made a flyby of Gaspra.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://nullpt.rs/fingerprinting-bioweapons"&gt;Why is this fingerprinting script creating bioweapons?&lt;/a&gt; — After crawling 10,000 sites for canvas fingerprinting, the author found a script with alarming function names (e.g. ricin dosage calculators), likely anti-LLM obfuscation meant to trip model safeguards, which some models refused to deobfuscate. (&lt;a href="https://news.ycombinator.com/item?id=50276998"&gt;discussion&lt;/a&gt;, 1256 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wired.com/story/ice-is-running-one-of-the-largest-anti-left-surveillance-operations-in-us-history/"&gt;Evidence of a spying operation by ICE against left-wing social movements&lt;/a&gt; — Discovery in the "Minnesota 15" prosecution reveals a large HSI surveillance effort (undercover agents, drones, Patriot Act tools) that defense attorneys compare to COINTELPRO. (&lt;a href="https://news.ycombinator.com/item?id=50272749"&gt;discussion&lt;/a&gt;, 1139 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://emudhra.we-have-a-problem.com/apple.html"&gt;Apple's git still trusts the compromised eMudhra certificates&lt;/a&gt; — Developer tools shipped with macOS (git, curl, python3) still trust compromised eMudhra certificates days after Apple was notified, enabling HTTPS interception, and macOS 27.2 reverted users' manual workarounds. (&lt;a href="https://news.ycombinator.com/item?id=50271640"&gt;discussion&lt;/a&gt;, 1136 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"&gt;Gemini 4 Carbon&lt;/a&gt; — Google announces its new frontier model with state-of-the-art cybersecurity and long-horizon agentic capabilities, initially available only to a subset of cyber defenders. (&lt;a href="https://news.ycombinator.com/item?id=50276792"&gt;discussion&lt;/a&gt;, 938 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.apple.com/macbook-pro/proled-xdr-display/"&gt;MacBook Pro with PROLED XDR Display and Touch&lt;/a&gt; — Apple unveils MacBook Pros with a tandem OLED touchscreen, Dynamic Island, and M5 Pro/Max chips, available November 6th. (&lt;a href="https://news.ycombinator.com/item?id=50276940"&gt;discussion&lt;/a&gt;, 578 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.technologyreview.com/2026/10/20/1145399/emacs-turns-50/"&gt;Emacs Turns 50&lt;/a&gt; — A history of EMACS from its TECO roots at MIT's AI Lab in 1976 and its role in the rise of the free software movement. (&lt;a href="https://news.ycombinator.com/item?id=50273171"&gt;discussion&lt;/a&gt;, 486 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://divagr.com/blog/qwenputer"&gt;Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5&lt;/a&gt; — A modified Qwen 3.5 4B has a RISC-V CPU compiled into its weights, using Gated DeltaNet layers as exact RAM, running code entirely within forward passes. (&lt;a href="https://news.ycombinator.com/item?id=50282838"&gt;discussion&lt;/a&gt;, 482 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://carmelitegothic.com/cnc-stone-carving/"&gt;CNC Stone Carving&lt;/a&gt; — Carmelite monks explain how they use 5-axis CNC stone-cutting machines to carve intricate Gothic church details in days rather than months. (&lt;a href="https://news.ycombinator.com/item?id=50274409"&gt;discussion&lt;/a&gt;, 474 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://data.stackexchange.com/stackoverflow/query/1926661#graph?t=1"&gt;StackOverflow now gets fewer than 1000 questions a month&lt;/a&gt; — A data query graph suggests StackOverflow's monthly question volume has collapsed to under a thousand. (&lt;a href="https://news.ycombinator.com/item?id=50282454"&gt;discussion&lt;/a&gt;, 467 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://religionnews.com/2026/10/26/in-a-first-a-humanist-granted-a-religious-exemption-from-using-ai/"&gt;Kentucky man becomes the first humanist granted religious exemption from AI&lt;/a&gt; — Per the title, a Kentucky humanist has been granted a religious exemption from using AI, a first. (&lt;a href="https://news.ycombinator.com/item?id=50273396"&gt;discussion&lt;/a&gt;, 460 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce"&gt;Claude Code regularly sends each background agent's transcript to its model&lt;/a&gt; — A write-up claims Claude Code spends roughly 15–20% of tokens on periodic 3–5 word status summaries for background agents, with a Bun preload workaround to disable them. (&lt;a href="https://news.ycombinator.com/item?id=50284255"&gt;discussion&lt;/a&gt;, 387 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/fSaxGFMysTTeKxoMF/you-can-now-grok-on-lesswrong"&gt;You can now "@Grok" on LessWrong&lt;/a&gt; by Ruby — LessWrong adds an experimental feature letting users with 50+ karma tag an LLM (Grok, Claude, etc.) in comments, with full run details visible and outputs collapsed by default. (125 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/F3P5BSjNeAazKB7wm/reconceptualize-things-as-your-top-affordances"&gt;Reconceptualize things as your top affordances&lt;/a&gt; by KatjaGrace — Recasting problems into actions that come naturally to you (for the author, blogging and throwing parties) can make hard tasks much easier. (66 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/dp3D39ztWDWFAN6nu/three-villages-in-a-trenchcoat-post-i"&gt;Three Villages in a Trenchcoat, Post I&lt;/a&gt; by DaystarEld — A therapist argues the rationality/EA community is village-like but lacks the infrastructure and monoculture of real villages, causing friction around dual roles and boundaries. (62 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/dbdz6zb6qjaq6yHKs/anthropic-files-its-s-1"&gt;Anthropic Files Its S-1&lt;/a&gt; by Zvi — A close reading of Anthropic's S-1 covering finances, governance, slowed Q3 growth, compute commitments, and how little existential risk is emphasized. (59 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/6ro3dngDGaLJaumYb/some-thoughts-on-graft-and-follow-up-work"&gt;Some thoughts on GRAFT and follow-up work&lt;/a&gt; by shawnghu — Notes on the GRAFT gradient-routing paper, its relation to scalable oversight, inoculation prompting and recontextualization, plus suggested follow-up research. (51 karma)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/10/ai-hacking-risks.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-hacking-risks"&gt;AI hacking risks&lt;/a&gt; — Tyler Cowen argues that even if AI-driven math breakthroughs threatened cryptography, layered defenses, staged advances, and market adjustments would likely prevent total insecurity.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/10/inequality-in-equal-land.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=inequality-in-equal-land"&gt;Inequality in Equal Land&lt;/a&gt; — Alex Tabarrok highlights Adam Nash's thought experiment showing that in a perfectly equal society, wealth would still be highly unequal by age due to compounding.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/10/how-is-ai-shaping-economic-research.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=how-is-ai-shaping-economic-research"&gt;How is AI shaping economic research?&lt;/a&gt; — Tyler Cowen shares a paper finding AI narrows research productivity gaps for those without research assistants but widens the gap between senior and junior researchers.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/10/errors-in-the-research-of-emmanuel-saez-and-gabriel-zucman.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=errors-in-the-research-of-emmanuel-saez-and-gabriel-zucman"&gt;Errors in the research of Emmanuel Saez and Gabriel Zucman&lt;/a&gt; — Tyler Cowen points to an AI-driven audit of 138 papers that found 2,035 problems, 147 serious enough to change a headline number, and calls for a radical reevaluation of the work.&lt;/li&gt;
-&lt;/ul&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-10-29.html"/>
-    <published>2026-10-29T07:00:00-05:00</published>
   </entry>
 </feed>
