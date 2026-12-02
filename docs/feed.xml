@@ -2,13 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-01T11:30:10.591850+00:00</updated>
+  <updated>2026-12-02T11:30:32.880224+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-02</id>
+    <title>Daily Digest — Wednesday, December 2, 2026</title>
+    <updated>2026-12-02T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;British actor Michael Caine dies at the age of 93.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Warren_Buffett"&gt;American investor and philanthropist Warren Buffett dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"&gt;In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Woman_of_Peiting"&gt;... that a woman found in a bog six centuries after her death was still wearing knee-high leather boots ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Gateway_(sculpture)"&gt;... that one critic of Gateway said it created a "sense of decay" in Dún Laoghaire ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clarence_Brown_(scholar)"&gt;... that the American literary scholar Clarence Brown spent a year in the Soviet Union during the Cold War interviewing the widow of a dissident poet for a book?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Odyssia"&gt;... that an adaptation of the Odyssey established the tradition of Latin epic literature ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Aleksandra_Izmailovich"&gt;... that Aleksandra Izmailovich described her deportation to Siberia as a "triumphal procession"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Carman_Theatre"&gt;... that the Carman Theatre, a silent-film cinema in Philadelphia, was for decades a roller-skating rink, and is currently being transformed into a health center?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dima_Zhilkin"&gt;... that ice hockey player Dima Zhilkin said that he was "super proud" of having 100 penalty minutes in a season?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Caccothryptus_arakawae"&gt;... that a species of beetle was named after manga artist Hiromu Arakawa ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Juanita_More"&gt;... that Juanita More has celebrated her 33rd birthday for 24 years?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Swedish_Freedom_of_the_Press_Act"&gt;1766 – The Swedish Freedom of the Press Act, the world's first law supporting the freedom of the press and freedom of information, took effect.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Landing_of_the_Granma"&gt;1956 – Cuban Revolution : With Fidel Castro, Che Guevara and 80 other members of the 26th of July Movement on board, the yacht Granma reached the shores of Cuba.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Foundation_of_the_United_Arab_Emirates"&gt;1971 – The union and independence of the United Arab Emirates was formally proclaimed at Union House in Dubai, with Sheikh Zayed Al Nahyan taking office as the inaugural president.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"&gt;2016 – A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"&gt;Warren Buffett has died&lt;/a&gt; — CNBC reports the Berkshire Hathaway investor and philanthropist died Tuesday at 96, after a roughly 20% compounded annual return over six decades and a pledge to give away 99% of his fortune. (&lt;a href="https://news.ycombinator.com/item?id=50722317"&gt;discussion&lt;/a&gt;, 1895 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.aboutamazon.com/amazon-ergo"&gt;Amazon Ergo: A fast, cost-effective open-weights model&lt;/a&gt; — Amazon's announcement showcases one-prompt demos (a chess game, black-hole ray tracing, a Fourier-series drawing tool, a physics lab simulation, a rate-limiting library) with benchmark comparisons against other open-weights models. (&lt;a href="https://news.ycombinator.com/item?id=50718402"&gt;discussion&lt;/a&gt;, 1523 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://adventofcode.com/2026"&gt;Advent of Code 2026&lt;/a&gt; — The annual December programming-puzzle event is back for 2026. (&lt;a href="https://news.ycombinator.com/item?id=50714945"&gt;discussion&lt;/a&gt;, 753 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"&gt;Michael Caine has died&lt;/a&gt; — Deadline reports the two-time Oscar winner died at home in London at 93, after a career of about 160 films from Zulu and Alfie to The Italian Job. (&lt;a href="https://news.ycombinator.com/item?id=50717648"&gt;discussion&lt;/a&gt;, 698 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.argmin.net/p/cryptopocalypse"&gt;Cryptopocalypse&lt;/a&gt; — A skeptical post argues that rumors of AI labs cracking RSA were irresponsible fearmongering, since the actual released result was a "galactic" quasipolynomial-time quantum algorithm for one proposed post-quantum scheme. (&lt;a href="https://news.ycombinator.com/item?id=50716305"&gt;discussion&lt;/a&gt;, 639 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://astral.sh/blog/ty-1.0"&gt;Ty 1.0: Fast Python type checker and language server&lt;/a&gt; — Astral releases 1.0 of its Rust-based type checker, claiming it is faster than Pyrefly and Zuban, has far fewer conformance-suite errors than at Beta, and is now OpenAI's default with a median 24x speedup. (&lt;a href="https://news.ycombinator.com/item?id=50717444"&gt;discussion&lt;/a&gt;, 611 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"&gt;Anthropic suspended us in the busiest week of the year&lt;/a&gt; — An AI support-agent startup says its Claude Opus 5.5 access was suspended after a distillation flag on its eval test traffic, with no reply for a week, though fallbacks to other models kept customers unaffected. (&lt;a href="https://news.ycombinator.com/item?id=50716345"&gt;discussion&lt;/a&gt;, 476 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"&gt;Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad&lt;/a&gt; — A researcher found 19 decoy apps that switched into fake Meta Ads Manager logins after approval to steal Facebook sessions; Apple has since removed them, but the review gap remains. (&lt;a href="https://news.ycombinator.com/item?id=50714812"&gt;discussion&lt;/a&gt;, 415 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache"&gt;Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses&lt;/a&gt; — Coding-agent traffic analysis finds 23.1% of Claude spend went to rebuilding expired caches versus 9.3% for GPT, driven mainly by pauses between 5 and 30 minutes. (&lt;a href="https://news.ycombinator.com/item?id=50717029"&gt;discussion&lt;/a&gt;, 407 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hugo0.com/micromorts"&gt;Micromorts – visualizing your chances of dying doing everyday activities&lt;/a&gt; — An interactive page ranks 177 risks in micromorts (one-in-a-million death chances), each computed from quoted primary sources with uncertainty ranges. (&lt;a href="https://news.ycombinator.com/item?id=50715275"&gt;discussion&lt;/a&gt;, 374 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/8PowKanhziqxrXoC7/the-hitching-of-stars"&gt;The Hitching of Stars&lt;/a&gt; by David Africa — Argues that AI safety is bottlenecked on senior research talent and describes the author's plan to become a great researcher by emulating admired archetypes while exploring. (89 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard"&gt;Preventing AI research sabotage will be very hard&lt;/a&gt; by keshavs — Contends that current techniques are not good enough to catch AI models that sabotage automated safety research, and argues more researchers should work on mitigations. (82 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/LDm4hBpAPDPqefbpT/spook-heuristics"&gt;Spook Heuristics&lt;/a&gt; by Eric Raymond — Summarizes intelligence-analyst doctrine for rationalists: track where each source fails (including its lies), and weigh capabilities over guesses about intentions. (54 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought"&gt;Distributed AI training is less scary than I thought&lt;/a&gt; by dan.parshall — Argues that even tiny 16-chip training "islands" draw enough power (about 25 kW) to be detectable through power-grid measurements, which helps compute verification. (53 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/C495rJsAbP4stW78d/metastable-transport-a-toy-model-of-exploitation-1"&gt;Metastable transport, a toy model of exploitation&lt;/a&gt; by TsviBT — Models exploitation as a series of small nudges, each leaving the victim in a locally stable state, that move someone toward something they would have refused outright. (53 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-is-about-to-expose-you"&gt;AI is about to expose you&lt;/a&gt; — Tyler Cowen's Free Press column argues that how people use AI reveals their character, whether laziness, curiosity or a desire to prove others wrong.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=who-benefits-from-remote-work"&gt;Who Benefits from Remote Work?&lt;/a&gt; — An NBER working paper finds remote work's productivity benefits are larger for startups than established firms, via easier hiring and equity compensation.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-further-misadventures-of-cliff-booth.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-further-misadventures-of-cliff-booth"&gt;The Further Misadventures of Cliff Booth&lt;/a&gt; — Alex Tabarrok reviews the Tarantino-written, Fincher-directed sequel to Once Upon a Time… in Hollywood as an enjoyable, smoother ride than the original, with a charismatic Brad Pitt.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=michael-caine-rip"&gt;Michael Caine, RIP&lt;/a&gt; — A brief tribute calling Sleuth (1972) a wonderful movie among his many others.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-02.html"/>
+    <published>2026-12-02T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-01</id>
     <title>Daily Digest — Tuesday, December 1, 2026</title>
@@ -1760,57 +1823,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-01.html"/>
     <published>2026-11-01T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-10-31</id>
-    <title>Daily Digest — Saturday, October 31, 2026</title>
-    <updated>2026-10-31T07:00:00-05:00</updated>
-    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Patrick_Stewart"&gt;British actor Patrick Stewart dies at the age of 86.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_World_Series"&gt;In baseball, the Milwaukee Brewers defeat the Tampa Bay Rays to win the World Series.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Toledo_train_collision"&gt;At least 69 people are killed in a collision between two high-speed trains in Toledo province, Spain.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Brazilian_general_election"&gt;Luiz Inácio Lula da Silva is re-elected President of Brazil.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election"&gt;In the Serbian parliamentary election, the Student List wins a majority of seats, defeating former president Aleksandar Vučić and his Serbian Progressive Party.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did You Know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Wednesday_Addams_(Wednesday)"&gt;... that Wednesday Addams has been described as "the embodiment of a zeitgeist in which dark aesthetics have become a form of self-expression for an entire generation"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pumpkin_scone"&gt;... that recipes for pumpkin scones appear throughout Australian newspapers of the 1920s and 1930s?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Bent-Neck_Lady"&gt;... that a Haunting of Hill House episode made a journalist go to bed with the lights on for the first time in years?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Funeral_food"&gt;... that some people in Britain once paid sin-eaters to eat funeral food ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kenova_Pumpkin_House"&gt;... that around 1,500 volunteers help a pharmacist in Kenova, West Virginia, cover his Victorian home with thousands of jack-o'-lanterns every year for Halloween?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hulda_of_Bohemia"&gt;... that some believe that the "High German doctor" mentioned in The Legend of Sleepy Hollow was inspired by a legendary witch said to have been killed in the American Revolutionary War ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/And_Then_There_Were_None_(manga)"&gt;... that an Agatha Christie murder mystery was adapted into a manga series ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Dark_Pictures_Anthology:_The_Devil_in_Me"&gt;... that players of a survival horror game navigate a modern-day replica of H. H. Holmes 's "Murder Castle"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cornell_University_pumpkin_prank"&gt;... that the Great Pumpkin Mystery has never been solved?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On This Day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Beersheba_(1917)"&gt;1917 – World War I : Allied forces defeated Turkish troops in Beersheba in Southern Palestine at the Battle of Beersheba, the battle involving one of the last successful cavalry charges.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/USS_Reuben_James_(DD-245)"&gt;1941 – One hundred crew members of the USS Reuben James perished when their vessel became the first U.S. Navy ship sunk by hostile action during World War II after it was torpedoed by the German submarine U-552.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Assassination_of_Indira_Gandhi"&gt;1984 – Indian prime minister Indira Gandhi was assassinated by two of her own Sikh bodyguards, sparking riots that killed thousands of Sikhs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nix_(moon)"&gt;2005 – The discovery of the Plutonian moons Nix and Hydra, based on photographs taken by the Hubble Space Telescope nearly five months earlier, was announced.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://cyberplace.social/@GossiTheDog/117528831681803563"&gt;Backdoors in official Claude Code extensions&lt;/a&gt; — A social media post alleging backdoors in official Claude Code extensions; the article couldn't be fetched, so details aren't available beyond the title. (&lt;a href="https://news.ycombinator.com/item?id=50302334"&gt;discussion&lt;/a&gt;, 655 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://progressives.house.gov/2026/10/reps-casar-waters-lead-democratic-resolution-opposing-a-i-bubble-bailout-for-big-tech-commit-to-protecting-american-people-instead"&gt;US Reps Lead Democratic Resolution Opposing A.I. Bubble Bailout for Big Tech&lt;/a&gt; — Reps. Casar and Waters introduced a resolution warning of an AI-related asset bubble and opposing any bailout of insolvent AI firms or their executives, urging help for workers and retirees instead. (&lt;a href="https://news.ycombinator.com/item?id=50302814"&gt;discussion&lt;/a&gt;, 641 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling"&gt;AI isn't replacing SREs, it's deskilling them&lt;/a&gt; — Drawing on Bainbridge's 1983 "Ironies of Automation," the piece argues that automating routine incident response lets the skills needed for rare, complex outages atrophy. (&lt;a href="https://news.ycombinator.com/item?id=50305693"&gt;discussion&lt;/a&gt;, 600 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.wired.com/story/the-dollar63-billion-binance-hack-was-pulled-off-in-just-20-minutes/"&gt;The $6.3B Binance hack was pulled off in just 20 minutes&lt;/a&gt; — Hot wallets across at least ten blockchains were drained in about 20 minutes after 36+ hours of preparation, and tracing firms suspect North Korea's TraderTraitor group; about half the funds have reportedly been frozen. (&lt;a href="https://news.ycombinator.com/item?id=50303172"&gt;discussion&lt;/a&gt;, 456 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://status.northflank.com"&gt;Northflank Breached&lt;/a&gt; — Northflank's status page tells users to assume all environment variables were decrypted and to rotate all secrets, with customers reporting unauthorized use of their AI API keys. (&lt;a href="https://news.ycombinator.com/item?id=50305025"&gt;discussion&lt;/a&gt;, 436 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/oL7aFoRmRXGwEMhCm/microdosing-the-spirit-of-anthropic"&gt;Microdosing the spirit of Anthropic&lt;/a&gt; by Jan_Kulveit — Argues that AI lab employees are in a chronically mildly altered epistemic state, shaped by selection effects, social gradients, and internal information, so outsiders should treat insider views as informative but not fully sober. (155 karma)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/10/chronicle-of-higher-education-interviews-me-on-ai-and-education.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=chronicle-of-higher-education-interviews-me-on-ai-and-education"&gt;Chronicle of Higher Education interviews me on AI and education&lt;/a&gt; — Tyler Cowen proposes letting students take one AI-only class graded on their AI workflow, argues students should lead experimentation, and welcomes schools with differing AI policies, including no-AI schools.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/10/are-there-too-many-misdemeanor-convictions.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=are-there-too-many-misdemeanor-convictions"&gt;Are there too many misdemeanor convictions?&lt;/a&gt; — Research by Nikhil Rao and James Reeves finds null average effects from reforms that reduced misdemeanor convictions, with harm concentrated among young and first-time defendants, and a negative Marginal Value of Public Funds for conviction.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/10/better-incentives-more-kidneys-more-lives.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=better-incentives-more-kidneys-more-lives"&gt;Better Incentives, More Kidneys, More Lives&lt;/a&gt; — Alex Tabarrok notes that organ-procurement reforms from the 2019 executive order, such as GPS-tracking of kidney transfers, are estimated to have produced 1,055 to 2,110 additional transplants annually, and points to paying living donors as the biggest remaining change.&lt;/li&gt;
-&lt;/ul&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-10-31.html"/>
-    <published>2026-10-31T07:00:00-05:00</published>
   </entry>
 </feed>
