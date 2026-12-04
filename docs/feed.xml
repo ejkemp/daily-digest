@@ -2,13 +2,80 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-03T11:30:32.538826+00:00</updated>
+  <updated>2026-12-04T11:30:41.874560+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-04</id>
+    <title>Daily Digest — Friday, December 4, 2026</title>
+    <updated>2026-12-04T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;British actor Michael Caine dies at the age of 93.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Warren_Buffett"&gt;American investor and philanthropist Warren Buffett dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Swedish_government_formation"&gt;The centre-right wing ( M + C + KD + L ) coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"&gt;In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cartwheeling_Boys"&gt;... that the monument Cartwheeling Boys was commissioned in 1977 to commemorate 30 years of friendly relations between Düsseldorf, Germany, and Reading, England ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Velma_Grant"&gt;... that Velma Grant received a construction loan of more than $2 million for a Los Angeles County housing development for African Americans?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Widyalaya"&gt;... that widyalayas are a type of Hindu religious school in Indonesia?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tom_Armstrong_Bowes"&gt;... that after Tom Armstrong Bowes 's collection of stone tools and Roman pottery outgrew his home, it became a founding component for Herne Bay Museum 's collection?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1971_Kurchatov_Institute_criticality_accidents"&gt;... that the use of Plexiglass in an experimental nuclear reactor was partly responsible for one of the 1971 Kurchatov Institute criticality accidents ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mario_Andr%C3%A9sol"&gt;... that, after the 2010 Haiti earthquake, Haitian National Police director-general Mario Andrésol 's office was located in a container donated by Germany?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Oregon_State%E2%80%93Washington_State_football_rivalry"&gt;... that the Oregon State–Washington State football rivalry was played twice in 2025, only the third time in modern college football history that a game was played twice in the regular season?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mihr_Chand"&gt;... that the extended signature of the Indian artist Mihr Chand suggests that he is the son of Ganga Ram, but it is uncertain which Ganga Ram is his father?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/National_Socialist_Network"&gt;... that members of the National Socialist Network were chased away by skinheads when they attempted to gatecrash an antifascist event?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jacques_Marquette"&gt;1674 - Jesuit missionary Jacques Marquette founded a mission on the shores of Lake Michigan to minister to the Illiniwek; the mission later grew into Chicago, Illinois.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Sati_(practice)"&gt;1829 – Sati, the Hindu funeral custom of a widow's self-immolation on her husband's pyre, was prohibited by Lord William Bentinck in parts of British India after years of campaigning by Ram Mohan Roy.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mary_Celeste"&gt;1872 – The American brigantine Mary Celeste (depicted) was found apparently abandoned under circumstances that remain unknown.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/McGurk%27s_Bar_bombing"&gt;1971 – The Troubles : The Ulster Volunteer Force, an Ulster-loyalist paramilitary group, detonated a bomb at a Catholic-owned pub in Belfast, Northern Ireland, killing 15 people.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jena_Six"&gt;2006 – Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.science.org/content/blog-post/stop-it-just-stop-it"&gt;I wish we'd stop talking about how we're going to cure cancer&lt;/a&gt; — A Science blog post arguing against the habit of promising cures for cancer; the article text wasn't available, so this is based on the title only. (&lt;a href="https://news.ycombinator.com/item?id=50744748"&gt;discussion&lt;/a&gt;, 1272 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openeurollm.eu/blog/prelude-announcement"&gt;Prelude 9B open European model&lt;/a&gt; — OpenEuroLLM's first model is a 9B dense base model trained on ~10T tokens across 35 languages, released under Apache 2.0 with data, code, and logs; an instruct version is still to come. (&lt;a href="https://news.ycombinator.com/item?id=50749376"&gt;discussion&lt;/a&gt;, 908 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.cloudflare.com/project-quantum-leap/"&gt;Cloudflare will be fully post-quantum in 2027&lt;/a&gt; — Cloudflare is moving its full post-quantum migration up from 2029 to 2027, citing AI-accelerated research and a joint NSA/CISA/ONCD statement, with a focus on post-quantum authentication. (&lt;a href="https://news.ycombinator.com/item?id=50744609"&gt;discussion&lt;/a&gt;, 866 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"&gt;Qwen4-35B-A3B&lt;/a&gt; — A Hugging Face model page for Qwen4-35B-A3B; the scraped content has no details beyond the title. (&lt;a href="https://news.ycombinator.com/item?id=50755448"&gt;discussion&lt;/a&gt;, 751 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"&gt;How far behind are open-weight models?&lt;/a&gt; — Sebastian Raschka estimates that the leading Chinese open-weight model trails the proprietary frontier by about 3 months and the leading US open-weight model by about 6 months. (&lt;a href="https://news.ycombinator.com/item?id=50748168"&gt;discussion&lt;/a&gt;, 683 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://drawsolve.com/blog/building-with-ai"&gt;I quit big tech to build with AI&lt;/a&gt; — A veteran product design engineer spent five months building an engineering calculator with coding agents and concludes that AI removes the easy work and leaves the hard decisions. (&lt;a href="https://news.ycombinator.com/item?id=50754860"&gt;discussion&lt;/a&gt;, 626 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.grilled.media/feed-a-bee/"&gt;Bayer's 'Feed a Bee' campaign was used to fight bee protections&lt;/a&gt; — Documents show PR firms built Bayer's bee-care campaign partly to help stall US pesticide regulation and dismiss neonicotinoid research as "junk science." (&lt;a href="https://news.ycombinator.com/item?id=50746447"&gt;discussion&lt;/a&gt;, 526 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/MiniMax-AI/MiniMax-M4"&gt;MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model&lt;/a&gt; — A 2.74T-parameter MoE with 66B active parameters and a 1M-token context; the weights are promised "soon." (&lt;a href="https://news.ycombinator.com/item?id=50747624"&gt;discussion&lt;/a&gt;, 513 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nixos.org/blog/announcements/2026/nixos-2611/"&gt;NixOS 26.11&lt;/a&gt; — The "Zokor" release gets security updates until 2027-06-30 and adds 135 new modules, GNOME 51, and GCC 16. (&lt;a href="https://news.ycombinator.com/item?id=50751083"&gt;discussion&lt;/a&gt;, 471 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://tailscale.com/blog/pqc-key-exchange"&gt;Post-quantum key exchange in Tailscale v1.106&lt;/a&gt; — Tailscale v1.106 adds an ML-KEM-768 hybrid handshake on top of WireGuard to protect against "harvest now, decrypt later" attacks, falling back to standard WireGuard with older clients. (&lt;a href="https://news.ycombinator.com/item?id=50750276"&gt;discussion&lt;/a&gt;, 446 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/pihedy/laravel-cobol"&gt;Laravel for COBOL&lt;/a&gt; — A self-described satirical, unofficial project that parodies Laravel by pitching an AI-first web framework written in COBOL. (&lt;a href="https://news.ycombinator.com/item?id=50748433"&gt;discussion&lt;/a&gt;, 445 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236"&gt;Workers' share of economic pie has slid to less than 50%&lt;/a&gt; — A WSJ piece on workers' share of gross domestic income falling below half; the article text wasn't available, so this is based on the title only. (&lt;a href="https://news.ycombinator.com/item?id=50745275"&gt;discussion&lt;/a&gt;, 379 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/rQBfzgSzpma5RoP5h/the-2025-lesswrong-annual-review-1"&gt;The 2025 LessWrong Annual Review&lt;/a&gt; by Raemon — Announces this year's review of the best 2025 posts and argues it is worth doing even amid fast AI timelines, partly for long-term credit allocation about who showed good judgment. (73 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics"&gt;Toward a science of RL dynamics&lt;/a&gt; by Teun van der Weij — Argues for a quantitative science of how model traits change during RL, with goals including tools to analyze training pressures, evidence on pressures toward scheming-related traits, and predicting a final model's traits. (62 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a"&gt;How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3&lt;/a&gt; by Edward James Young — Finds that upsampling precise-instruction-following data raises verbalised evaluation awareness in Olmo 3 RL runs, in part because rollouts that verbalise more are likelier to finish their CoT within the generation budget. (60 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really"&gt;Did AI synthesize novel viruses? …Not really&lt;/a&gt; by eukaryote — Argues the AI-designed bacteriophages that were successfully synthesized were 93–99% similar to existing phages and over 98% made of the same proteins, so they were not truly novel. (51 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection"&gt;Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition&lt;/a&gt; by Teun van der Weij — Introduces Trait Selection Decomposition, a formal framework for quantifying training pressures on traits during RL, verified on models up to ~50B parameters, and predicts that greater RL diversity strengthens pressure toward transferable strategies like reward-seeking. (50 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=emergent-ventures-61st-cohort"&gt;Emergent Ventures, 61st cohort&lt;/a&gt; — Lists the newest Emergent Ventures winners, spanning AI, quantum computing, immunology, and writing on progress and policy across many countries.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=solve-for-the-haitian-equilibrium-2"&gt;Solve for the (Haitian) equilibrium?&lt;/a&gt; — Quotes a report that Haiti now has five forces, including about 2,500 Salvadorans, operating under different legal regimes, which raises questions of accountability.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=podcast-with-shruti-rajagopalan"&gt;Podcast with Shruti Rajagopalan&lt;/a&gt; — Links to Ashlee Vance's podcast with Shruti Rajagopalan on her grant-making to young Indian builders, with topics ranging from India's fear of private enterprise to space and China.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-cryptography-rumors"&gt;The cryptography rumors?&lt;/a&gt; — Links to several accounts of rumors about cryptography, cautions that many may be exaggerated, and advises monitoring the issue closely, noting a recent ~12% Bitcoin drop.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-04.html"/>
+    <published>2026-12-04T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-03</id>
     <title>Daily Digest — Thursday, December 3, 2026</title>
@@ -1772,60 +1839,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-03.html"/>
     <published>2026-11-03T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-02</id>
-    <title>Daily Digest — Monday, November 2, 2026</title>
-    <updated>2026-11-02T07:00:00-05:00</updated>
-    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Binance_hack"&gt;Digital assets worth US$6.3 billion are stolen from cryptocurrency exchange Binance.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_C%C3%A1rdenas"&gt;Mexican politician Cuauhtémoc Cárdenas dies at the age of 92.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Patrick_Stewart"&gt;British actor Patrick Stewart dies at the age of 86.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_World_Series"&gt;In baseball, the Milwaukee Brewers defeat the Tampa Bay Rays to win the World Series.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Toledo_train_collision"&gt;At least 69 people are killed in a collision between two high-speed trains in Toledo province, Spain.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did You Know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lindwurmbrunnen"&gt;... that some palaeontologists have suggested that a 16th-century dragon statue 's head was inspired by the skull of an extinct woolly rhinoceros ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/497_Tampines_Street_45"&gt;... that the Housing and Development Board of Singapore was criticised by some residents for proposing to paint a set of brick-faced apartments to prevent water leakage?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Francisco_Helder_Braga_Fernandes"&gt;... that the " Brazilian bin Laden " did not know who his namesake was before 9/11?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Amdahl_470V"&gt;... that IBM initially dismissed the Amdahl 470V as they believed that there was no way to make a profit selling only a CPU?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Susan_Ludvigson"&gt;... that a critic said that Susan Ludvigson could "re-create entire worlds out of the clay of language"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Supernatural_(American_TV_series)"&gt;... that Supernatural holds the record for the longest-running American fantasy television series?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Anne_Chow"&gt;... that Anne Chow, who trained at Juilliard, was the first woman of color to be the CEO of AT&amp;amp;T?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tamil_Eelam_(1984%E2%80%932009)"&gt;... that women living in the de facto independent state of Tamil Eelam reported lower rates of domestic violence because of its dedicated justice system?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tian_Tian_(female_giant_panda)"&gt;... that Tian Tian received media coverage for her numerous failed pregnancies?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On This Day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Empress_Augusta_Bay"&gt;1943 – World War II : A U.S. Navy task force turned away an Imperial Japanese Navy formation at the Battle of Empress Augusta Bay, thus protecting the landings at Cape Torokina.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Arrest_and_assassination_of_Ngo_Dinh_Diem"&gt;1963 – South Vietnamese president Ngô Đình Diệm was arrested and assassinated in Saigon, marking the culmination of a coup d'état led by Dương Văn Minh.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Velma_Barfield"&gt;1984 – Velma Barfield, a convicted serial killer, became the first woman to be executed in the United States since 1962.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix"&gt;2008 – Lewis Hamilton overtook Timo Glock in the final corners of the Brazilian Grand Prix to become the Formula One World Drivers' Champion by one point.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://hackerbooks.org"&gt;Show HN: HackerBooks – HackerTube, but for books mentioned on HN&lt;/a&gt; — A Show HN project that, going by the title, collects books mentioned in Hacker News discussions in the manner of HackerTube. (&lt;a href="https://news.ycombinator.com/item?id=50326821"&gt;discussion&lt;/a&gt;, 1404 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/"&gt;Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case&lt;/a&gt; — Per the title, a Lenovo fingerprint-secured USB drive marketed as encrypted turns out to be an unencrypted SD card in an enclosure. (&lt;a href="https://news.ycombinator.com/item?id=50326099"&gt;discussion&lt;/a&gt;, 492 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.thedrive.com/news/my-city-canceled-flocks-contract-flock-ignored-it-so-the-police-chief-unplugged-the-cameras"&gt;Police chief unplugs cameras after Flock ignores contract cancellation&lt;/a&gt; — After Plymouth's city council voted to end its Flock contract and Flock didn't respond to the cancellation, the police chief had staff unplug the license-plate cameras, which remain Flock's property with no removal timeline. (&lt;a href="https://news.ycombinator.com/item?id=50326118"&gt;discussion&lt;/a&gt;, 450 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.vox.com/politics/508526/patrick-stewart-jean-luc-picard-star-trek-liberalism"&gt;Patrick Stewart taught us what good men do with power&lt;/a&gt; — A Vox essay arguing that Stewart's Jean-Luc Picard modeled the just use of power and institutionalist liberalism, ideals still worth holding onto. (&lt;a href="https://news.ycombinator.com/item?id=50327650"&gt;discussion&lt;/a&gt;, 426 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50328896"&gt;Ask HN: Which TV do you recommend for privacy?&lt;/a&gt; — The asker wants a TV that serves purely as a display for an Apple TV, without the TV itself doing anything else, and asks what has worked for others. (&lt;a href="https://news.ycombinator.com/item?id=50328896"&gt;discussion&lt;/a&gt;, 406 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/Sfkv6JF2ozmAkggKu/towards-the-autograntor"&gt;Towards The Autograntor&lt;/a&gt; by Scott Alexander — Describes an AI-driven grantmaking system that scores AI safety grant proposals in "points" relative to a milestone scale anchored on a US-China pause, and shares its components so others can run it. (80 karma)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/are-llms-good-or-bad-bayesians.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=are-llms-good-or-bad-bayesians"&gt;Are LLMs good or bad Bayesians?&lt;/a&gt; — Quotes Bryan Caplan's exchange with ChatGPT about LLMs treating plausible counterarguments as support for the speaker rather than comparing them to expectations, and asks whether this can be fixed.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/those-new-service-sector-jobs-18.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=those-new-service-sector-jobs-18"&gt;Those new service sector jobs?&lt;/a&gt; — Highlights the sentencing of a suburban Chicago man to two years in prison for organizing hundreds of staged armed robberies so fake victims could apply for U-Visas.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/what-are-the-worst-mr-posts.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=what-are-the-worst-mr-posts"&gt;What are the Worst MR Posts?&lt;/a&gt; — Alex Tabarrok shares a ChatGPT-generated list of provisional candidates for MR's weakest-reasoned posts from the archive, including ones by Tyler Cowen and Tabarrok himself.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/as-predicted-the-aca-exchanges-seem-not-to-be-stable.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=as-predicted-the-aca-exchanges-seem-not-to-be-stable"&gt;As predicted, the ACA exchanges seem not to be stable&lt;/a&gt; — Cowen notes a projected 13 percent average rise in Obamacare marketplace prices and argues weak mandate enforcement worsens the risk pool.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-02.html"/>
-    <published>2026-11-02T07:00:00-05:00</published>
   </entry>
 </feed>
