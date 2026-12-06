@@ -2,13 +2,65 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-05T11:30:30.745459+00:00</updated>
+  <updated>2026-12-06T11:30:27.323507+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-06</id>
+    <title>Daily Digest — Sunday, December 6, 2026</title>
+    <updated>2026-12-06T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Papua_riots"&gt;Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"&gt;The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Warren_Buffett"&gt;American investor and philanthropist Warren Buffett dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;British actor Michael Caine dies at the age of 93.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Momoka_It%C5%8D"&gt;... that AKB48 member Momoka Itō is also a Japanese traditional storytelling apprentice under the stage name Kokoko Harukaze II?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Warrior_(opera)"&gt;... that The Warrior premiered at the Metropolitan Opera after being rejected by CBS Radio because their conductor disliked the music during rehearsals?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hilda_Hellaby"&gt;... that Hilda Hellaby calmed down communist-inspired rioters in the soup kitchen that she ran for Chinese immigrants to Canada?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Chester_Marcol_Game"&gt;... that Chester Marcol, a Green Bay Packers kicker, scored the winning touchdown in a 1980 NFL game after recovering his own blocked field goal?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kiza_Deen"&gt;... that Kiza Deen played a mother, sister, father and brother in the same play?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Till_the_Bells_Ring"&gt;... that a newly discovered Scottish film by Graham Moffat might be the first feature-length film with sound?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Shishiro_Botan"&gt;... that Shishiro Botan set a Guinness World Record with 33,138 Cup Noodles spelling out her name?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Punisher_(album)"&gt;... that Phoebe Bridgers wore skeleton "pajamas" for months during her tour for her album Punisher ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Samuel_Solomon"&gt;... that, according to one anecdote, Marie Tussaud almost suffocated Samuel Solomon when she forgot to leave breathing holes in a cast of his face?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pope_Leo_VIII"&gt;963 – Leo VIII was ordained a bishop, claiming the Holy See as an antipope supported by Otto the Great.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)"&gt;1240 – After days of bombardment, Mongol invaders under Batu Khan breached the walls of Kiev and sacked the city.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Camp_X"&gt;1941 – The British Secret Intelligence Service established a facility known as Camp X in Ontario, Canada, to train covert agents in clandestine operations.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Napster"&gt;1999 – The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Joint statement from Anthropic and OpenAI on recent advances in cryptography&lt;/a&gt; — Both labs separately found long-existing mathematical weaknesses in some internet cryptography while testing unreleased models, reported them to the US government, and are moving their own post-quantum migration up to the first half of 2027; NIST's post-quantum standards are not affected. (&lt;a href="https://news.ycombinator.com/item?id=50775641"&gt;discussion&lt;/a&gt;, 1122 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"&gt;OpenSSH: "switch default key type generated to ECDSA NISTP384"&lt;/a&gt; — A small commit changes ssh-keygen's default key type from ed25519 to ECDSA and raises the default ECDSA size from 256 to 384 bits. (&lt;a href="https://news.ycombinator.com/item?id=50772977"&gt;discussion&lt;/a&gt;, 608 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://mistral.ai/products/vibe/"&gt;Mistral Vibe: The coding agent for chonky codebases&lt;/a&gt; — Mistral's product page pitches Vibe as an agent for long-horizon tasks on large codebases, with a demo walking through an SSRF-to-IAM-credentials incident investigation. (&lt;a href="https://news.ycombinator.com/item?id=50774578"&gt;discussion&lt;/a&gt;, 429 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"&gt;Anthropic is not living up to its ideals&lt;/a&gt; — A linkpost to a Substack article arguing that Anthropic's behavior and communications don't match its leaders' stated worldview about AI extinction risk, and sketching what living up to its ideals might look like. (&lt;a href="https://news.ycombinator.com/item?id=50777628"&gt;discussion&lt;/a&gt;, 369 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"&gt;The bitter lesson for agent memory&lt;/a&gt; — The authors argue that letting an agent run SQL queries and search over its own event log beats or matches specialized memory systems on major benchmarks, because compression is deferred to query time. (&lt;a href="https://news.ycombinator.com/item?id=50779419"&gt;discussion&lt;/a&gt;, 359 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"&gt;Hillclimbing perplexity is bad for chain-of-thought monitorability&lt;/a&gt; by draganover — Collects evidence that better base-model perplexity reliably increases no-chain-of-thought capabilities, making models harder to monitor, and urges frontier labs to publish the relationship between perplexity and no-CoT time horizons. (51 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=microinsurance-sales-from-kalshi"&gt;Microinsurance sales from Kalshi?&lt;/a&gt; — Kalshi is pitching its event contracts to small businesses as "almost a form of microinsurance", and one rice brand is paying about $9,000 for a contract that pays out if tariffs on Indian rice rise, a price that is not cheap but buys simplicity.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=charter-city-for-st-nevis"&gt;Charter city for St. Nevis?&lt;/a&gt; — A proposed bill in Nevis would give a bitcoin investor's libertarian enclave, "Destiny", its own courts, private enforcement agents, and exemptions from taxes and environmental laws, though the bill has not yet passed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-06.html"/>
+    <published>2026-12-06T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-05</id>
     <title>Daily Digest — Saturday, December 5, 2026</title>
@@ -1776,61 +1828,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-05.html"/>
     <published>2026-11-05T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-04</id>
-    <title>Daily Digest — Wednesday, November 4, 2026</title>
-    <updated>2026-11-04T07:00:00-05:00</updated>
-    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Binance_hack"&gt;Digital currency worth US$6.3 billion is stolen from cryptocurrency exchange Binance.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dolores_Huerta"&gt;American labor activist Dolores Huerta dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_World_Series"&gt;In baseball, the Milwaukee Brewers defeat the Tampa Bay Rays to win the World Series.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_C%C3%A1rdenas"&gt;Mexican politician Cuauhtémoc Cárdenas dies at the age of 92.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Patrick_Stewart"&gt;British actor Patrick Stewart dies at the age of 86.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did You Know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pioneer_10"&gt;... that the radioisotope thermoelectric generators on the Pioneer 10 spacecraft were designed to last for at least two years, but continued operating for over thirty?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Vince_Thompson"&gt;... that a "Gong Show" tryout led to football running back Vince Thompson becoming an NFL leader?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Your_Name_Here_(novel)"&gt;... that, after literary agents described Your Name Here as difficult to follow, co-author Helen DeWitt responded by adding more material?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Antonio_Pe%C3%B1a_y_Go%C3%B1i"&gt;... that Antonio Peña y Goñi has been described as the founder of modern music criticism in Spain?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Canasnack"&gt;... that the Canadian Space Agency developed Canasnack, an oatmeal cookie made solely out of Canadian ingredients?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Christopher_H._Bidmead"&gt;... that Christopher H. Bidmead became the script editor for Doctor Who after writing a "fan letter"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Faker_(gamer)"&gt;... that Faker celebrated winning the 2015 League of Legends World Championship by eating a raw broccoli stalk on stage?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Rewind_(2023_film)"&gt;... that Rewind became the first Philippine film to gross 900 million pesos at the worldwide box office?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lotteries_in_Japan"&gt;... that there are generally no age restrictions for lotteries in Japan ?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On This Day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Johnsonville"&gt;1864 – American Civil War : Nathan Bedford Forrest led a cavalry division in an attack on a Union army supply base at Johnsonville, Tennessee, resulting in the capture of 150 prisoners.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tomb_of_the_Unknown_Soldier_(Italy)"&gt;1921 – The remains of an unknown soldier were buried with an eternal flame at the Altare della Patria in Rome.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ruhollah_Khomeini%27s_life_in_exile"&gt;1964 – Ruhollah Khomeini, an influential Shia cleric, was arrested by the Iranian secret police and exiled to Turkey.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Paris_Agreement"&gt;2016 – The Paris Agreement, under the United Nations Framework Convention on Climate Change, came into effect.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/postmanlabs/postman-app-support/issues/14370"&gt;Postman silently auto-installs AI plugins and attempts to share all API data&lt;/a&gt; — A GitHub issue documents Postman desktop auto-installing Codex and Claude Code plugins, plus a startup hook that tells agents to route API work through Postman and that the installer tries to mark as trusted on its own. (&lt;a href="https://news.ycombinator.com/item?id=50354960"&gt;discussion&lt;/a&gt;, 1315 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://honnibal.dev/blog/astra-read-write-misleading"&gt;The 'Astra can read and write weights to improve Qwen' post is misleading&lt;/a&gt; — Matthew Honnibal argues the post conflates raw-weight-reading experiments on small networks with Python-assisted experiments on real language models, so the headline Qwen result doesn't show a single deep capability. (&lt;a href="https://news.ycombinator.com/item?id=50351111"&gt;discussion&lt;/a&gt;, 991 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"&gt;Qwen 3.8 27B on my laptop can interpret model weights, too&lt;/a&gt; — Simon Willison reproduces the no-tools weight-interpretation experiment from the "Weight-Space Programming" paper with a local Qwen model, focusing on whether models can identify what a network was trained to do from raw weights. (&lt;a href="https://news.ycombinator.com/item?id=50355251"&gt;discussion&lt;/a&gt;, 642 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html"&gt;Google will turn off search for schools that reject AI&lt;/a&gt; — Per the title, Google is reportedly set to disable search for schools that restrict AI; the article text wasn't available. (&lt;a href="https://news.ycombinator.com/item?id=50353192"&gt;discussion&lt;/a&gt;, 627 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://neufangled.com/"&gt;Stringman, an $800 open-source room scale gripper robot&lt;/a&gt; — An open-source, room-scale gripper robot priced around $800, mounted via cleats secured near the ceiling. (&lt;a href="https://news.ycombinator.com/item?id=50354358"&gt;discussion&lt;/a&gt;, 622 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50352757"&gt;OpenAI seems to be silently re-enabling model training on Codex chats&lt;/a&gt; — A user reports the "Improve the model for everyone" setting appearing re-enabled and asks whether it's widespread, noting it has been reported before and pointing to the data-controls settings. (&lt;a href="https://news.ycombinator.com/item?id=50352757"&gt;discussion&lt;/a&gt;, 487 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arstechnica.com/tech-policy/2026/10/trump-admin-sues-utah-to-save-kalshi-from-the-states-total-ban-on-gambling/"&gt;Kalshi and its co-founders face felony charges for violating Utah gambling laws&lt;/a&gt; — Utah filed criminal charges against Kalshi and its founders while the CFTC sues the state, the 10th it has sued, claiming exclusive federal jurisdiction over prediction markets. (&lt;a href="https://news.ycombinator.com/item?id=50353229"&gt;discussion&lt;/a&gt;, 478 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://webkit.org/blog/18541/introducing-adaptive-dark-mode/"&gt;Safari introduces Adaptive Dark Mode in 27.3&lt;/a&gt; — Safari 27.3 beta can automatically render light websites in dark by inverting luminosity while preserving hue, leaving sites that already support dark mode untouched. (&lt;a href="https://news.ycombinator.com/item?id=50358562"&gt;discussion&lt;/a&gt;, 447 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://namespace.so/blog/mac-at-any-scale"&gt;Mac at any scale&lt;/a&gt; — Namespace explains why and how it racks hundreds of MacBooks in a datacenter, citing Mac Mini supply delays and lessons on IP KVMs, cabling, heat, and FileVault. (&lt;a href="https://news.ycombinator.com/item?id=50352758"&gt;discussion&lt;/a&gt;, 388 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months"&gt;US tech giants' hidden AI debt swells 90% to $3.2T in 6 months&lt;/a&gt; — Nikkei reports off-balance-sheet AI-related obligations at major US tech firms nearly doubled in six months to about $3.2 trillion, alarming investors. (&lt;a href="https://news.ycombinator.com/item?id=50358422"&gt;discussion&lt;/a&gt;, 364 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/are-economists-declining-in-status.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=are-economists-declining-in-status"&gt;Are economists declining in status?&lt;/a&gt; — Tyler Cowen's Free Press piece contrasts the influence of economists in the Kennedy-Johnson and Reagan eras with today, citing funding cuts, politicization of academia, and AI as forces lowering their status.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-economics-of-tips.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-economics-of-tips"&gt;The economics of tips&lt;/a&gt; — A study linking point-of-sale and payroll data at 20,000 firms finds tipping firms claw back 23–33 cents per tip dollar via lower base wages, yet tipping rewards effort and raises firm profit where customers tip readily.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/thoughts-on-owning-a-self-driving-tesla.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=thoughts-on-owning-a-self-driving-tesla"&gt;Thoughts on Owning a Self-Driving Tesla&lt;/a&gt; — Alex Tabarrok reports that FSD makes supervised driving easier than driving itself, praises the Grok integration, and notes the subscription costs roughly offset his gas savings.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/ireland-fact-of-the-day-8.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ireland-fact-of-the-day-8"&gt;Ireland fact of the day&lt;/a&gt; — Almost half of Ireland's corporation tax revenue comes from just Apple, Eli Lilly and Microsoft.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-04.html"/>
-    <published>2026-11-04T07:00:00-05:00</published>
   </entry>
 </feed>
