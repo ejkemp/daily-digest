@@ -2,13 +2,75 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-09T11:30:38.863026+00:00</updated>
+  <updated>2026-12-10T11:30:40.669514+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-10</id>
+    <title>Daily Digest — Thursday, December 10, 2026</title>
+    <updated>2026-12-10T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"&gt;Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Papua_riots"&gt;Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari, leaving 62 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"&gt;The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"&gt;The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Colet_(singer)"&gt;... that Filipino singer Colet survived a magnitude-7.2 earthquake as a child?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Florida_Park_Service"&gt;... that in 1957 the Florida Senate urged the board overseeing the Florida Park Service to lease part of Little Talbot Island State Park to a mining company?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Habil_Bey"&gt;... that Habil Bey, an Ottoman Circassian who rescued Greeks during the Greek genocide, was buried in a Christian cemetery with a Muslim gravestone placed by those whom he saved?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lincoln_in_the_Bardo_(opera)"&gt;... that Lincoln in the Bardo, the first opera composed by a woman to be premiered by the Metropolitan Opera, opens with the chorus playing kazoos?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Olivier_Nsengimana"&gt;... that Olivier Nsengimana worked as a field veterinarian for gorillas?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Aeon_Cup"&gt;... that the Aeon Cup features no national flags or anthems at the award ceremony?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Southern_hip-hop"&gt;... that André 3000 's response to being booed at the 1995 Source Awards inspired the regional scenes of Southern hip-hop to view themselves as a unified movement?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Iryna_Terekh"&gt;... that Iryna Terekh trained as an architect before heading a defense contractor?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Park_Avenue_Historic_District_(Manhattan)"&gt;... that a train crash led to high-class apartment development in New York City's Park Avenue Historic District ?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Trung_Tr%E1%BB%B1c"&gt;1861 – Militia forces led by Nguyễn Trung Trực, an anti-colonial leader in southern Vietnam, sank the French lorcha L'Esperance.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nobel_Prize"&gt;1901 – On the fifth anniversary of the death of their founder, Swedish chemist and industrialist Alfred Nobel, the first Nobel Prizes were awarded in Stockholm.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Calbraith_Perry_Rodgers"&gt;1911 – Calbraith Perry Rodgers completed the first transcontinental flight across the United States.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Abdication_of_Edward_VIII"&gt;1936 – Edward VIII, desiring to marry the American socialite Wallis Simpson against widespread British opposition, signed the instrument of abdication to renounce the throne in favour of his brother George VI.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://soghoian.net/blog/internet-needs-new-locks/"&gt;The internet needs new locks. Don't let NSA pick them&lt;/a&gt; — Argues that after AI-found weaknesses in deployed encryption (apparently 256-bit elliptic curves), companies should look beyond NSA's approved list and that NSA's push to lock down AI cryptography research will just shift it to open-weight models. (&lt;a href="https://news.ycombinator.com/item?id=50826306"&gt;discussion&lt;/a&gt;, 1120 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/i/trending/2130681329087906197"&gt;Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say&lt;/a&gt; — A social media post says music publishers' lawsuit filings show Amodei and Benjamin Mann admitted Amodei approved obtaining LibGen by torrenting, with about 5 million books pulled in June 2021. (&lt;a href="https://news.ycombinator.com/item?id=50826766"&gt;discussion&lt;/a&gt;, 1013 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50822944"&gt;Why are we taking AI executives seriously?&lt;/a&gt; — An Ask HN-style discussion post questioning AI executives' credibility, with the author's thought ending on regulatory capture. (&lt;a href="https://news.ycombinator.com/item?id=50822944"&gt;discussion&lt;/a&gt;, 808 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"&gt;After Oakland installed classroom air purifiers, kids missed less school&lt;/a&gt; — A seven-week study at four schools found 22–41% less airborne bacteria and flat illness absences at purifier schools while control schools' absences rose, though the study was presented by the purifier vendor. (&lt;a href="https://news.ycombinator.com/item?id=50828982"&gt;discussion&lt;/a&gt;, 626 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"&gt;LibreOffice downloads and donations surge as Europe grows wary of US tech&lt;/a&gt; — Monthly downloads rose from about 4 million in summer to nearly 6 million in November as digital sovereignty concerns drive European interest. (&lt;a href="https://news.ycombinator.com/item?id=50827884"&gt;discussion&lt;/a&gt;, 586 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://weightspacelabs.ai/theta/"&gt;Theta – A foundation model trained on neural network weights directly&lt;/a&gt; — A 3B-parameter variational autoencoder trained on 50,000 open-weight networks that embeds, reconstructs, and optimizes networks in a latent space. (&lt;a href="https://news.ycombinator.com/item?id=50823377"&gt;discussion&lt;/a&gt;, 560 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"&gt;Solitaire shows ads on Windows 11, charges $19.99 a year to remove them&lt;/a&gt; — Microsoft Solitaire shows banner ads in the free version, and some paying Premium users report ads returning. (&lt;a href="https://news.ycombinator.com/item?id=50825765"&gt;discussion&lt;/a&gt;, 530 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"&gt;HashiCorp has identified unauthorized access to HCP Terraform&lt;/a&gt; — HashiCorp suspended HCP Terraform after CI-system intrusion but says investigation so far found no compromise of its signing key or published releases. (&lt;a href="https://news.ycombinator.com/item?id=50825254"&gt;discussion&lt;/a&gt;, 469 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://olo-desktop.com/"&gt;Olo – A whole desktop for Linux, in the spirit of BeOS&lt;/a&gt; — A BeOS-inspired Linux desktop with built-in tooling for coding agents, exposing UI control trees so agents can drive apps on their own screens. (&lt;a href="https://news.ycombinator.com/item?id=50829167"&gt;discussion&lt;/a&gt;, 462 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"&gt;Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges&lt;/a&gt; — The UK AISI finds the open-weight Kimi K3.1 Pro matches Mythos 5 on new cyber ranges, with the open-vs-closed gap broadly holding at 4–7 months. (&lt;a href="https://news.ycombinator.com/item?id=50826435"&gt;discussion&lt;/a&gt;, 424 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"&gt;A bill to provide for federal oversight of frontier AI [pdf]&lt;/a&gt; — A House bill (the SAFE AI Act, per the URL) providing for federal oversight of frontier AI. (&lt;a href="https://news.ycombinator.com/item?id=50833479"&gt;discussion&lt;/a&gt;, 352 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/XpQaNRwBzyv5yvivi/why-are-there-no-white-dudes-at-my-rat-meetups"&gt;Why Are There No White Dudes At My Rat Meetups?&lt;/a&gt; by jenn — A Waterloo/Toronto meetup organizer explores why their rationalist events skew demographically differently than most, offering theories like a self-reinforcing "doom loop" of the first attendees' demographics and less technical content. (60 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/jQj69eHaJqww8Sfvu/analyzing-sb-27-keeping-human-control-of-ai-act"&gt;Analyzing SB 27: Keeping Human Control of AI Act&lt;/a&gt; by brendanhalstead — Explains why the AI Futures Project backs California's SB 27, which would impose an R&amp;amp;D compute cap and deployment lag on large frontier developers, while flagging the 1e25 FLOP exemption as a key loophole. (59 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1"&gt;The Stop AI Now (SAIN) Plan&lt;/a&gt; by David Scott Krueger — Proposes an immediate, indefinite international moratorium on frontier AI development enforced via governance of AI computing hardware, arguing it is feasible and more verifiable than regulation. (52 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=adversarial-hiring"&gt;Adversarial Hiring&lt;/a&gt; — Tyler Cowen praises a job market paper finding that AI erodes the signal in resumes, leading firms to hire more through referrals and credentials and cut entry-level hiring, a matching problem rather than capital-labor substitution.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway"&gt;How consistent is the body of U.S. law anyway?&lt;/a&gt; — Highlights a project formalizing 302,443 sections of US federal law in Lean to find logical errors and lint bills before they pass.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-inferiority-of-non-inferiority-drug-approval"&gt;The Inferiority of Non-Inferiority Drug Approval&lt;/a&gt; — Alex Tabarrok argues the FDA's tight non-inferiority margins sharply raised antibiotic trial costs and undermine personalized medicine and portfolio value, and that the FDA should ask whether a drug works rather than whether it matches existing ones.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=what-should-i-ask-karl-ove-knausgaard-2"&gt;What should I ask Karl Ove Knausgaard?&lt;/a&gt; — Tyler Cowen announces another Conversation with Knausgaard, praising his novel Arendal and the Morning Star series, and asks for question suggestions.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-10.html"/>
+    <published>2026-12-10T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-09</id>
     <title>Daily Digest — Wednesday, December 9, 2026</title>
@@ -1789,59 +1851,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-09.html"/>
     <published>2026-11-09T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-08</id>
-    <title>Daily Digest — Sunday, November 8, 2026</title>
-    <updated>2026-11-08T07:00:00-05:00</updated>
-    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Krak%C3%B3w_shooting"&gt;Six people are killed and 15 injured in a mass shooting in the Main Square of Kraków, Poland.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Paraguay_banking_crisis"&gt;President of Paraguay Santiago Peña is impeached, removed from office, arrested, and replaced by Vice President Pedro Alliana amid a banking crisis involving Ueno Bank.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_States_elections"&gt;In the United States, the Democratic Party wins a majority in both the House of Representatives and the Senate in the midterm elections.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"&gt;In motorsport, Kimi Antonelli becomes the youngest ever winner of the Formula One World Championship.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did You Know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hanna%E2%80%93Honeycomb_House"&gt;... that Frank Lloyd Wright decided to continue building a house on a fault line despite warnings from a geologist neighbor?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Peter_of_Sargines"&gt;... that Archbishop Peter went missing in battle near Gaza?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Invasion_(Doctor_Who)"&gt;... that The Invasion was the first Doctor Who serial with missing episodes to receive an official animated reconstruction?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Rolf_Knie"&gt;... that Swiss painter Rolf Knie learned perspective drawing from comedian Emil Steinberger while working as a circus clown?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1150_17th_Street"&gt;... that a former hub of the U.S. conservative movement caught fire on the night that Donald Trump was first elected president?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Thoma%C3%AFs_of_Lesbos"&gt;... that Thomaïs of Lesbos was one of the few Byzantine female saints who achieved sainthood as a married laywoman?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Carrot_jam"&gt;... that Captain Cook brought carrot jam on his voyages in hopes that it would prevent scurvy?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jos%C3%A9phine_Pencalet"&gt;... that Joséphine Pencalet won an election 19 years before women were allowed to vote in France?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bukangi"&gt;... that the city of Busan appointed a shark as an honorary ambassador?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On This Day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Venetian_glass"&gt;1291 – A law was passed that confined most of Venice's glassmaking industry to nearby Murano.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Edward_Brooke"&gt;1966 – Massachusetts Attorney General Edward Brooke became the first African American to be elected to the United States Senate since Reconstruction.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Led_Zeppelin_IV"&gt;1971 – The English rock group Led Zeppelin released their fourth album, which became one of the best-selling albums worldwide.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Shusha_(2020)"&gt;2020 – Second Nagorno-Karabakh War : Azerbaijani forces defeated the self-proclaimed Republic of Artsakh at the Battle of Shusha, reclaiming the town of Shusha after 28 years.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://blog.bosscher.ch/posts/openstick/"&gt;What I run on my $10 USD OpenStick homelab&lt;/a&gt; — A tour of the self-hosted software (AdGuard Home, the Zeroclaw AI agent harness, Cloudflared, Beszel) that runs on a $10 ARM stick with 512 MB of RAM running Debian. (&lt;a href="https://news.ycombinator.com/item?id=50406670"&gt;discussion&lt;/a&gt;, 601 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you"&gt;Apple's grey list: Words and phrases your iPhone won't help you spell&lt;/a&gt; — Research by Derik Kauffman found a list of more than 100,000 words and phrases, some politically charged, that Apple's predictive text won't complete, which Kauffman called a "light-touch form of censorship." (&lt;a href="https://news.ycombinator.com/item?id=50406111"&gt;discussion&lt;/a&gt;, 474 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hunch.net/?p=13764006"&gt;The end of Microsoft Research's AI Frontiers group&lt;/a&gt; — A founder of the ~50-person group describes its reorg into Microsoft AI, whose scaling-first philosophy he considers incompatible with research and argues undervalues returns to research. (&lt;a href="https://news.ycombinator.com/item?id=50406563"&gt;discussion&lt;/a&gt;, 464 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again"&gt;Claude Code's "Don't Ask Again" exposes passwords in 1,122 public GitHub files&lt;/a&gt; — Per the title, Claude Code's "Don't Ask Again" permission option led to passwords appearing in over a thousand public GitHub files. (&lt;a href="https://news.ycombinator.com/item?id=50407882"&gt;discussion&lt;/a&gt;, 422 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://caleb.software/posts/claude-to-pi.html"&gt;Goodbye Claude, Hello Pi&lt;/a&gt; — A longtime Claude Code user explains moving to the Pi harness over accumulated frustrations, including IDE integration limits, frequent system-prompt changes across 244 releases this year, and tool-description overhead. (&lt;a href="https://news.ycombinator.com/item?id=50410107"&gt;discussion&lt;/a&gt;, 353 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/fjGgrzAkpSDouLwfx/illegible-problems-as-the-2027-political-boss-fight"&gt;"Illegible problems" as the 2027 political boss fight&lt;/a&gt; by Raemon — Argues that the Hugging Face outbreak made rogue AI legible to politicians, but that harder, illegible AI safety problems remain, so legislation must work without relying on safety cases or human judgment. (154 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/9ixerpx4DCQTaRYCz/five-types-of-corrigibility-projects-i-don-t-want-to-fund"&gt;Five Types of "Corrigibility Projects" I Don't Want to Fund&lt;/a&gt; by Max Harms — A Corrigibility Research Fund evaluator describes recurring grant-application patterns he rejects, such as AI-generated slop, agent "governance layers," and unrelated existing projects relabeled as corrigibility. (121 karma)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/was-mossadegh-a-liberal-democratizing-force.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=was-mossadegh-a-liberal-democratizing-force"&gt;Was Mossadegh a liberal, democratizing force?&lt;/a&gt; — Citing Simon Sebag Montefiore, Tyler Cowen argues Mossadegh grew increasingly authoritarian, so the story of Iran being on a democratic path before the 1953 coup is wrong.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-succession-plan.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-anthropic-succession-plan"&gt;The Anthropic succession plan?&lt;/a&gt; — Quoting Rajesh Achanta, Tyler Cowen notes that each Anthropic co-founder keeps a ranked list of up to ten potential heirs to their seat in a Founder LLC, which makes succession about inheriting control of the company's direction rather than choosing CEOs.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/ten-outstanding-marginal-revolution-posts-reasoning-originality-and-explanatory-power.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ten-outstanding-marginal-revolution-posts-reasoning-originality-and-explanatory-power"&gt;What are the Best MR Posts?&lt;/a&gt; — Alex Tabarrok shares a ChatGPT-written ranking of outstanding Marginal Revolution posts, led by the vaccine-capacity post "We Must Go Big," Cowen's "The fallacy of mood affiliation," and "First Dose First."&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-08.html"/>
-    <published>2026-11-08T07:00:00-05:00</published>
   </entry>
 </feed>
