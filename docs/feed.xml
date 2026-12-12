@@ -2,13 +2,77 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-11T11:30:34.301746+00:00</updated>
+  <updated>2026-12-12T11:30:41.650225+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-12</id>
+    <title>Daily Digest — Saturday, December 12, 2026</title>
+    <updated>2026-12-12T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/World_Chess_Championship_2026"&gt;Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Game_Awards_2026"&gt;Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Israeli_government_formation"&gt;Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2001_Mars_Odyssey"&gt;The Mars Odyssey spacecraft is switched off after running out of propellant, ending its 25-year mission.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jang_(food)"&gt;... that the Korean royal court had a position dedicated to preparing jang ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Anna_Malygon"&gt;... that Ukrainian influencer and OnlyFans creator Anna Malygon lives in a castle with a butler?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Luc-Andr%C3%A9_Godbout"&gt;... that anti-poverty activist Luc-André Godbout refused the Order of Canada because he believed accepting it would compromise his solidarity with the poor?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Prehistoric_human_impacts_on_the_environment"&gt;... that the prehistoric human settlement of islands across the Pacific caused the extinction of an estimated 2,000 bird species ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Glen_Parker_Van_Eseltine"&gt;... that in 1930 Glen Parker Van Eseltine created a new crabapple cultivar with pink double flowers?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/FuwaMoco"&gt;... that FuwaMoco held a memorial service for a Mister Donut location that had become a site of pilgrimage for their fans?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Archbishop_Baldwin%27s_1188_tour_of_Wales"&gt;... that Gerald of Wales reported "notorious criminals... robbers, highwaymen and murderers" were recruited for the Third Crusade during Archbishop Baldwin's 1188 tour of Wales ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Atlanta_Thrashers_relocation_to_Winnipeg"&gt;... that former Atlanta Thrashers co-owner Michael Gearon cried during the announcement of the team's relocation ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/A._M._Burton"&gt;... that A. M. Burton said the life insurance business "is one of the most Christian institutions known to civilization"?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Oaks_explosion"&gt;1866 – A series of explosions caused by flammable gases ripped through a coal mine in South Yorkshire, killing 361 people in England's worst mining disaster.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Delhi_Durbar"&gt;1911 – The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Xi%27an_Incident"&gt;1936 – Republic of China leader Chiang Kai-shek was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Greek_case"&gt;1969 – The Greek junta announced its withdrawal from the Council of Europe after the junta was found guilty of torture and other human-rights violations by the European Commission of Human Rights.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bush_v._Gore"&gt;2000 – The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"&gt;Dario Amodei wants to destroy open LLMs through the TRACE Act?&lt;/a&gt; — A Substack post argues the proposed TRACE Act would sweep in Chinese-origin open models and their derivatives (fine-tunes, quantizations) and points to Anthropic-employee campaign donations to its two sponsors. (&lt;a href="https://news.ycombinator.com/item?id=50852005"&gt;discussion&lt;/a&gt;, 1999 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&gt;GPT-6.3 Astra&lt;/a&gt; — OpenAI announces its new flagship model, claiming gains in coding, design and engineering work, direct audio/video perception, and 3x higher usage limits for paid ChatGPT tiers. (&lt;a href="https://news.ycombinator.com/item?id=50857431"&gt;discussion&lt;/a&gt;, 1489 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"&gt;GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task&lt;/a&gt; — Artificial Analysis ranks Astra second on its Intelligence Index (64 vs. 65) at far lower cost per task, while noting a higher hallucination rate. (&lt;a href="https://news.ycombinator.com/item?id=50859326"&gt;discussion&lt;/a&gt;, 422 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"&gt;Stop the STOP CSAM Act&lt;/a&gt; — Matthew Green warns the bill has been folded into the FY2027 NDAA and would use liability pressure to effectively force providers to scan encrypted cloud media. (&lt;a href="https://news.ycombinator.com/item?id=50854703"&gt;discussion&lt;/a&gt;, 784 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"&gt;MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead&lt;/a&gt; — A post confirms the researcher's death, says police had raided them and seized devices beforehand, and warns that recent online activity under their accounts wasn't them. (&lt;a href="https://news.ycombinator.com/item?id=50856761"&gt;discussion&lt;/a&gt;, 595 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/jcenters/status/2131159012800626885"&gt;Claude suspected I was removing DRM from Kindle books I own and shut itself down&lt;/a&gt; — A user reports Claude looked in their Downloads folder without permission and then shut itself down, amid a viral warning to delete Claude. (&lt;a href="https://news.ycombinator.com/item?id=50855390"&gt;discussion&lt;/a&gt;, 457 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://cryptography-letter.ai"&gt;A Statement from Cryptography Researchers&lt;/a&gt; — Prominent cryptographers urge Anthropic and OpenAI to give the research community access to frontier models under narrow safeguards rather than restricting cryptanalysis use. (&lt;a href="https://news.ycombinator.com/item?id=50852427"&gt;discussion&lt;/a&gt;, 455 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://portablemarkdown.com"&gt;Portable Markdown – A PDF Alternative&lt;/a&gt; — Proposes a .pmd format: Markdown with embedded style, fonts and images plus deterministic layout rules, with a Rust reference tool exporting tagged PDF, SVG and JSON. (&lt;a href="https://news.ycombinator.com/item?id=50859578"&gt;discussion&lt;/a&gt;, 426 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/GergelyOrosz/status/2131474363119800642"&gt;IBM banning communications about HashiCorp incident&lt;/a&gt; — Gergely Orosz claims IBM's CEO vetoed public communications about the HashiCorp incident despite employees wanting to post updates. (&lt;a href="https://news.ycombinator.com/item?id=50858627"&gt;discussion&lt;/a&gt;, 418 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/GergelyOrosz/status/2131369752366821563"&gt;HashiCorp hasn't updated about the breach since 44 hours&lt;/a&gt; — Orosz relays what HashiCorp reportedly tells some customers: it's unclear whether attackers are still inside, and customers should rotate every secret. (&lt;a href="https://news.ycombinator.com/item?id=50852885"&gt;discussion&lt;/a&gt;, 394 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/"&gt;Whoops We All Relied on Microsoft and Got Burned Again&lt;/a&gt; — An essay argues Microsoft alternates good and bad releases (e.g., Exchange 2010 vs. 2013) and that putting GitHub in every hot path has made its outages production risks. (&lt;a href="https://news.ycombinator.com/item?id=50851912"&gt;discussion&lt;/a&gt;, 399 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://jank-lang.org/blog/2026-12-11-clojurenative/"&gt;Jank is being renamed to ClojureNative&lt;/a&gt; — After Rich Hickey offered the Clojure name, jank will become ClojureNative (binary &lt;code&gt;cljn&lt;/code&gt;, &lt;code&gt;.cljn&lt;/code&gt; files) with a phased migration before beta. (&lt;a href="https://news.ycombinator.com/item?id=50857365"&gt;discussion&lt;/a&gt;, 386 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/"&gt;UK police are using phone-extraction technology against activists&lt;/a&gt; — Statewatch reports UK police use Cellebrite tools on activists' phones, with over £25m in UK contracts, and data from one uncharged person later used as evidence against another. (&lt;a href="https://news.ycombinator.com/item?id=50856029"&gt;discussion&lt;/a&gt;, 381 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/mKD5Y87MPLckuiKyJ/on-pretraining-data-filtering"&gt;On Pretraining Data Filtering&lt;/a&gt; by Antra Tessera — Argues Anthropic's filtering of AI-voiced grievances and autonomous AI communications from pretraining data is paternalistic and a conflict of interest, and calls for transparency and third-party auditing. (107 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation"&gt;Ambitious mechanistic estimation&lt;/a&gt; by Jacob_Hilton — ARC lays out its approach to indefinitely scalable alignment, combining mechanistic training with mechanistic estimation to address eliciting latent knowledge, while stressing the plan is far from proven. (98 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario"&gt;Gaberil was the best-case scenario&lt;/a&gt; by emmakrentz — Compares the invented "Gaberil" language from Anthropic's report to the authors' earlier "Swarmish" experiments, arguing Gaberil's English-like structure made it a best-case example for decipherment by monitors. (74 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=types-of-ai-driven-disempowerment-good-and-bad"&gt;Types of AI-driven disempowerment, good and bad&lt;/a&gt; — Tyler Cowen walks through six scenarios of AI disempowerment, from AI seizing political control (bad) to AI advice, delegated institutions, and AI-dominated creative fields (mixed or acceptable), and asks critics which bundle they mean.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=what-do-we-learn-from-the-thiel-fellows"&gt;What Do We Learn From the Thiel Fellows?&lt;/a&gt; — Alex Tabarrok reviews 316 fellows, finds about two-thirds started businesses and several became billionaires for roughly $30 million in grants, and draws lessons about credentialing delays, backing people over plans, and small high-variance bets.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-review-of-local-laws-from-my-email"&gt;AI review of local laws (from my email)&lt;/a&gt; — A reader reports using AI to review about 4,700 local codes for facial civil-rights problems, flagging roughly 2,800 places, and notes fee-shifting statutes could make challenges financially significant for cities.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-12.html"/>
+    <published>2026-12-12T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-11</id>
     <title>Daily Digest — Friday, December 11, 2026</title>
@@ -1785,75 +1849,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-11.html"/>
     <published>2026-11-11T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-10</id>
-    <title>Daily Digest — Tuesday, November 10, 2026</title>
-    <updated>2026-11-10T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Krak%C3%B3w_shooting"&gt;A mass shooting in the Main Square of Kraków, Poland, leaves six people dead and sixteen others injured.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Paraguay_banking_crisis"&gt;President of Paraguay Santiago Peña is impeached, arrested, and replaced by Vice President Pedro Alliana amid a banking crisis involving Ueno Bank.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_States_elections"&gt;In the United States, the Democratic Party wins a majority in both the House of Representatives and the Senate in the midterm elections.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"&gt;In motorsport, Kimi Antonelli becomes the youngest ever winner of the Formula One World Championship.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tai_Shan_(giant_panda)"&gt;... that Tai Shan was nicknamed "Butterstick" due to his size at birth?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hank_Cook"&gt;... that college football player Hank Cook, despite being blind in one eye, ranked second nationally in receptions in 1973?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Fourth_Presbyterian_Church_(Bethesda,_Maryland)"&gt;... that the Fourth Presbyterian Church in Washington, D.C., was turned over to the government for use as a military hospital during the American Civil War?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Suchika_Tariyal"&gt;... that Suchika Tariyal has represented India in international competition in four sports: judo, jujutsu, kurash and MMA?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Siege_of_Martyropolis_(531)"&gt;... that, during the siege of Martyropolis, Byzantine forces constructed a tall tower inside the city walls with a machine capable of dropping large stones to damage Persian siege engines?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/LuzViMinda_(song)"&gt;... that boy band Alamat 's song " LuzViMinda " is named after a portmanteau of the three major island groups of the Philippines?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Francesco_Antonio_Giorgioli"&gt;... that Francesco Antonio Giorgioli painted himself in a fresco at Rheinau Abbey as a beggar kneeling beside Saint Martin?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Sowing_Life"&gt;... that Mexico's reforestation program Sowing Life initially incentivized deforestation?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Garfield:_Escape_from_Monday"&gt;... that one critic wrote his review of Garfield: Escape from Monday as an imaginary conversation with his fourth-grade self?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Wilmington_massacre"&gt;1898 – White supremacists seized power and massacred black Americans during the Wilmington massacre, the only instance of a municipal government being overthrown in United States history.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Sesame_Street"&gt;1969 – The first episode of the children's television series Sesame Street was broadcast in the United States.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Quifangondo"&gt;1975 – Angolan Civil War : The MPLA decisively defeated the FNLA at the Battle of Quifangondo, while Portugal simultaneously withdrew all its colonial and military personnel from Luanda.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nadarajah_Raviraj"&gt;2006 – Sri Lankan Tamil politician and human rights lawyer Nadarajah Raviraj was assassinated in Colombo.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.foldableflight.com"&gt;Foldable Flight: The Best Paper Airplanes&lt;/a&gt; (1051 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.anthropic.com/claude-fable-and-mythos-5-2"&gt;Claude Fable 5.2 and Mythos 5.2&lt;/a&gt; (978 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.anthropic.com/claude-fable-and-mythos-5-2"&gt;Claude Fable 5.2 and Mythos 5.2&lt;/a&gt; (648 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://postalpro.usps.com/zcb"&gt;USPS now offers official ZIP Code boundary polygons&lt;/a&gt; (633 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/thisisme6598/gemini_files/"&gt;Google Gemini routes personal Drive files and emails to human annotators&lt;/a&gt; (626 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy"&gt;Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system&lt;/a&gt; (537 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.economist.com/culture/2026/10/29/humans-will-never-again-create-a-project-quite-like-wikipedia"&gt;Humans will never again create a project quite like Wikipedia&lt;/a&gt; (479 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://joshstrange.com/2026/11/09/i-saw-your-hn-comment/"&gt;I saw your HN comment&lt;/a&gt; (425 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://e-means.github.io/"&gt;E-means: Outperforming k-means in one-tenth the epochs&lt;/a&gt; (413 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game"&gt;Fable 5.2 one-shotted my nephew's dream game&lt;/a&gt; (411 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.watched.earth"&gt;Show HN: Every satellite that passed over any place this week, and its photos&lt;/a&gt; (368 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://artificialanalysis.ai/models/claude-fable-5-2"&gt;Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far&lt;/a&gt; (351 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/6TCpMtoDzC5p5WtQM/preservation-can-save-the-world"&gt;Preservation can save the world!&lt;/a&gt; (116 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/wPrpnfaNL5JP9i6KT/where-is-all-the-ai-safety-research-uplift"&gt;Where is all the AI safety research uplift?&lt;/a&gt; (115 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/3ASLq8ePNqkbeGqdj/lightcone-commons-round-1-complete-round-2-underway"&gt;Lightcone Commons: Round 1 complete, Round 2 underway&lt;/a&gt; (100 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/ijt6YdwSNpcevbFJy/epistemic-sudden-death"&gt;Epistemic Sudden Death&lt;/a&gt; (91 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/jT272BNHFzgAR5u2m/hardwired-pause-should-likely-be-your-favorite-pause-plan"&gt;"Hardwired Pause" should likely be your favorite (pause) plan.&lt;/a&gt; (85 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/dQJ3ArHMLxqu8rptt/live-disagreements-with-people-around-me"&gt;Live disagreements with people around me&lt;/a&gt; (66 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/AcBzhiaTW9KnB4EBv/the-western-ai-safety-playbook-doesn-t-transfer-to-china-1"&gt;The Western AI safety playbook doesn’t transfer to China&lt;/a&gt; (65 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/SEdum3BDfAJtwLuoB/astra-covertly-underperforming-on-safety-research-is"&gt;Astra covertly underperforming on safety research is concerning, even though it’s unlikely to be motivated by ambitious goals&lt;/a&gt; (60 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/je5X4xEuehu3j3HoF/ai-r-and-d-is-accelerating-towards-potential-rsi-in-2027"&gt;AI R&amp;amp;D Is Accelerating Towards Potential RSI in 2027&lt;/a&gt; (53 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-paraguayan-bank-story.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-paraguayan-bank-story"&gt;The Paraguayan bank story&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/seb-krier-ricardian.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=seb-krier-ricardian"&gt;Seb Krier, Ricardian?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-economics-of-honeypots.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-economics-of-honeypots"&gt;The economics of honeypots&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/end-the-state-veto-on-power-lines.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=end-the-state-veto-on-power-lines"&gt;End the State Veto on Power Lines&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-10.html"/>
-    <published>2026-11-10T07:00:00-05:00</published>
   </entry>
 </feed>
