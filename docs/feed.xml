@@ -2,13 +2,67 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-13T11:30:29.470187+00:00</updated>
+  <updated>2026-12-14T11:30:32.246062+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-14</id>
+    <title>Daily Digest — Monday, December 14, 2026</title>
+    <updated>2026-12-14T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"&gt;Explosions at an explosives manufacturing plant in Barič, Serbia,  kill at least 13 people and injure more than 1,700 others.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/World_Chess_Championship_2026"&gt;Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Game_Awards_2026"&gt;Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Israeli_government_formation"&gt;Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/K%C3%B4r%C3%AAdugaw"&gt;... that kôrêdugaw are sacred clowns who wear trash and impart wisdom?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dusky_sengi"&gt;... that Sena people hunt dusky sengis by forcing them into funnel traps ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Intercity_Transit"&gt;... that Intercity Transit switched all of its bus service to reservation-only during the COVID-19 pandemic?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lee_Sang-ah"&gt;... that Lee Sang-ah asked for the release of the horror film she starred in to be timed to the 40th anniversary of her acting debut?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/African_buffalo"&gt;... that female African buffaloes exhibit "voting" behaviour to decide where the herd forages?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/I%27ll_Be_Seeing_You_(play)"&gt;... that playwright Martin Sherman made his acting debut in the play I'll Be Seeing You at the age of 87?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Counter-Strike_surfing"&gt;... that the creator of Counter-Strike surfing became emotional when he later realized it had saved people's lives?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bringing_Up_Buster"&gt;... that in an episode of Arrested Development, a character screams a bleeped-out alphabet?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dota_O_Ako"&gt;... that a decade after a Filipino rapper sang about having to choose between DotA and his girlfriend, Netflix hired him to write a song about choosing both?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Toledo_War"&gt;1836 – The Toledo War, a mostly bloodless territorial dispute between Ohio and the Michigan Territory, was unofficially ended with a resolution passed by the controversial "Frostbitten Convention".&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition"&gt;1911 – Norwegian explorer Roald Amundsen and his team became the first people to reach the South Pole.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Gianni_Schicchi"&gt;1918 – Giacomo Puccini 's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/December_14,_1998,_Albanian%E2%80%93Yugoslav_border_ambush"&gt;1998 – Kosovo War : Yugoslav forces ambushed a group of Kosovo Liberation Army militants attempting to smuggle weapons into Yugoslavia from Albania.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/George_W._Bush_shoe-throwing_incident"&gt;2008 – Iraq War : Shoes were tossed at U.S. president George W. Bush during his joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://gravitylinux.org/blog/m4-release/"&gt;Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release&lt;/a&gt; — Gravity Linux announces an alpha for M4-class Macs and the MacBook Neo with Vulkan 1.4 and D3D12 GPU support, running AAA games like Elden Ring at 40-45fps on an M4 Mac mini, with known limits such as a non-working fingerprint reader and untested devices gated behind a developer mode. (&lt;a href="https://news.ycombinator.com/item?id=50880229"&gt;discussion&lt;/a&gt;, 581 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"&gt;First steps on a new server&lt;/a&gt; — A practical checklist for setting up a fresh Debian server: non-root user, dotfiles, SSH keys, timezone/locale, ufw firewall, unattended upgrades, and fail2ban. (&lt;a href="https://news.ycombinator.com/item?id=50876802"&gt;discussion&lt;/a&gt;, 557 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"&gt;Young viewers are losing interest in AI-made content&lt;/a&gt; — A report, going by the title, that young audiences are rapidly losing interest in AI-generated content. (&lt;a href="https://news.ycombinator.com/item?id=50883914"&gt;discussion&lt;/a&gt;, 518 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"&gt;As medical bills crush Americans, healthcare CEOs take home $4.3B&lt;/a&gt; — A Stat analysis finds CEOs of 237 top healthcare companies averaged $17 million in 2025, up 19%, with Regeneron's Leonard Schleifer topping the list at $514 million. (&lt;a href="https://news.ycombinator.com/item?id=50875995"&gt;discussion&lt;/a&gt;, 487 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://vurt.org/articles/leaving-canonical/"&gt;I'm leaving Canonical and planning to support open source software in Namibia&lt;/a&gt; — Canonical's head of documentation reflects on growing the docs team from four people to 40 over five and a half years before leaving on 31 December 2026. (&lt;a href="https://news.ycombinator.com/item?id=50882876"&gt;discussion&lt;/a&gt;, 473 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.sid.ai/research/llm-output-vs-human-text"&gt;AI is writing the equivalent of the public internet every 15 days&lt;/a&gt; — A SID Research paper estimates LLMs will have generated about 1.7x as many output tokens as humans have written across all digital sources by December 2026, with an indexed-web's worth of output every 15 days in 2026. (&lt;a href="https://news.ycombinator.com/item?id=50879862"&gt;discussion&lt;/a&gt;, 418 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://iforgot.apple.com/"&gt;Apple's password reset was offline with error 503&lt;/a&gt; — Apple's iForgot password reset page was returning a 503 error. (&lt;a href="https://news.ycombinator.com/item?id=50875702"&gt;discussion&lt;/a&gt;, 383 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"&gt;I turned my hometown into a 144 km² open world by talking to an old Echo Dot&lt;/a&gt; — The author built a 3D game of Kudowa-Zdrój, Poland, almost entirely by voice via an Alexa-to-Codex setup, using OpenStreetMap data, Blender, and Three.js. (&lt;a href="https://news.ycombinator.com/item?id=50876644"&gt;discussion&lt;/a&gt;, 377 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50876124"&gt;Ask HN: Best podcasts of 2026?&lt;/a&gt; — An Ask HN thread seeking podcast recommendations, with the poster listing favorites such as Stratechery, Sean Carroll's Mindscape, and Philosophize This!. (&lt;a href="https://news.ycombinator.com/item?id=50876124"&gt;discussion&lt;/a&gt;, 365 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=what-ive-been-reading-300"&gt;What I've been reading&lt;/a&gt; — Tyler Cowen's reading notes, praising Sarah Perry's Death of an Ordinary Man and Hermione Lee's Anita Brookner biography, critiquing Rahel Jaeggi's Progress and Regression, and recommending Alznauer on Hegel and Mounk's The Dispensable Human.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=questions-that-are-increasingly-asked"&gt;Questions that are increasingly asked&lt;/a&gt; — Citing Joshua Saxe, Cowen asks why millions of AI agents are doing little damage if misalignment is the main risk, noting that harm so far comes from humans misusing AI rather than rogue agents.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments"&gt;Dealing with robots and existential risk (from the comments)&lt;/a&gt; — A commenter proposes keeping robots off the internet and giving them physical kill-switches, and argues for maintaining non-internet alternatives like cash.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-14.html"/>
+    <published>2026-12-14T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-13</id>
     <title>Daily Digest — Sunday, December 13, 2026</title>
@@ -1769,69 +1823,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-13.html"/>
     <published>2026-11-13T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-12</id>
-    <title>Daily Digest — Thursday, November 12, 2026</title>
-    <updated>2026-11-12T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Novaya_Gazeta"&gt;Novaya Gazeta, one of Russia's oldest and most prominent independent newspapers, closes under pressure from the Russian authorities.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_NASCAR_Cup_Series"&gt;In stock car racing, Kyle Larson wins the NASCAR Cup Series.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Krak%C3%B3w_shooting"&gt;A mass shooting in the Main Square of Kraków, Poland, leaves six people dead and sixteen others injured.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Paraguay_banking_crisis"&gt;President of Paraguay Santiago Peña is impeached, arrested, and replaced by Vice President Pedro Alliana amid a banking crisis involving Ueno Bank.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Light_Square"&gt;... that Light Square contains Adelaide 's only marked grave not located in a cemetery?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Russ_Crandall"&gt;... that Russ Crandall served as a U.S. Navy translator, ran a food blog, wrote a New York Times best-selling cookbook, and is now a gaming YouTuber?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Singapore_Comic_Con"&gt;... that Singapore Comic Con hosted Marvel Comics ' first convention exhibition in Asia in 2010?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Terrell_Creek_(Washington)"&gt;... that Terrell Creek smells like sulfur at certain times of year?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mukawir"&gt;... that Handel's Messiah was performed in the Jordanian village of Mukawir, with a background view of the ancient fortress where John the Baptist was beheaded ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nate_Sheppard"&gt;... that, after future Blue Devils player Nate Sheppard broke his leg during a high school football game, he hopped for 40 yards (37 m) on the other leg?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nathan%27s_parable"&gt;... that in Nathan's parable, the prophet got King David to sentence himself by telling him about a rich man who stole a poor man's only lamb?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bohemond_V_of_Antioch"&gt;... that Bohemond V 's attempts to avenge his brother's murder threatened the interests of the Catholic Church?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Yu-Gi-Oh!:_The_Abridged_Series"&gt;... that Yu-Gi-Oh!: The Abridged Series was renamed Yu-Gi-Oh!: The Cancelled Series because of its numerous copyright issues?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Corozal_(dredger)"&gt;1911 – The Corozal, at the time the most powerful dredger ever built, was launched in Renfrew, Scotland, for service in the construction of the Panama Canal.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1956_Rafah_massacre"&gt;1956 – Suez Crisis : During an invasion of Rafah, Israeli soldiers shot and killed an estimated 111 Palestinian refugees and local inhabitants.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Last_of_the_Summer_Wine"&gt;1973 – The first episode of Last of the Summer Wine, the longest-running television sitcom in history, premiered on the BBC.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/American_Airlines_Flight_587"&gt;2001 – American Airlines Flight 587 crashed into residential buildings shortly after takeoff from John F. Kennedy International Airport in New York, killing 265 people.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2006_South_Ossetian_independence_referendum"&gt;2006 – South Ossetia held a referendum on independence from Georgia; more than 99 percent of voters were in favour of maintaining the region's status as a de facto independent state.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad"&gt;Nvidia is preparing to oust Jensen Huang&lt;/a&gt; (1068 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://pietromiotti.com/latest/maya-site"&gt;My AI agents found an unmapped Maya site?&lt;/a&gt; (996 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/aws/aws-emulator"&gt;AWS emulator&lt;/a&gt; (868 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/"&gt;United Airlines bans AI agents from booking flights on behalf of travelers&lt;/a&gt; (564 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/"&gt;A false smoke alarm almost drowned Jane Street's only NYC datacenter&lt;/a&gt; (501 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.mcmillen.dev/sigbovik/"&gt;93% of paint splatters are valid Perl programs (2019)&lt;/a&gt; (455 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"&gt;Gemini Decisions API&lt;/a&gt; (444 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://av.github.io/safe-sand/"&gt;Hyper-Realistic Sand with WebGL2&lt;/a&gt; (394 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html"&gt;Jensen Huang said to have had relationship with executive who reports to him&lt;/a&gt; (370 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.theverge.com/tech/1012372/tv-privacy-acr-questions"&gt;I asked every TV manufacturer 17 questions about how they spy on you&lt;/a&gt; (359 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/bqc7CCGBSf93bk7f7/fable-5-2-is-a-step-change-in-situational-awareness"&gt;Fable 5.2 is a Step Change in Situational Awareness&lt;/a&gt; (152 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/mepsi7JNKYejq9wry/eval-awareness-vs-eval-paranoia"&gt;Eval Awareness vs. Eval Paranoia&lt;/a&gt; (64 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/Nr6fksEqqxNpdz6rk/the-chain-lens-interim"&gt;The Chain Lens [interim]&lt;/a&gt; (60 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/spying-makes-a-comeback.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=spying-makes-a-comeback"&gt;Spying makes a comeback&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/uk-fact-of-the-day-9.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=uk-fact-of-the-day-9"&gt;UK fact of the day&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/what-should-i-ask-simon-sebag-montefiore.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=what-should-i-ask-simon-sebag-montefiore"&gt;What should I ask Simon Sebag Montefiore?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/experimentally-validated-digital-twins.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=experimentally-validated-digital-twins"&gt;Experimentally validated digital twins&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/richard-posner-rip.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=richard-posner-rip"&gt;Richard Posner, RIP…&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-12.html"/>
-    <published>2026-11-12T07:00:00-05:00</published>
   </entry>
 </feed>
