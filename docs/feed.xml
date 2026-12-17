@@ -2,13 +2,80 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-16T11:30:37.867803+00:00</updated>
+  <updated>2026-12-17T11:30:52.863318+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-17</id>
+    <title>Daily Digest — Thursday, December 17, 2026</title>
+    <updated>2026-12-17T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Raoni_Metuktire"&gt;Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Huining_earthquake"&gt;At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"&gt;Explosions at an explosives manufacturing plant in Barič, Serbia,  kill at least 14 people and injure more than 1,700 others.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cho_Hee-dae"&gt;The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ana_Correia_da_Veiga"&gt;... that Ana Correia da Veiga briefly raised a clenched fist upon being sworn in as the first black member of parliament in Luxembourg?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Riot_in_Ephesus"&gt;... that an inscription confirms that a guild of silversmiths existed in Ephesus, where, according to the Acts of the Apostles, silversmiths incited a riot over Paul the Apostle 's preaching?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mirei_Sasaki"&gt;... that future actress Mirei Sasaki appeared in Taiwanese news footage when she was a child fleeing an earthquake in her underwear?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Sayori"&gt;... that a writer for IGN Japan viewed a character 's suicide in Doki Doki Literature Club! to be ethical?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Civilian_Conservation_Corps_Camp_S-90"&gt;... that a U.S. government work camp in the Adirondack Mountains featured a 6-by-30-foot (1.8 by 9.1 m) mural painted by a camp enrollee?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pickett_Fire"&gt;... that strong winds caused the Pickett Fire to "virtually double" in size one night?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Maria_Anna_of_Sulzbach"&gt;... that Maria Anna of Sulzbach, Duchess of Bavaria, hid a Prussian envoy in her garden palace to help stop Austria from taking parts of Bavaria?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Robert_A._Young_Federal_Building"&gt;... that a former warehouse and medical dispensary became the "St. Louis Pentagon" in the 1960s?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/GrammaCrackers"&gt;... that GrammaCrackers became a Minecraft YouTuber to raise money for her grandson's cancer treatment?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Sack_of_Rome_(546)"&gt;546 – Gothic War : Rome was sacked by the Ostrogoths led by Totila after a year-long siege.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Darwin_rebellion"&gt;1918 – About 1,000 demonstrators marched on Government House in Darwin, Australia, where they burned an effigy of Administrator John Gilruth and demanded his resignation.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d%27%C3%A9tat"&gt;1926 – A coup d'état by the Lithuanian military replaced the democratically elected President Kazys Grinius with Antanas Smetona.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/We_Charge_Genocide"&gt;1951 – The Civil Rights Congress presented a document to the United Nations Genocide Convention charging the United States government with genocide against African Americans.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning"&gt;2016 – The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://annas-archive.gl/"&gt;The end of Anna's Archive&lt;/a&gt; — The shadow library says an apparent enforcement action locked its volunteers out of their servers and donations, likely ending operations, though volunteers and some companies hold backups of most of the data. (&lt;a href="https://news.ycombinator.com/item?id=50924202"&gt;discussion&lt;/a&gt;, 3328 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50927980"&gt;Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving&lt;/a&gt; — Canada's new Lawful Access Act prompted VPN provider Windscribe to announce it is pulling out of the country, and the bill was opposed by all opposition parties. (&lt;a href="https://news.ycombinator.com/item?id=50927980"&gt;discussion&lt;/a&gt;, 1686 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50927814"&gt;I don't want your goddamn Claude output&lt;/a&gt; — A rant against colleagues pasting long AI-generated text and asking others to verify or act on it. (&lt;a href="https://news.ycombinator.com/item?id=50927814"&gt;discussion&lt;/a&gt;, 1591 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ownyourphone.org/"&gt;Own Your Phone&lt;/a&gt; — A campaign for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or warranty loss. (&lt;a href="https://news.ycombinator.com/item?id=50925154"&gt;discussion&lt;/a&gt;, 1324 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"&gt;Gemini Titanium&lt;/a&gt; — Google's frontier cybersecurity model, available to approved partners, reportedly found 140 previously unknown Chromium vulnerabilities and sped up pentesting work at Wiz and Mandiant. (&lt;a href="https://news.ycombinator.com/item?id=50921547"&gt;discussion&lt;/a&gt;, 711 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"&gt;Google to pay $1B, let schools opt out of AI mode in FTC settlement&lt;/a&gt; — Per the title, Google will pay $1 billion and let schools opt out of AI mode as part of an FTC settlement. (&lt;a href="https://news.ycombinator.com/item?id=50921426"&gt;discussion&lt;/a&gt;, 599 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/saadkamal/opensky"&gt;Opensky – Open-source alternative to OpenAI Skydive&lt;/a&gt; — A free desktop AI agent for macOS, Windows and Linux that operates apps by voice or text, with options to use your own API key or keep everything local. (&lt;a href="https://news.ycombinator.com/item?id=50920909"&gt;discussion&lt;/a&gt;, 533 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.fast.ai/posts/2026-12-09-problem-finding/"&gt;AI undermines decades of research on effective problem solving&lt;/a&gt; — Argues that research shows problem finding is the hard part of problem solving, whereas current AI models are built to solve already well-defined problems. (&lt;a href="https://news.ycombinator.com/item?id=50921804"&gt;discussion&lt;/a&gt;, 525 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.allstate.com/serviceupdate"&gt;Allstate has been attacked almost continuously by AI tools&lt;/a&gt; — Per the title, Allstate reports near-continuous attacks by AI tools. (&lt;a href="https://news.ycombinator.com/item?id=50921788"&gt;discussion&lt;/a&gt;, 506 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"&gt;Tapping Don't Allow did not stop an app from accessing camera in iOS&lt;/a&gt; — A writeup of CVE-2026-86990, where a camera daemon used another app's permission without checking the sender, letting a sandboxed app get live camera frames; Apple fixed it on 26 October 2026. (&lt;a href="https://news.ycombinator.com/item?id=50924548"&gt;discussion&lt;/a&gt;, 489 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"&gt;Micron and Apple expand partnership with American-made memory&lt;/a&gt; — About $8.5 billion in commitments for LPDDR5X memory for Apple's in-house 5G modems, built at Micron's Virginia fab starting in 2028. (&lt;a href="https://news.ycombinator.com/item?id=50920167"&gt;discussion&lt;/a&gt;, 484 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://windscribe.com/blog/windscribe-is-leaving-canada/"&gt;Windscribe Is Leaving Canada&lt;/a&gt; — The VPN provider says Bill C-22 can force it to store up to six months of user metadata in secret, so it is moving its headquarters to an undisclosed country. (&lt;a href="https://news.ycombinator.com/item?id=50926931"&gt;discussion&lt;/a&gt;, 481 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://seclists.org/oss-sec/2026/q4/1214"&gt;Linux privilege escalation on every kernel from v4.20&lt;/a&gt; — "Dirty Wrap" (CVE-2026-145930) is a kTLS bug letting unprivileged users overwrite the page cache and gain root; fixes shipped for stable branches and blocking the tls module is a mitigation. (&lt;a href="https://news.ycombinator.com/item?id=50928210"&gt;discussion&lt;/a&gt;, 455 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b"&gt;Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit&lt;/a&gt; — Per the title, Lutnick demanded a 15% stake in Samsung ahead of last year's U.S.-South Korea summit. (&lt;a href="https://news.ycombinator.com/item?id=50918608"&gt;discussion&lt;/a&gt;, 418 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://redis.io/blog/security-incident-redis-development-systems-122026/"&gt;Redis confirms breach: 8.4 MB of backups from 26 customer databases taken&lt;/a&gt; — An attacker used compromised GitHub tokens to add malicious workflows and took backups from 26 entry-level databases; no tampering with packages or images is confirmed, and signing keys were rotated. (&lt;a href="https://news.ycombinator.com/item?id=50923985"&gt;discussion&lt;/a&gt;, 375 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869"&gt;Hebrew Wikipedia's Erasure of Palestinians&lt;/a&gt; — Per the title, an academic article on how Hebrew Wikipedia erases Palestinians. (&lt;a href="https://news.ycombinator.com/item?id=50923220"&gt;discussion&lt;/a&gt;, 352 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai"&gt;My Statement for Rhode Island v. OpenAI&lt;/a&gt; by Geoffrey Irving — A statement for the court case arguing that AI capabilities are advancing fast and can't be reliably measured, that no known technique protects against catastrophic misbehavior, and that AI progress must be stopped to develop safety techniques. (121 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/ehK3em3HxLe4TGGpi/dario-amodei-downplays-misalignment-and-existential-ai-risks"&gt;Dario Amodei Downplays Misalignment and Existential AI Risks&lt;/a&gt; by Zvi — Collects reactions to Amodei's TIME and 60 Minutes appearances, including a report that Anthropic's alignment researchers are more concerned than he is and criticism of his dismissal of probability estimates. (81 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/6M6s6A4GbaNwCvwpA/add-variance-when-you-re-losing"&gt;Add variance when you're losing&lt;/a&gt; by Maxwell Peterson — Explains with examples from football, soccer, Go, politics and poker that the trailing side should seek variance while the leader should decline it. (58 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=where-do-the-very-talented-women-end-up"&gt;Where do the very talented women end up?&lt;/a&gt; — Highlights a paper using Norwegian and Swedish data finding women in 1970 were cognitively overqualified across most jobs, with falling barriers by 2020 raising high-ability women's earnings but yielding modest aggregate output gains.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=google-on-the-brink"&gt;&lt;em&gt;Google on the Brink&lt;/em&gt;&lt;/a&gt; — Recommends the Vise and Malseed book as a serious, very good history of Google's road to superintelligence, quoting Larry Page on opportunity cost.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-in-science-early-insights"&gt;AI in science: early insights&lt;/a&gt; — Shares a Google DeepMind paper finding broad AI adoption in science, self-reported savings of about 8 hours per week, and bottlenecks shifting downstream toward verification.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-17.html"/>
+    <published>2026-12-17T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-16</id>
     <title>Daily Digest — Wednesday, December 16, 2026</title>
@@ -1769,68 +1836,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-17.html"/>
     <published>2026-11-17T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-16</id>
-    <title>Daily Digest — Monday, November 16, 2026</title>
-    <updated>2026-11-16T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia CEO Jensen Huang resigns amidst allegations of being targeted by a Chinese spy and of having extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Salvadoran_military_intervention_in_Haiti"&gt;The Salvadoran military intervention in Haiti intensifies with airstrikes on 400 Mawozo 's alleged headquarters and a deployment to the Sylvio Cator Stadium.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/SS_United_States"&gt;American ocean liner SS United States is scuttled in the Gulf of Mexico to create the largest artificial reef.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_End_of_Everything_(Harrison_novel)"&gt;The End of Everything by M. John Harrison wins the Booker Prize.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Khalili_astrolabe"&gt;... that an engraving on the Khalili astrolabe uses hoopoe birds to represent the sultans of small kingdoms?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2018_visit_by_Catherine_Connolly_to_Syria"&gt;... that a 2018 trip to Syria by future Irish president Catherine Connolly resurfaced as a point of controversy and scrutiny in the 2025 Irish presidential election ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_TEAM"&gt;... that the Theater of the Emerging American Moment drew inspiration for RoosevElvis from Thelma &amp;amp; Louise, Elvis impersonators, and Theodore Roosevelt's "grandmotherly" voice?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jeju_Fortress"&gt;... that the walls of Jeju Fortress were destroyed to create a port?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kanagawa_Shimbun"&gt;... that the Kanagawa Shimbun was criticized for sponsoring a concert at a US military base on the anniversary of the atomic bombing of Nagasaki?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Alexis_Nikole_Nelson"&gt;... that Alexis Nikole Nelson won the inaugural James Beard Award for Social Media Account?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Toluca_FC"&gt;... that Toluca won their first international title without playing a final?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Emily_Stonington"&gt;... that while her house was being built, Montana politician Emily Stonington lived in a tepee which she sewed together herself?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Great_cake"&gt;... that the great cakes of early modern England could be over 1 metre (3.3 ft) wide?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Vlad_the_Impaler"&gt;1476 – With the help of Stephen III and Stephen Báthory, Vlad the Impaler ousted Basarab the Old and became the ruler of Wallachia for the third time.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)"&gt;1632 – Gustavus Adolphus, King of Sweden, was killed at the Battle of Lützen during the Thirty Years' War.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_First_Salute"&gt;1776 – American Revolutionary War : A Dutch fort on Sint Eustatius fired The First Salute to the brig Andrew Doria of the Continental Navy, marking the first international recognition of the American flag.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hoxne_Hoard"&gt;1992 – The largest hoard of Roman silver and gold in Britain was found in the village of Hoxne in Suffolk.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/El_Dorado_Fire"&gt;2020 – The El Dorado Fire in California, United States, was extinguished after 71 days, having destroyed 20 structures and killed one firefighter.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://jakub.jankiewicz.org/blog/ai-code-open-source/"&gt;All AI-generated code should be Open Source&lt;/a&gt; (1172 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://qwen.ai/blog?id=qwen4-max"&gt;Qwen4-Max&lt;/a&gt; (575 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html"&gt;Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests&lt;/a&gt; (563 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html"&gt;Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business&lt;/a&gt; (500 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/"&gt;The MacBook Pro's OLED PWM problem&lt;/a&gt; (486 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://iter.ca/post/ubo-uxss/"&gt;Universal XSS in uBlock Origin from website-driven element picker&lt;/a&gt; (405 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bruceroettgers.eu/blog/protomaps/"&gt;Protomaps: Self-hosting map tiles has gotten cheap and easy&lt;/a&gt; (359 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://pub.cba.mit.edu/863.26/site/"&gt;How to make almost anything&lt;/a&gt; (355 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-great-human-centipede-that-is-ai-twitter"&gt;The great human centipede that is AI Twitter&lt;/a&gt; (187 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/FX2xcrsqBYonLfoge/alignment-train-test-splits-should-be-sacred"&gt;Alignment 'train/test splits' should be sacred&lt;/a&gt; (85 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/4zbvagnfFsJbkSxij/easier-to-be-good"&gt;Easier To Be Good&lt;/a&gt; (79 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/JoCHxFZDQuBXZAm3t/why-so-many-arguments-about-human-nature"&gt;Why so many arguments about human nature?&lt;/a&gt; (60 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/hvDpcoLqpHvQEmx8B/giving-up-on-saving-the-world"&gt;Giving Up on Saving the World&lt;/a&gt; (58 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/jcoXnm6tP4zAA4gjR/not-just-a-bystander-not-anymore"&gt;Not just a bystander, not anymore…&lt;/a&gt; (58 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/best-films-of-2026.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=best-films-of-2026"&gt;Best films of 2026&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/ai-and-complements.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-and-complements"&gt;AI and complements&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/tyler-cowens-strongest-musical-recommendations-2003-2026.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=tyler-cowens-strongest-musical-recommendations-2003-2026"&gt;Tyler Cowen’s strongest musical recommendations, 2003–2026&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-16.html"/>
-    <published>2026-11-16T07:00:00-05:00</published>
   </entry>
 </feed>
