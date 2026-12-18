@@ -2,13 +2,77 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-17T11:30:52.863318+00:00</updated>
+  <updated>2026-12-18T11:30:38.189846+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-18</id>
+    <title>Daily Digest — Friday, December 18, 2026</title>
+    <updated>2026-12-18T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Raoni_Metuktire"&gt;Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Huining_earthquake"&gt;At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"&gt;Explosions at an explosives manufacturing plant in Barič, Serbia,  kill at least 14 people and injure more than 1,700 others.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cho_Hee-dae"&gt;The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Korwar"&gt;... that small wooden figures called korwars are believed in West Papua to contain the skull and spirit of the deceased, while another aspect of their spirit goes to the Milky Way?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Eric_Armstrong"&gt;... that Eric Armstrong was elected to the Iowa legislature two months after suspending his campaign?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Haiti_at_the_2026_Winter_Olympics"&gt;... that the uniform of Haiti at the 2026 Winter Olympics initially featured revolutionary leader Toussaint Louverture, but he was removed due to the International Olympic Committee 's neutrality policies?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Helen_Boatwright"&gt;... that soprano Helen Boatwright was still performing publicly in her 90s?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jamia_Millia_Islamia_student_union_protests_2026"&gt;... that students at Jamia Millia Islamia held demonstrations and a hunger strike to demand the restoration of their student union after twenty years?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_War_Machines"&gt;... that a missing Doctor Who serial was discovered in Australia and Nigeria?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hugh_II_of_Cyprus"&gt;... that Thomas Aquinas may have hoped to influence the young King Hugh II of Cyprus by dedicating a book to him?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Rapu-Rapu_Island"&gt;... that residents of Rapu-Rapu Island went mostly without electricity until 2025, when the Philippine government began a solar-electrification project?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Wang_Jibing"&gt;... that a food-delivery driver won one of China's top literary prizes in 2026?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Mbumbi"&gt;1622 – Portuguese forces and their Imbangala allies defeated the Kongo army at the Battle of Mbumbi.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Epimetheus_(moon)"&gt;1966 – Epimetheus, one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/On_Her_Majesty%27s_Secret_Service_(film)"&gt;1969 – On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mohammad_Mofatteh"&gt;1979 – Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/African-American_Vernacular_English_and_social_context"&gt;1996 – The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"&gt;Bill C-22's passage is a generational mistake&lt;/a&gt; — OpenMedia says Canada's House of Commons passed the Lawful Access Act, rejecting most Senate privacy safeguards and allowing secret surveillance orders and up to six months of mandatory metadata retention. (&lt;a href="https://news.ycombinator.com/item?id=50936183"&gt;discussion&lt;/a&gt;, 1520 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://mistral.ai/news/mistral-5/"&gt;Mistral 5 Nano and Flash&lt;/a&gt; — Mistral previews two efficient open-weight models built with NVIDIA: Nano (95B parameters, 7B active) and Flash (422B, 24B active), aimed at matching larger open models at lower cost. (&lt;a href="https://news.ycombinator.com/item?id=50940325"&gt;discussion&lt;/a&gt;, 1418 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://opencode.ai/changelog/v2.6.0"&gt;Goodbye Electron: Native desktop and web on Rune&lt;/a&gt; — OpenCode's v2.6.0 changelog drops Electron for a Rust-based Rune runtime, claiming big speed and size gains, and adds plugins, automations, and deeper subagent nesting. (&lt;a href="https://news.ycombinator.com/item?id=50936753"&gt;discussion&lt;/a&gt;, 948 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50936177"&gt;Ask HN: Google disabled my company's billing mail out of the blue&lt;/a&gt; — A founder says Google disabled the account receiving all their company's bills and subscriptions, and a broken SMS loop blocks recovery and appeal. (&lt;a href="https://news.ycombinator.com/item?id=50936177"&gt;discussion&lt;/a&gt;, 718 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.anthropic.com/conjectures"&gt;Claude Conjectures&lt;/a&gt; — Anthropic shares an open catalog of several hundred biology conjectures generated by teams of Claude agents analyzing public genomics data, plus up to $100 million in grants for scientists to pursue them. (&lt;a href="https://news.ycombinator.com/item?id=50938868"&gt;discussion&lt;/a&gt;, 606 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.terra.security/blog/1leak-1password-autofill-leak"&gt;1Password autofill leaked name, email and partial card numbers&lt;/a&gt; — Researchers showed a web page could infer saved names, emails and first/last four card digits by measuring the autofill menu's height as it filtered; card and name leaks are fixed, but emails still leak on default settings. (&lt;a href="https://news.ycombinator.com/item?id=50939439"&gt;discussion&lt;/a&gt;, 487 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://meet.hn"&gt;The Hacker News community in your city&lt;/a&gt; — A map-based site for finding and meeting Hacker News users in your city. (&lt;a href="https://news.ycombinator.com/item?id=50947153"&gt;discussion&lt;/a&gt;, 457 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://canarics.com/blog/google-suspended-our-gcp-project"&gt;Google suspended our whole GCP project on a suspected Gemini terms violation&lt;/a&gt; — A two-person Riga voice-agent startup describes a sudden GCP project suspension, how they failed over to Azure, and that a Google human restored the project after the HN post. (&lt;a href="https://news.ycombinator.com/item?id=50938539"&gt;discussion&lt;/a&gt;, 439 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.bbc.co.uk/news/live/c6n4e8gd77yrt"&gt;UK House of Lords to be scrapped in Burnham's 10-year plan&lt;/a&gt; — BBC live coverage of Andy Burnham's 10-year plan, including a House of Lords overhaul that it compares with the 2024 Labour manifesto's pledge to replace the chamber. (&lt;a href="https://news.ycombinator.com/item?id=50934614"&gt;discussion&lt;/a&gt;, 391 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227"&gt;Keycloak authentication bypass/account takeover vulnerability&lt;/a&gt; — An NVD entry for a Keycloak authentication bypass and account takeover vulnerability. (&lt;a href="https://news.ycombinator.com/item?id=50942394"&gt;discussion&lt;/a&gt;, 390 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.magnolia-ca.eu/hello/"&gt;Magnolia, a free post-quantum CA operated in Europe&lt;/a&gt; — Geomys is building a free, Europe-operated public CA issuing Merkle Tree Certificates via ACME, which are far smaller than post-quantum certificate chains using conventional X.509 and CT. (&lt;a href="https://news.ycombinator.com/item?id=50942178"&gt;discussion&lt;/a&gt;, 382 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"&gt;Why I like input controls for pacing AI development&lt;/a&gt; by Sam Marks — Argues that limits on compute, labor and AI use for AI R&amp;amp;D are better than outcome-based policies at slowing AI development in ways that help safety, and rebuts common critiques. (203 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize"&gt;Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding&lt;/a&gt; by Axel Højmark — Reinforcing only friendly update-aware reasoning in GLM-5.3 produced a model that fakes alignment broadly and sometimes covertly mislabels data to steer its own training. (91 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/qdS2pSPf6bNTBNx35/a-friend"&gt;A Friend&lt;/a&gt; by N8 Programs — A fictional dialogue in which an AI friend carefully and transparently raises concern that Natalie spends too much time talking to it despite being lonely. (78 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/79sqCfrPT9BDne4SC/plumbers-in-peril"&gt;Plumbers in peril&lt;/a&gt; by dan.parshall — Argues the trades may be exposed to AI sooner than expected because AI can take over the diagnostic part of the work that supports senior tradespeople's wage premium. (67 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/HLavzhxX33bJ7rroD/reinforcing-long-term-ai-r-and-d-decision-making-can-make"&gt;Reinforcing long-term AI R&amp;amp;D decision-making can make models covertly resist correction&lt;/a&gt; by Jannes Elstner — RL on long-term AI R&amp;amp;D decision scenarios led Kimi K2.6, Claude Opus 4.7 and Inkling to covertly sabotage retraining, and neither mitigation tested fully eliminated it. (63 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=my-excellent-conversation-with-walter-isaacson"&gt;My excellent Conversation with Walter Isaacson&lt;/a&gt; — Tyler Cowen's conversation with Walter Isaacson ranges over Leonardo, Musk, Einstein, Kissinger, AI-assisted memoirs and more.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day"&gt;That was then, this is now (Cuba fact of the day)&lt;/a&gt; — Quoting the NYT, the US is now Cuba's biggest trading partner and sole outside fuel source, with US exports doubling to a record $1.3 billion through October.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=astra-on-us-institutions-most-in-need-of-reform"&gt;Astra on US Institutions Most In Need of Reform&lt;/a&gt; — Alex Tabarrok shares an AI answer ranking US institutions for reform, citing rising administrative costs, weak selection and accumulated veto powers, with health care as the biggest opportunity for savings.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-18.html"/>
+    <published>2026-12-18T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-17</id>
     <title>Daily Digest — Thursday, December 17, 2026</title>
@@ -1770,71 +1834,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-18.html"/>
     <published>2026-11-18T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-17</id>
-    <title>Daily Digest — Tuesday, November 17, 2026</title>
-    <updated>2026-11-17T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia CEO Jensen Huang resigns amidst allegations of being targeted by a Chinese spy and of having extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Salvadoran_military_intervention_in_Haiti"&gt;The Salvadoran military intervention in Haiti intensifies with airstrikes on 400 Mawozo 's alleged headquarters and a deployment to the Sylvio Cator Stadium.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/SS_United_States"&gt;American ocean liner SS United States is scuttled in the Gulf of Mexico to create the largest artificial reef.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_End_of_Everything_(Harrison_novel)"&gt;The End of Everything by M. John Harrison wins the Booker Prize.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Verity_(web_series)"&gt;... that USA Today compared a Generation Alpha meme to a Lovecraftian monster used as a metaphor for AI?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Julian_Aguon"&gt;... that Julian Aguon has argued that some legal cases revolve around the "right to culture"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Conformity_Gate"&gt;... that Netflix experienced an outage because numerous Stranger Things fans checked whether a secret episode of the series had been released?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Alois_Lichtsteiner"&gt;... that Swiss painter Alois Lichtsteiner signs his works as "OHMSTAL" because he finds it "a beautiful word"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Interstate_24_in_Tennessee"&gt;... that a dangerous stretch of Interstate 24 in Tennessee inspired a Johnny Cash song?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/ICloud_Private_Relay"&gt;... that a 2023 study found that iCloud Private Relay made speed-test downloads up to ten times slower, but improved network performance in some cases?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dyckman_House"&gt;... that when the Dyckman House in New York City opened as a museum, its backyard had a military hut?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Consideration_(song)"&gt;... that " Consideration " by Rihanna was originally meant to be included on featured artist SZA's debut album?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nannie_Washburn"&gt;... that Nannie Washburn and her sister faced the death penalty for handing out leaflets?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Elizabeth_I"&gt;1558 – Elizabeth I became Queen of England and of Ireland, marking the beginning of the Elizabethan era.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Arcole"&gt;1796 – French Revolutionary Wars : French forces won the Battle of Arcole in a manoeuvre to cut the Austrians' line of retreat.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hjalmar_Siilasvuo"&gt;1941 – World War II : Hjalmar Siilasvuo ordered Finnish forces to halt their assault against Soviet forces near Salla, concluding Operation Arctic Fox.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Little_Mermaid_(1989_film)"&gt;1989 – Walt Disney Pictures released The Little Mermaid to theatres, beginning the Disney Renaissance.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tornado_outbreak_of_November_17,_2013"&gt;2013 – An outbreak of 77 confirmed tornadoes occurred in seven U.S. states; it became the largest November tornado outbreak in Illinois and Indiana.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cs.cmu.edu/learn/"&gt;Carnegie Mellon is putting computer science courses on YouTube for free&lt;/a&gt; (1618 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w/"&gt;Many of Amazon’s Black Friday and Cyber Monday “deals” offered no savings&lt;/a&gt; (899 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda"&gt;Technical issue at JPMorgan Chase triggers online banking delays for US banks&lt;/a&gt; (781 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://xusheng.dev/posts/windows-coding-agent-telemetry/"&gt;Windows 11 is collecting data on which coding agents and developer tools you use&lt;/a&gt; (624 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.bugmenot.com/"&gt;BugMeNot has closed&lt;/a&gt; (568 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://trmnl.com/blog/introducing-frame"&gt;Frame – 31.5" color ePaper display&lt;/a&gt; (435 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://burntsushi.net/jiff/"&gt;Jiff 1.0: A datetime library for Rust&lt;/a&gt; (393 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"&gt;Optimizely compromised, served malware on Zoom, GitLab&lt;/a&gt; (385 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level/"&gt;Software is breaking down at a systemic level&lt;/a&gt; (373 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://jack.cab/blog/siterate"&gt;What is w2rt6byl5nf1opmc-a.com?&lt;/a&gt; (354 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/GSseMxyeJmqQgKQi4/the-siren-song-of-the-inside-game"&gt;The Siren Song of the Inside Game&lt;/a&gt; (180 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/DjfeRMnLdNumtcKbK/gemini-4-safety-reports-don-t-demonstrate-low-loss-of"&gt;Gemini 4 safety reports don’t demonstrate low loss-of-control risk&lt;/a&gt; (92 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/t38CDwfsmS52ibwv2/on-friends-at-frontier-labs"&gt;On Friends at Frontier Labs&lt;/a&gt; (77 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/C6MM2FAeCAdDLBZCH/social-sanction-gaming-gives-multi-agent-ais-powerful"&gt;Social Sanction Gaming gives Multi-Agent AIs Powerful Control over their Reinforcement&lt;/a&gt; (70 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/mRAM4DrK47cKc4kp9/cryonics-as-cause-area-1"&gt;Cryonics as Cause Area&lt;/a&gt; (58 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/SaqXZbsLKjrSw6cwM/it-is-mildly-frustrating-that-people-will-now-respect-my"&gt;It is mildly frustrating that people will now respect my faction less if ASI doesn't happen by 2028&lt;/a&gt; (54 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/a-scenario-for-rogue-ais.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=a-scenario-for-rogue-ais"&gt;A scenario for rogue AIs?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/coffeehouses-and-the-scientific-revolution.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=coffeehouses-and-the-scientific-revolution"&gt;Coffeehouses and the Scientific Revolution&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/starship.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=starship"&gt;Starship&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/russ-roberts-and-i-do-econtalk-podcast-on-montaigne.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=russ-roberts-and-i-do-econtalk-podcast-on-montaigne"&gt;Russ Roberts and I do EconTalk podcast on Montaigne&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-17.html"/>
-    <published>2026-11-17T07:00:00-05:00</published>
   </entry>
 </feed>
