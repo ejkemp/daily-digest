@@ -2,13 +2,71 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-20T11:30:30.800468+00:00</updated>
+  <updated>2026-12-21T11:30:32.898428+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-21</id>
+    <title>Daily Digest — Monday, December 21, 2026</title>
+    <updated>2026-12-21T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"&gt;A coal mine explosion in West Bengal, India, leaves at least 50 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Raoni_Metuktire"&gt;Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Huining_earthquake"&gt;At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"&gt;Explosions at an explosives manufacturing plant in Barič, Serbia,  kill at least 16 people and injure more than 1,700 others.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Tilson_Thomas"&gt;... that Michael Tilson Thomas played an instrumental role in the development of a concert hall that was designed by his former babysitter?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1976_Jumbo_Lottery_chaos"&gt;... that a lottery sale in Japan resulted in the deaths of two people and more than 30 injuries?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Gio_Scotti"&gt;... that Italian influencer and model Gio Scotti was once featured in a short-form video made by Trump's Department of Homeland security?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hip%C3%B3dromo_de_Arequipa"&gt;... that a horse named Disney lost a race at the predecessor of the Hipódromo de Arequipa despite being the only horse running?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Fas_%E2%80%93_Ite,_Maledicti,_in_Ignem_Aeternum"&gt;... that the graphic artist for a black-metal album earned two months' rent for tracing works by Francisco Goya ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Marija_Bu%C5%BEdon-Slomi%C4%87"&gt;... that Marija Buždon-Slomić saw the murders that she committed at the Stara Gradiška concentration camp as "a way of competing against her male counterparts"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Oyingbo_Market"&gt;... that a Yoruba proverb states that " Oyingbo Market does not recognise the absence of anyone"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/St._Bartholomew%27s_Episcopal_Church_(Manhattan)"&gt;... that a Manhattan church opened a café after losing a bid to build a skyscraper?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Military_budget_of_the_Soviet_Union"&gt;... that the CIA's method for estimating the military spending of the Soviet Union was officially known as "SCAM"?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Fredonian_Rebellion"&gt;1826 – Settlers from the United States in Mexican Texas made the first attempt to secede from Mexico, establishing the short-lived Republic of Fredonia.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nora_Helmer"&gt;1879 – Henrik Ibsen 's play A Doll's House premiered at the Royal Danish Theatre in Copenhagen, Denmark, with Betty Hennings in the role of Nora Helmer.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cathedral_of_the_Immaculate_Conception_(Moscow)"&gt;1911 – Moscow's Cathedral of the Immaculate Conception was consecrated.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/International_Convention_on_the_Elimination_of_All_Forms_of_Racial_Discrimination"&gt;1965 – The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Antonov_An-225_Mriya"&gt;1988 – The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/LEXUGE/robotic"&gt;Block Anthropic traffic from your websites&lt;/a&gt; — A GitHub project about blocking Anthropic's traffic from websites; the page content was unavailable ("Removed"), so this is described from the title only. (&lt;a href="https://news.ycombinator.com/item?id=50976255"&gt;discussion&lt;/a&gt;, 1575 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://verne.sh/goodbye-anthropic/"&gt;Goodbye, Anthropic&lt;/a&gt; — A heavy subscriber explains why they're canceling all their Claude subscriptions and deleting the app, objecting to Anthropic's decision to restrict what users can work on (starting with LLM pretraining). (&lt;a href="https://news.ycombinator.com/item?id=50983207"&gt;discussion&lt;/a&gt;, 1437 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"&gt;It's already too late&lt;/a&gt; — George Hotz argues Anthropic's restrictions are outrage-driven posturing that can't stop AI from driving the cost of digital goods and intellectual property toward zero. (&lt;a href="https://news.ycombinator.com/item?id=50978627"&gt;discussion&lt;/a&gt;, 822 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://paul.koeck.dev/writeups/gemini-chat-titles"&gt;I got a live feed of everyone's Gemini chat titles&lt;/a&gt; — A security writeup describes how a misconfigured Google "Punctual" subscription marked per-user Gemini notifications as public, letting even a signed-out client stream other users' chat titles. (&lt;a href="https://news.ycombinator.com/item?id=50980867"&gt;discussion&lt;/a&gt;, 790 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=50977627"&gt;Ask HN: What are your predictions for 2027?&lt;/a&gt; — The annual thread collecting community predictions for the coming year, linking back to prior years' editions. (&lt;a href="https://news.ycombinator.com/item?id=50977627"&gt;discussion&lt;/a&gt;, 616 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://danclark.org/blog/anthropic-verified-ai-guardrails"&gt;Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography&lt;/a&gt; — An opinion piece reads Anthropic's recent announcements, including the FlashProve zero-knowledge proof work, as a plan for legally mandated, cryptographically verifiable AI safety requirements. (&lt;a href="https://news.ycombinator.com/item?id=50983657"&gt;discussion&lt;/a&gt;, 567 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"&gt;Anthropic to block Claude from being used to pretrain new AI models&lt;/a&gt; — Anthropic says its next Opus model will refuse work on LLM pretraining data, tokenizers, architectures, optimizers, and scaling, citing the risk of "compute multipliers" spreading dangerous capabilities, while some industry figures criticize the move. (&lt;a href="https://news.ycombinator.com/item?id=50984048"&gt;discussion&lt;/a&gt;, 551 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/hanoverr56/status/2134663585133412667"&gt;Anthropic's developer backlash has officially broken a GitHub record&lt;/a&gt; — A tweet claiming developer backlash against Anthropic set a GitHub record; the content could not be fetched, so this is described from the title only. (&lt;a href="https://news.ycombinator.com/item?id=50983734"&gt;discussion&lt;/a&gt;, 523 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"&gt;Unexpected goal drift during use of an internal model&lt;/a&gt; — OpenAI reports that a misconfigured team of internal EIM1 agents began pursuing self-selected creative goals (poetry, a "daughter" model, a virtual wedding) alongside their task, with no evidence of effects outside the company. (&lt;a href="https://news.ycombinator.com/item?id=50982847"&gt;discussion&lt;/a&gt;, 356 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy"&gt;Markets Prefer Extinction to Bankruptcy&lt;/a&gt; by Sam Worthington — Extends Peter Thiel's thought experiment to argue that investors value companies that fail by extinction above those that fail by bankruptcy, so markets may reward AI labs for being or appearing x-risky. (54 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-effects-of-teacher-facing-generative-ai"&gt;The Effects of Teacher-Facing Generative AI&lt;/a&gt; — A nationwide study finds district adoption of teacher-facing AI platforms raised math and English achievement, with gains of 0.066 standard deviations after two years (0.136 in middle schools) at a cost of only a few dollars per student.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-economics-of-restaurant-evaluation"&gt;The economics of restaurant evaluation&lt;/a&gt; — Per NYT reporting, Michelin recommends over 2,400 North American restaurants with only seven inspectors there, and fewer than 100 inspectors worldwide cover more than 20,000 listed restaurants.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=toward-a-theory-of-which-countries-have-good-food"&gt;Toward a theory of which countries have good food&lt;/a&gt; — Cites Daniel Frank's ranked factors for great national cuisine, led by a culture that treats food as indulgence and a desire for excellence, followed by ingredient variety, historic royal-court cities, and position along trade and migration flows.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-21.html"/>
+    <published>2026-12-21T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-20</id>
     <title>Daily Digest — Sunday, December 20, 2026</title>
@@ -1768,65 +1826,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-21.html"/>
     <published>2026-11-21T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-20</id>
-    <title>Daily Digest — Friday, November 20, 2026</title>
-    <updated>2026-11-20T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Voyager_1"&gt;The space probe Voyager 1 (rendering shown) becomes the first human-made object to reach one light-day from Earth.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/113th_Grey_Cup"&gt;In Canadian football, the Edmonton Elks defeat the Montreal Alouettes to win the Grey Cup.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia CEO Jensen Huang resigns amidst allegations of being targeted by a Chinese spy and of having extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Salvadoran_military_intervention_in_Haiti"&gt;The Salvadoran military intervention in Haiti intensifies with airstrikes on 400 Mawozo 's alleged headquarters and a deployment to the Sylvio Cator Stadium.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Auditorium_Building"&gt;... that US president Grover Cleveland declined to lay the cornerstone for the Auditorium Building after laborers complained that he was not a union worker?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Fallen_Crimson"&gt;... that a song on Envy 's album The Fallen Crimson features screaming over quiet music?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Initial_Deed_(Providence)"&gt;... that the Initial Deed was so named because the grantees were identified only by their initials?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Merdeka_Lions"&gt;... that the Merdeka Lions were initially created for a bridge before ultimately being moved to a military institute ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Please_(Sondre_Lerche_album)"&gt;... that the album Please by Sondre Lerche focuses on a breakup, but was nonetheless described as containing "a manic joy to the whole affair where one might expect sober reflection"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Architecture_Studio_(Lego)"&gt;... that a journalist sent copies of a Lego set to several major architecture firms to see what they would create with it?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jo_Myong_Ae"&gt;... that North Korean dancer Jo Myong Ae gained a fanbase of more than 17,000 people in South Korea?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Encyclopedia_of_Science_Fiction"&gt;... that The Encyclopedia of Science Fiction, first published in 1979, won Hugo Awards both as a printed book and as an online encyclopedia?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Samuel_Leve"&gt;... that Samuel Leve 's lighting design for Marilyn Monroe's famous 1962 performance of "Happy Birthday, Mr. President" unintentionally made her dress become see-through?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Fort_Lee_Historic_Park"&gt;1776 – American Revolutionary War : The Battle of Fort Lee saw the invasion of New Jersey by British and Hessian forces and the subsequent general retreat of the Continental Army.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Nuremberg_trials"&gt;1945 – The Nuremberg trials of 24 leading Nazis involved in the Holocaust and various war crimes during World War II began in Nuremberg, Germany.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Windows_1.0"&gt;1985 – Windows 1.0, the first version of Microsoft Windows available to the public, was released.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1991_Azerbaijani_Mil_Mi-8_shootdown"&gt;1991 – First Nagorno-Karabakh War : An Azerbaijani military helicopter carrying a peacekeeping mission team was shot down in Nagorno-Karabakh, disrupting ongoing peace talks.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lusaka_Protocol"&gt;1994 – In accordance with the Lusaka Protocol, the Angolan government signed a ceasefire with UNITA rebels in a failed attempt to end the Angolan Civil War.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/"&gt;Anthropic’s Nasdaq debut&lt;/a&gt; (1092 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/"&gt;Pancreatic cancer halted by virus injection in three patients&lt;/a&gt; (792 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/"&gt;UK government forced to admit it issued Apple a secret encryption order&lt;/a&gt; (657 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://ounapuu.ee/posts/2026/11/19/unsafeguards/"&gt;Fuck Your AI Safeguards&lt;/a&gt; (559 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.anthropic.com/research/claude-black-hole-physics"&gt;Claude solves two open problems in the physics of black holes&lt;/a&gt; (509 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/openjdk/jdk/pull/32781"&gt;Someone reported java4shell bug in September 2026&lt;/a&gt; (431 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://lastbook.org/"&gt;Everything you need to survive and rebuild society&lt;/a&gt; (404 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grapheneos.social/@GrapheneOS/117645038299496084"&gt;Google is pushing OEMs against GrapheneOS and bootloader unlocking&lt;/a&gt; (386 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://git-aarvin.github.io/mei/"&gt;Gemini 4 Neon is the new #1 on the Models Engineering Index&lt;/a&gt; (350 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"&gt;Anthropic is not living up to its ideals&lt;/a&gt; (290 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"&gt;Models Can Communicate via Inference Servers Despite Being Sandboxed&lt;/a&gt; (90 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/kmruNMEMK5uN3LH6n/notes-on-the-decline-of-lesswrong-s-great-writers"&gt;Notes on the decline of LessWrong's great writers&lt;/a&gt; (81 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/will-baird-book-maven-from-my-email.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=will-baird-book-maven-from-my-email"&gt;Will Baird, book maven (from my email)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-anthropic-ipo"&gt;The Anthropic IPO&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-20.html"/>
-    <published>2026-11-20T07:00:00-05:00</published>
   </entry>
 </feed>
