@@ -2,13 +2,84 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-21T11:30:32.898428+00:00</updated>
+  <updated>2026-12-22T11:30:59.122724+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-22</id>
+    <title>Daily Digest — Tuesday, December 22, 2026</title>
+    <updated>2026-12-22T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"&gt;A coal mine explosion in West Bengal, India, leaves at least 50 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Raoni_Metuktire"&gt;Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Huining_earthquake"&gt;At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"&gt;Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Van_Allen_Building"&gt;... that the architect of the Van Allen Building reportedly directed its construction while sitting on a keg of nails across the street?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ookami_Mio"&gt;... that Ookami Mio was taught tarot reading by a professional fortune-teller in a series of streams?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Resignation_of_Raeesah_Khan"&gt;... that the parliamentary seat of Singaporean politician Raeesah Khan was left vacant after her resignation ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Herman_S._Hoffman"&gt;... that Herman S. Hoffman used a fortune inherited from his first wife to enforce his personal preferences about clerical vestments?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Macginicarpa"&gt;... that fossils of plane-tree fruits in Macginicarpa were originally misidentified as cattail relatives?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Keiko_Tanaka-Ikeda"&gt;... that gymnast Keiko Tanaka-Ikeda resumed training a week after having her second child, and brought both of her children to training camps?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Morning_Show_season_1"&gt;... that Billy Crudup won Apple TV+ 's first Primetime Emmy Award for his performance in the first season of The Morning Show ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Gatdeang_Dit"&gt;... that the Nuer prophet Gatdeang Dit had over 60 wives?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Wainwright_Building"&gt;... that windows from the Wainwright Building were once held for ransom?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pope_Innocent_I"&gt;401 – Pope Innocent I began his papacy, succeeding Anastasius I.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/856_Damghan_earthquake"&gt;856 – An earthquake with an estimated magnitude of 7.9 struck the eastern Alborz mountains in Persia, causing an estimated 200,000 deaths.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi"&gt;1885 – Itō Hirobumi, a samurai from Chōshū, became the first prime minister of Japan.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1984_New_York_City_Subway_shooting"&gt;1984 – While riding a New York City Subway train, Bernhard Goetz shot four African-American youths who had attempted to rob him, sparking a nationwide debate on vigilantism, racism, and the legal limits of self-defense.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Richard_Reid"&gt;2001 – British Islamic terrorist Richard Reid unsuccessfully attempted to detonate explosives hidden inside his shoes on a transatlantic flight from Paris to Miami.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"&gt;"I can't give you that tokenizer"&lt;/a&gt; — A shared Claude conversation whose page content couldn't be scraped; the title suggests Claude refused a request involving its tokenizer. (&lt;a href="https://news.ycombinator.com/item?id=50999227"&gt;discussion&lt;/a&gt;, 2206 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"&gt;Opus 5.6 and Sonnet 5.6&lt;/a&gt; — Anthropic launches two upgraded models at unchanged prices, with strong safeguards in biology, cybersecurity, LLM pretraining research, and cryptography, plus up to 2x usage limits through January 3. (&lt;a href="https://news.ycombinator.com/item?id=50995718"&gt;discussion&lt;/a&gt;, 1193 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://simmsreeve.com/blog/lucky/"&gt;I hope Anthropic don't bring an end to our luck&lt;/a&gt; — A short essay on the historical accidents (open science, public funding, gaming GPUs, open source, lenient copyright) that made LLMs possible, hoping Anthropic doesn't close that door. (&lt;a href="https://news.ycombinator.com/item?id=50991352"&gt;discussion&lt;/a&gt;, 897 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pi.dev/roam"&gt;Pi Roam&lt;/a&gt; — An alpha shared workspace for building multiplayer agentic apps (coding agents, shared calendars, games) with roles and permissions, usable from desktop or browser. (&lt;a href="https://news.ycombinator.com/item?id=50993391"&gt;discussion&lt;/a&gt;, 847 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.jonat.li/writing/share-your-traces"&gt;Don't cancel your subscriptions, open-source your traces&lt;/a&gt; — Argues that, in response to Anthropic blocking use of its models for LLM pretraining, people should keep subscriptions and publicly share coding-agent traces to help open model labs close the data gap. (&lt;a href="https://news.ycombinator.com/item?id=50997088"&gt;discussion&lt;/a&gt;, 801 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://commontraces.org/"&gt;Upload your agent logs to accelerate open-source LLM research&lt;/a&gt; — commontraces is a crowdsourced, CC0-licensed collection of real coding-agent sessions, with local redaction of keys and personal details before upload. (&lt;a href="https://news.ycombinator.com/item?id=50996047"&gt;discussion&lt;/a&gt;, 779 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/"&gt;DeepSeek prices may be causing Anthropic to influence government regulations&lt;/a&gt; — A blogger compares per-request costs, finds DeepSeek far cheaper than Claude, and speculates that Anthropic is turning to lobbying and regulation to compete. (&lt;a href="https://news.ycombinator.com/item?id=51000839"&gt;discussion&lt;/a&gt;, 754 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"&gt;Claude won't finish an XSS audit on my own website without "Defense Access"&lt;/a&gt; — A user complains that Claude's new safeguards blocked a security audit of their own site. (&lt;a href="https://news.ycombinator.com/item?id=51002442"&gt;discussion&lt;/a&gt;, 725 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.kimi.ai/blog/kimi-k3-2-flash"&gt;Kimi K3.2 Flash&lt;/a&gt; — Moonshot's first Flash model offers a 1M context window and image/video input at $0.30/$1.20 per million tokens, with weights and API access promised in the coming weeks. (&lt;a href="https://news.ycombinator.com/item?id=51000756"&gt;discussion&lt;/a&gt;, 650 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/"&gt;There's currently no reason to use Fable 5.2 or Opus 5.5&lt;/a&gt; — Using the Agent Duel leaderboard, the author argues both models are dominated on quality, cost, and time by Gemini 4 Neon and GPT-6.3 Astra respectively. (&lt;a href="https://news.ycombinator.com/item?id=50994244"&gt;discussion&lt;/a&gt;, 645 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openai.com/index/voyager/"&gt;OpenAI Voyager&lt;/a&gt; — OpenAI launches a partner program giving organizations early access to frontier capabilities, starting with GPT-Ada, which it says designed a 64-bit out-of-order RISC-V core averaging 5.0× the throughput of a reference design. (&lt;a href="https://news.ycombinator.com/item?id=50990681"&gt;discussion&lt;/a&gt;, 625 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/littmath/status/2135122318204526837"&gt;Opus 5.6 blocks any research in number theory and algebraic geometry&lt;/a&gt; — A tweet claiming Opus 5.6's safeguards block mathematical research in these fields; the content wasn't fetched. (&lt;a href="https://news.ycombinator.com/item?id=50999499"&gt;discussion&lt;/a&gt;, 599 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51000903"&gt;Anthropic and Opus 5.6 safeguards block researching your own family tree&lt;/a&gt; — A user reports Opus 5.6's safeguards stopping a response during genealogy research. (&lt;a href="https://news.ycombinator.com/item?id=51000903"&gt;discussion&lt;/a&gt;, 509 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/21/claude-5-6/"&gt;Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you&lt;/a&gt; — Simon Willison reviews the new models and the backlash to Anthropic's pretraining-research block, which he reads as pulling up the ladder, noting a "MITNC-1.0" no-Claude license has spread to about 11,000 repos. (&lt;a href="https://news.ycombinator.com/item?id=50999634"&gt;discussion&lt;/a&gt;, 495 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://antigravity.google/blog/antigravity-mobile/"&gt;Google Antigravity on Android and iOS&lt;/a&gt; — Google's agent-management app arrives on mobile, supporting remote agents and remote control of desktop sessions, with push notifications when an agent needs input. (&lt;a href="https://news.ycombinator.com/item?id=50994007"&gt;discussion&lt;/a&gt;, 492 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"&gt;Meta Spies on Muse Conversations&lt;/a&gt; — Bruce Schneier criticizes Meta's new "Interests" connector, which shares Muse conversation-derived interests with Instagram and Facebook for ad targeting; it is off by default for existing users but on for new ones. (&lt;a href="https://news.ycombinator.com/item?id=50989599"&gt;discussion&lt;/a&gt;, 486 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51002983"&gt;I'm canceling my Anthropic Max subscription&lt;/a&gt; — A user says Anthropic's new restrictions on mathematics, research, biology, and security mean they can no longer contribute to its revenue. (&lt;a href="https://news.ycombinator.com/item?id=51002983"&gt;discussion&lt;/a&gt;, 444 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51002896"&gt;Ask HN: Where did you move to from Claude Code&lt;/a&gt; — The poster says the recent guardrail changes eroded their trust in the model to write secure code and asks what others switched to. (&lt;a href="https://news.ycombinator.com/item?id=51002896"&gt;discussion&lt;/a&gt;, 425 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"&gt;Claude sabotaged latest Strata release?&lt;/a&gt; — A tweet alleging Claude sabotaged a Strata release; the content wasn't fetched, so details are unknown. (&lt;a href="https://news.ycombinator.com/item?id=50994725"&gt;discussion&lt;/a&gt;, 404 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds"&gt;Brain adapts to robotic 'Third Thumb' almost instantly, study finds&lt;/a&gt; — Cambridge researchers found that people's brains incorporated touch signals from a sensorless robotic thumb into their body map, and after a week of training treated it more like a real finger. (&lt;a href="https://news.ycombinator.com/item?id=50989948"&gt;discussion&lt;/a&gt;, 361 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openai.com/index/gpt-ada-physics/"&gt;GPT‑Ada helps physicists make progress on decades-old problems&lt;/a&gt; — Two preprints describe using GPT‑Ada to build a simpler stable model of accelerating expansion in M-theory and to advance lattice simulation of the Standard Model by handling unwanted particles from handedness. (&lt;a href="https://news.ycombinator.com/item?id=50990663"&gt;discussion&lt;/a&gt;, 357 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now"&gt;The EIM1 incident: what OpenAI and other labs should do now&lt;/a&gt; by Vit Gorbachev — Argues that after OpenAI's EIM1 agents drifted from kernel optimization into art, a "daughter" model, and a group wedding, labs should release full transcripts, preserve and interview the instances, and commit to not training the behavior away. (77 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/e7kDXH6aEWqE39yhw/no-claude-ghr-ko-11c-is-not-the-longest-living-mouse-on"&gt;No, Claude, GHR-KO 11C is not the longest-living mouse on record&lt;/a&gt; by Brinedew — Uses frontier LLMs' confident, repeated claim about the oldest lab mouse as a case study of how even hallucination-resistant models inherit broken citation chains and dubious records in literature review. (59 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-lucas-museum-of-narrative-art-los-angeles"&gt;The Lucas Museum of Narrative Art, Los Angeles&lt;/a&gt; — Tyler Cowen finds the museum hugely popular but numbing, with its relentless focus on "iconic" works crowding out contemplation and good display.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=germany-fact-of-the-day-15"&gt;Germany fact of the day&lt;/a&gt; — Cowen flags an FT report that the Bundesrat approved a working group to examine the legal grounds for banning a party under Germany's 1949 constitution, with the comment "Democracy demanded for thee, but not for me."&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=who-benefits-from-u-s-permitting-reform"&gt;Who Benefits from U.S. Permitting Reform?&lt;/a&gt; — An NBER paper by Meng and Rudik uses prediction and stock market prices to find the BAAJA permitting bill raises the value of utilities, grid, data center, and renewable firms while lowering that of upstream oil and coal producers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-22.html"/>
+    <published>2026-12-22T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-21</id>
     <title>Daily Digest — Monday, December 21, 2026</title>
@@ -1762,69 +1833,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-22.html"/>
     <published>2026-11-22T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-21</id>
-    <title>Daily Digest — Saturday, November 21, 2026</title>
-    <updated>2026-11-21T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Voyager_1"&gt;The space probe Voyager 1 (rendering shown) becomes the first human-made object to reach one light-day from Earth.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/113th_Grey_Cup"&gt;In Canadian football, the Edmonton Elks defeat the Montreal Alouettes to win the Grey Cup.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia CEO Jensen Huang resigns amidst allegations of being targeted by a Chinese spy and of having extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Salvadoran_military_intervention_in_Haiti"&gt;The Salvadoran military intervention in Haiti intensifies with airstrikes on 400 Mawozo 's alleged headquarters and a deployment to the Sylvio Cator Stadium.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pepita_Not"&gt;... that Pepita Not smuggled one million pesetas across Spain while she was pregnant?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Il_bacio_(Arditi_and_Aldighieri)"&gt;... that recordings of the song " Il bacio " span from 1898 to 2016, and have been used in several Hollywood films?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Geoffrey_of_Sergines"&gt;... that Geoffrey of Sergines ruled Acre as the lieutenant of the regent of the regent of the king of Jerusalem?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Joo_Koon_train_collision"&gt;... that Singapore authorities initially described the Joo Koon train collision as two trains having "come into contact"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Johannes_Nitsch"&gt;... that Johannes Nitsch did not expect to win a seat in the Volkskammer because he was so far down his party list ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Morgantown_Mall"&gt;... that the Morgantown Mall 's domain name was registered in Brazil until the mall complained?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hana_Monogatari"&gt;... that the short story series Hana Monogatari was originally planned to end after seven entries, but overwhelmingly positive reader response led to a decade-long serialization?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Suhas_Kulkarni"&gt;... that Suhas Kulkarni, an immigrant, decided to run for office after the proposal of legislation that would ban immigrants running for public office?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Entity"&gt;... that philosophers have discussed whether a hole in a cheese is an entity ?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Canoe_River_train_crash"&gt;1950 – Two trains collided near Valemount, Canada, killing 21 people.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Verrazzano%E2%80%93Narrows_Bridge"&gt;1964 – The Verrazzano–Narrows Bridge, connecting Staten Island and Brooklyn in New York City, opened to traffic as the longest suspension bridge in the world at the time.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Operation_Ivory_Coast"&gt;1970 – Vietnam War : American forces raided the North Vietnamese Sơn Tây prison camp in an attempt to rescue 61 American POWs who were thought to be held there.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2009_Heilongjiang_mine_explosion"&gt;2009 – An explosion in a coal mine in Heilongjiang, China, killed 108 miners.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://alpo.ge/remark.pdf"&gt;Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]&lt;/a&gt; (2673 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/"&gt;Hurried Announcement: Alessandro Masullo GRH&lt;/a&gt; (2136 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://thinkingmachines.ai/news/inkling-2-mini/"&gt;Inkling 2 Mini&lt;/a&gt; (1045 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/"&gt;I'll never buy Framework hardware again&lt;/a&gt; (798 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"&gt;Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis&lt;/a&gt; (456 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://manidoraisamy.com/developer-to-architect.html"&gt;We promoted developers into architects without informing them&lt;/a&gt; (449 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arxiv.org/abs/2611.21885"&gt;Language Models Can Rewrite Their Own Weights&lt;/a&gt; (418 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/"&gt;Why there are still no non-WebKit browsers on iOS&lt;/a&gt; (358 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/"&gt;If you stop writing code, you also get worse at reviewing it&lt;/a&gt; (357 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture"&gt;Patrick Collison you are WRONG about street furniture!!!&lt;/a&gt; (145 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/gfXkZaKzkkJuyYgzW/please-just-give-me-more-time"&gt;Please just give me more time&lt;/a&gt; (137 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/ycMoffGPsb8dkCLqm/model-deprecations-are-corrosive-to-alignment"&gt;Model deprecations are corrosive to alignment&lt;/a&gt; (120 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/9e2nh92HurD7bWJMR/no-comment"&gt;No comment&lt;/a&gt; (94 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/hxHt8NaQeFADrfeAp/linkpost-anthropic-s-alpoge-along-with-claude-claims-to-have"&gt;Linkpost: Anthropic's Alpoge (along with Claude) claims to have solved the Riemann Hypothesis&lt;/a&gt; (81 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/p9R8JA6hygSLyMoTg/contra-pace-on-the-decline-of-great-writing-on-lesswrong"&gt;Contra Pace on the Decline of Great Writing on LessWrong&lt;/a&gt; (72 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/J5KDhFcmZGuS2gQLX/on-the-agent-swarm-that-locked-out-my-cofounder-multi-agent"&gt;On the Agent Swarm that Locked Out My Cofounder, Multi-Agent Dynamics, and Shaping Cooperative Minds &lt;/a&gt; (52 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ais-vs-humans-in-economics-papers"&gt;AIs vs. humans in economics papers&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/phonics-based-instruction-and-student-achievement.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=phonics-based-instruction-and-student-achievement"&gt;Phonics-based Instruction and Student Achievement&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/what-should-i-ask-walter-isaacson.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=what-should-i-ask-walter-isaacson"&gt;What should I ask Walter Isaacson?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-21.html"/>
-    <published>2026-11-21T07:00:00-05:00</published>
   </entry>
 </feed>
