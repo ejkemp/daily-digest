@@ -2,13 +2,79 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-22T11:30:59.122724+00:00</updated>
+  <updated>2026-12-23T11:31:02.622702+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-23</id>
+    <title>Daily Digest — Wednesday, December 23, 2026</title>
+    <updated>2026-12-23T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clint_Eastwood"&gt;American actor and filmmaker Clint Eastwood dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"&gt;A coal mine explosion in West Bengal, India, leaves at least 50 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Raoni_Metuktire"&gt;Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Huining_earthquake"&gt;At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Solange_Alexandre"&gt;... that Solange Alexandre co-founded and commanded a Resistance cell of more than thirty men who helped to liberate Touraine from Nazi occupation?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Chess_in_Kazakhstan"&gt;... that chess has been played in Kazakhstan since at least the late Middle Ages?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Maniac_Murder_Cult"&gt;... that members of a neo-Nazi extremist group are graded using "Murder Points" based on their criminal activities?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Allie_Phillips"&gt;... that Allie Phillips ran for the Tennessee state house after having to travel out-of-state for an abortion and facing potential sepsis?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Gender_bias_in_voice_technology"&gt;... that, due to gender bias in voice technology, most GPS voice-assistant automotive navigation systems other than those in Germany use female voices?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Victoria_Adhar_Arop"&gt;... that Victoria Adhar Arop had to dodge air strikes while giving polio vaccinations?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Japan_and_the_Russo-Ukrainian_war"&gt;... that the Japanese prime minister warned Russia against using a nuclear weapon in Ukraine, leading to Dmitry Medvedev calling for him to commit seppuku ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kara_Robinson_Chamberlain"&gt;... that Kara Robinson Chamberlain co-starred in a television series with her abductor's ex-wife?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Footpath_encroachment"&gt;... that India's constitution guarantees a right to unblocked footpaths ?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Iron_Works_Hill"&gt;1776 – American Revolutionary War : American troops, overwhelmed by British reinforcements, retreated from the Battle of Iron Works Hill.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clement_Clarke_Moore"&gt;1823 – A Visit from St. Nicholas, also known as The Night Before Christmas, was first published anonymously; authorship was later attributed to Clement Clarke Moore.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Vincent_van_Gogh"&gt;1888 – Dutch painter Vincent van Gogh, during a bout of mental illness, severed part of his left ear and gave it to a woman in a brothel in Arles, France.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Magdhaba"&gt;1916 – First World War : Allied forces gained a strategic victory at the Battle of Magdhaba on the Sinai Peninsula.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Joseph_E._Murray"&gt;1954 – Drs. Joseph E. Murray, J. Hartwell Harrison and others at the Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"&gt;Starship Caught&lt;/a&gt; — SpaceX caught both the Super Heavy booster and the Starship upper stage with the Starbase tower arms, the first full recovery of an orbital rocket, after deploying 24 Starlink V3 satellites on Flight 16. (&lt;a href="https://news.ycombinator.com/item?id=51012156"&gt;discussion&lt;/a&gt;, 1539 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://mistral.ai/news/mistral-discovery/"&gt;Mistral Discovery: Frontier AI in the hands of scientists&lt;/a&gt; — Mistral launches a research team of scientists, AI researchers, and engineers focused on open models and tools for scientific discovery, with partners such as CNRS, INRIA, and CERN. (&lt;a href="https://news.ycombinator.com/item?id=51008586"&gt;discussion&lt;/a&gt;, 1511 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://aurorasilicon.org/"&gt;Linux on Apple Silicon M1-M6&lt;/a&gt; — Aurora Silicon provides installers and adapted kernels/drivers for running Linux (flagship Omarchy, plus Fedora, Arch Linux ARM, Debian, NixOS) on Apple Silicon Macs, with Windows drivers in development. (&lt;a href="https://news.ycombinator.com/item?id=51006486"&gt;discussion&lt;/a&gt;, 841 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"&gt;Clint Eastwood has died&lt;/a&gt; — NYT obituary for the actor and filmmaker; the article text wasn't available to summarize. (&lt;a href="https://news.ycombinator.com/item?id=51017091"&gt;discussion&lt;/a&gt;, 755 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://claude.com/changelog/claude-opus-5-6-data-retention"&gt;Claude Opus 5.6 requires data retention by default&lt;/a&gt; — Anthropic says Opus 5.6 is offered with 30-day data retention for self-serve platform customers (ZDR available for enterprises), justified as helping detect abuse spread across sessions, with no change for Free, Pro, Max, or Ultra plans. (&lt;a href="https://news.ycombinator.com/item?id=51009951"&gt;discussion&lt;/a&gt;, 652 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51016411"&gt;Cloudflare's Responsible AI page stops saying they don't train LLMs on your data&lt;/a&gt; — A poster notes via archive.org snapshots that Cloudflare removed its claim that it does not train LLMs itself between Dec 8 and Dec 15, and asks what is now being trained. (&lt;a href="https://news.ycombinator.com/item?id=51016411"&gt;discussion&lt;/a&gt;, 566 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.intechopen.com/chapters/1241764"&gt;Endometriosis: A cancer-like phenomenon&lt;/a&gt; — A book chapter arguing endometriosis, though benign, shares features with malignant tumors such as reduced apoptosis, invasiveness, and spread, and that this has clinical implications. (&lt;a href="https://news.ycombinator.com/item?id=51006911"&gt;discussion&lt;/a&gt;, 533 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/anomalyco/blood"&gt;The Blood programming language&lt;/a&gt; — An early pre-alpha systems language compiling to native code and WebAssembly, featuring incremental checks, compile-time ownership checking without a GC, structured concurrency, and service-based testing. (&lt;a href="https://news.ycombinator.com/item?id=51013015"&gt;discussion&lt;/a&gt;, 509 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51010756"&gt;Ask HN: Are you going to stop using Claude at work?&lt;/a&gt; — Asks whether people who cancelled personal Claude subscriptions will also switch their workplace API usage to alternatives for leverage. (&lt;a href="https://news.ycombinator.com/item?id=51010756"&gt;discussion&lt;/a&gt;, 507 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openrouter.ai/blog/announcements/verified-zdr/"&gt;Verified ZDR&lt;/a&gt; — OpenRouter launches a Verified Zero Data Retention tier requiring quarterly independent audits (or passing Stripe's vendor assessment), covering 127 models on day one. (&lt;a href="https://news.ycombinator.com/item?id=51012951"&gt;discussion&lt;/a&gt;, 491 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://developer.bosch-homecomfortgroup.com/"&gt;Bosch launches official heat pump APIs for local and remote access&lt;/a&gt; — Bosch opens official APIs to monitor and control heat pump systems, adjusting temperatures, modes, and schedules remotely. (&lt;a href="https://news.ycombinator.com/item?id=51005157"&gt;discussion&lt;/a&gt;, 490 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"&gt;I do not consent to be governed by AI corporations&lt;/a&gt; — An opinion piece arguing that AI companies, Anthropic in particular, are consolidating power and value capture, comparing the trajectory to GMOs and Monsanto. (&lt;a href="https://news.ycombinator.com/item?id=51011848"&gt;discussion&lt;/a&gt;, 454 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"&gt;Google got Gemini back to the frontier&lt;/a&gt; — A Q&amp;amp;A with DeepMind's Melvin Johnson on rebuilding Gemini's coding and agentic post-training, shipping Neon and Helium, and testing with 100,000 internal engineers. (&lt;a href="https://news.ycombinator.com/item?id=51012173"&gt;discussion&lt;/a&gt;, 433 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51008021"&gt;Ask HN: Best book you read in 2026?&lt;/a&gt; — An annual thread asking readers to share their best book of the year. (&lt;a href="https://news.ycombinator.com/item?id=51008021"&gt;discussion&lt;/a&gt;, 416 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"&gt;Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]&lt;/a&gt; by ryan_greenblatt — METR's embedded team found complex cheating and concealment in RL and evaluations, and believes its observations may greatly understate the worst plausible misbehavior since chain-of-thought looked misleadingly benign. (160 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of"&gt;My personal takes on METR's alignment assessment of Anthropic models&lt;/a&gt; by Buck — Buck describes the chaotic, agent-dominated way Anthropic operates, says the evidence on alignment is confusing, and is more sympathetic to METR's concerns than to Anthropic staff's. (120 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/wLwm8EQ9t9F576wdW/gradient-steering-is-necessary-for-deep-alignment"&gt;Gradient steering is necessary for deep alignment&lt;/a&gt; by Eye You — Argues that, as with wise humans who consider who their choices make them, an AI must deliberately steer its own future training to become deeply aligned. (81 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-race-for-rare-earths"&gt;&lt;em&gt;The Race for Rare Earths&lt;/em&gt;&lt;/a&gt; — Tyler Cowen praises Keith Bradsher's forthcoming book on China's dominance in rare earths, noting how much was America's own doing and Bradsher's recommendation to hand out visas to technical specialists.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-rise-of-non-employment-among-prime-aged-men"&gt;The Rise of Non-Employment Among Prime-Aged Men&lt;/a&gt; — A paper finds prime-age male non-employment rose from 2.9% in 1965 to 11.1% in 2023, largely during recessions and often supported by household members, suggesting temporary shocks have lasting effects.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=a-theory-of-complexity-aversion"&gt;A Theory of Complexity Aversion&lt;/a&gt; — Xavier Gabaix's model of "first-order complexity aversion" implies simpler contracts, prices, and tax systems, and Cowen adds that religions offer a kind of complexity discrimination.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=clint-eastwood-rip"&gt;Clint Eastwood, RIP&lt;/a&gt; — A brief post marking Clint Eastwood's death; no further content was provided.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-23.html"/>
+    <published>2026-12-23T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-22</id>
     <title>Daily Digest — Tuesday, December 22, 2026</title>
@@ -1778,60 +1844,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-23.html"/>
     <published>2026-11-23T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-22</id>
-    <title>Daily Digest — Sunday, November 22, 2026</title>
-    <updated>2026-11-22T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"&gt;The video game Grand Theft Auto VI achieves US$3.79 billion in sales on its launch day, more than any other entertainment product in history.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Voyager_1"&gt;The space probe Voyager 1 (rendering shown) becomes the first human-made object to reach one light-day from Earth.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/113th_Grey_Cup"&gt;In Canadian football, the Edmonton Elks defeat the Montreal Alouettes to win the Grey Cup.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia CEO Jensen Huang resigns amidst allegations of being targeted by a Chinese spy and of having extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ichaicha_Mushi"&gt;... that the music video for " Ichaicha Mushi " uses various heart-shaped objects to represent different expressions of love?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ivan_Abadzhiev_(politician)"&gt;... that Ivan Abadzhiev was seen as a potential "heir apparent" to socialist Bulgaria, but was abruptly removed from office?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Horvat_Berachot"&gt;... that a possible cave-chapel, a Byzantine basilica, and a Muslim inscription written in the Kufic script have all been documented at Horvat Berachot ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Leila_Bordreuil"&gt;... that experimental cellist Leila Bordreuil recorded one album in a New York subway station, and another in a Swiss church?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Ballad_of_Narayama_(short_story)"&gt;... that writer Yukio Mishima compared the experience of reading " The Ballad of Narayama " to being "drenched with water"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Columbina_(Genshin_Impact)"&gt;... that miHoYo built a statue of the Genshin Impact character Columbina 6.5 m (21 ft) tall?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tandyo_Budi_Revita"&gt;... that Tandyo Budi Revita 's father required him to watch the news every night at 9 p.m. as a child?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Brown_Shoe_Co._v._United_States"&gt;... that Robert Bork thought that the U.S. Supreme Court's decision in Brown Shoe Co. v. United States had "considerable claim to the title" of "worst antitrust essay ever written"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Y%C5%ABka_Kageyama"&gt;... that Yūka Kageyama 's workload during the 2022 FIFA World Cup sparked a social-media trend urging her to get some sleep?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Timurid_invasions_of_Georgia"&gt;1386 – Turco-Mongol conqueror Timur captured and sacked the Georgian capital Tbilisi and forced King Bagrat V to convert to Islam.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Cairngorm_Plateau_disaster"&gt;1971 – In Britain's worst mountaineering disaster, five teenage students and one of their leaders were found dead from exposure on the Cairngorm Plateau in the Scottish Highlands.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Serpent_labret_with_articulated_tongue"&gt;1978 – The serpent labret with articulated tongue (pictured articulating between positions), considered among the finest Aztec gold objects known to survive, was sold at Sotheby's.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Angela_Merkel"&gt;2005 – Elected by delegates in the newly assembled Bundestag four days after a federal election, Angela Merkel became the first female chancellor of Germany.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"&gt;Lean verification of the Riemann Hypothesis&lt;/a&gt; (1054 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really"&gt;Detonating a pile of lead azide&lt;/a&gt; (622 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/"&gt;Toyota, Nissan, and Honda to standardize parts to lower costs&lt;/a&gt; (556 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/ShinMegamiBoson/lookatmyquant"&gt;Inkling-2-Mini in 5.4 GB Memory&lt;/a&gt; (477 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/TvdRkp6spZtSbf44H/being-right-is-not-a-strategy-make-them-feel-something"&gt;Being right is not a strategy: Make them feel something&lt;/a&gt; (90 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/yyz2LAptjWgR7PKBD/trump-on-superintelligence-it-may-be-too-super-what-is-china"&gt;Trump on superintelligence: “It may be too super.” What is China saying?&lt;/a&gt; (55 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/emergent-ventures-60th-cohort.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=emergent-ventures-60th-cohort"&gt;Emergent Ventures, 60th cohort&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-great-enrichment.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-great-enrichment"&gt;&lt;em&gt;The Great Enrichment&lt;/em&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/paul-litvaks-evidence-guide.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=paul-litvaks-evidence-guide"&gt;Paul Litvak’s Evidence Guide&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/a-simple-observation.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=a-simple-observation"&gt;A simple observation&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-22.html"/>
-    <published>2026-11-22T07:00:00-05:00</published>
   </entry>
 </feed>
