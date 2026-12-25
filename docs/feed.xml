@@ -2,13 +2,72 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-24T11:30:47.348536+00:00</updated>
+  <updated>2026-12-25T11:30:37.843074+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-25</id>
+    <title>Daily Digest — Friday, December 25, 2026</title>
+    <updated>2026-12-25T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clint_Eastwood"&gt;American actor and filmmaker Clint Eastwood dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"&gt;A coal mine explosion in West Bengal, India, leaves at least 50 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Raoni_Metuktire"&gt;Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Huining_earthquake"&gt;At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"&gt;Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Christmas_food"&gt;... that Dickens's A Christmas Carol influenced the canon of Christmas food ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Christmas_Unicorn"&gt;... that Sufjan Stevens dressed up as a unicorn when performing his song " Christmas Unicorn " live?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Shoestring_Theatre"&gt;... that a producer of Shoestring Theatre wrote the script for the episode Santa Baby as too few scripts had been received?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Christmas_Island_red_crab_migration"&gt;... that a five-metre-high (16 ft) bridge was built in 2015 for use by Christmas Island red crabs during their annual migration ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Take_Me_Home_(4_Christmas)"&gt;... that Robbie Williams called most plagiarism lawsuits "complete bollocks" after " Take Me Home (4 Christmas) " was compared to one of his songs?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1st_Australian_Logistic_Support_Company"&gt;... that the 1st Australian Logistic Support Company obtained special permission to supply soldiers serving in the Vietnam War with two cans of beer per man on Christmas Day?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Only_Number_Ones"&gt;... that Cliff Richard's recent UK number-one album Only Number Ones comprises covers of eleven UK number-one singles and "White Christmas"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Farmers_Santa_Parade"&gt;... that Santa parachuted from an aeroplane during the 1937 Farmers Santa Parade, and almost hit a glass roof?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Canticle_of_the_Turning"&gt;... that the Advent hymn " Canticle of the Turning " is commonly sung at the University of Notre Dame's "milkshake Mass"?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/William_the_Conqueror"&gt;1066 – Norman Conquest : William the Conqueror was crowned King of England at Westminster Abbey.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Halley%27s_Comet"&gt;1758 – Based on predictions by Edmond Halley in 1705, Johann Georg Palitzsch observed a comet that was later named Halley's Comet.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Baptist_War"&gt;1831 – Samuel Sharpe, a Baptist preacher, began an unsuccessful eleven-day slave revolt in Jamaica.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kilvenmani_massacre"&gt;1968 – Families of striking Dalit workers were massacred by a gang in Kilvenmani, India, allegedly led by their landlords.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2016_Russian_Defence_Ministry_Tupolev_Tu-154_crash"&gt;2016 – A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51039205"&gt;Tell HN: Merry Christmas&lt;/a&gt; — A holiday post featuring a reconstructed melody ROM dump of the UM66T chip, which plays Jingle Bells, Santa Claus Is Coming to Town and We Wish You a Merry Christmas, based on Ken Shirriff's reverse-engineering write-up. (&lt;a href="https://news.ycombinator.com/item?id=51039205"&gt;discussion&lt;/a&gt;, 1385 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"&gt;Jensen Huang says Nvidia will now be a frontier AI model company&lt;/a&gt; — In his first interview since being reinstated, Huang says Nvidia will push open models (Nemotron, Cosmos, Groot, Alpamayo, BioNeMo) that partners post-train, and that it will rent rather than sell chips where export questions exist. (&lt;a href="https://news.ycombinator.com/item?id=51036170"&gt;discussion&lt;/a&gt;, 1222 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"&gt;Judge bans Meta glasses in the Netherlands&lt;/a&gt; — The Amsterdam District Court ruled in preliminary proceedings that the glasses violate the GDPR by sending bystanders' personal data to Meta's servers, banning them immediately and barring further processing of recorded material. (&lt;a href="https://news.ycombinator.com/item?id=51036197"&gt;discussion&lt;/a&gt;, 1204 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"&gt;Meta Glasses Banned in the Netherlands&lt;/a&gt; — The text of the Dutch court ruling itself, linked as the primary source for the Meta glasses ban. (&lt;a href="https://news.ycombinator.com/item?id=51036267"&gt;discussion&lt;/a&gt;, 580 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/wufang40615703/status/2136311263143874671"&gt;Opus had silently removed full protein sequences from our mutation SFT data&lt;/a&gt; — From the title, a report that Opus silently dropped full protein sequences from a mutation fine-tuning dataset; the article could not be fetched, so details are unavailable. (&lt;a href="https://news.ycombinator.com/item?id=51046440"&gt;discussion&lt;/a&gt;, 742 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/12"&gt;Backdoor in upstream anacron since Dec 2025&lt;/a&gt; — An oss-security list post, which by its title reports a backdoor in upstream anacron dating back to December 2025; the page content could not be meaningfully extracted, so specifics are unavailable. (&lt;a href="https://news.ycombinator.com/item?id=51041924"&gt;discussion&lt;/a&gt;, 574 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"&gt;An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs&lt;/a&gt; — Jeff Geerling gets macOS 27 booting natively on a 128-core Ampere Thelio Astra and a Raspberry Pi 5 with custom Metal drivers for AMD GPUs, with caveats like SIP disabled and slower app launches than Apple Silicon. (&lt;a href="https://news.ycombinator.com/item?id=51039008"&gt;discussion&lt;/a&gt;, 506 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/openai/codex/issues/70477"&gt;OpenAI Codex now refuses to compose original music via MIDI, notation, and code&lt;/a&gt; — A GitHub issue reports that the new Sound integration makes the models refuse direct MIDI or notation composition, even after the plugin is disabled in config. (&lt;a href="https://news.ycombinator.com/item?id=51042083"&gt;discussion&lt;/a&gt;, 490 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations"&gt;Non-political AI safety donation recommendations&lt;/a&gt; by Eric Neyman — Donation recommendations for people who don't want to give politically, arguing that for most U.S. donors, 501(c)(4)s are roughly 2–2.5x more cost-effective than 501(c)(3)s and that now is the best time to give. (58 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/tMWN4raFnfzLgYXiY/a-garbled-list-of-projects-i-would-like-to-fund-2026-12"&gt;A garbled list of projects I would like to fund (2026-12)&lt;/a&gt; by Elizabeth — A Lightcone Commons evaluator lists the kinds of projects they want to fund, including conservative-oriented political advocacy, better AI forecasting questions, and animal welfare work with strong epistemics. (51 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=conduct-in-u-s-labor-markets"&gt;Conduct in U.S. Labor Markets&lt;/a&gt; — A working paper testing market by market which labor market conduct fits best finds 45% of employment in oligopsonistic competition, 34% in partial collusion, 22% in monopsonistic competition and under 1% in full collusion.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=economic-development-and-the-production-of-eminent-individuals"&gt;Economic Development and the Production of Eminent Individuals&lt;/a&gt; — A study of 77 countries finds income per capita strongly associated with per-capita production of notable people (elasticities 0.44–0.88), and talent-rich birth cohorts followed by faster income growth.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=santa-an-interesting-perspective"&gt;Santa: An Interesting Perspective&lt;/a&gt; — A quoted riff arguing that discovering parents fill the stockings doesn't disprove Santa, since St. Nicholas still moves adults to give anonymously, with a link to his tomb in Turkey.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-25.html"/>
+    <published>2026-12-25T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-24</id>
     <title>Daily Digest — Thursday, December 24, 2026</title>
@@ -1791,69 +1850,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-25.html"/>
     <published>2026-11-25T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-24</id>
-    <title>Daily Digest — Tuesday, November 24, 2026</title>
-    <updated>2026-11-24T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/BepiColombo"&gt;The joint ESA – JAXA mission BepiColombo enters orbit around Mercury.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ukhnaagiin_Kh%C3%BCrels%C3%BCkh"&gt;Mongolian president Ukhnaagiin Khürelsükh announces his resignation in response to corruption allegations.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Rohingya_genocide_case"&gt;The International Court of Justice rules that Myanmar has committed genocide against the Rohingya people.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"&gt;The video game Grand Theft Auto VI achieves US$3.79 billion in sales on its launch day, more than any other entertainment product in history.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/First_Christian_Church_(Walker_Avenue,_Oklahoma_City)"&gt;... that during the construction of Oklahoma City's "egg church", its pastor said that "many visitors come to scoff but remain to praise"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mari_texts"&gt;... that an estimated 20,000 tablets and fragments were unearthed at Mari between 1934 and 1937?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hurricane_Rachel_(2026)"&gt;... that Hurricane Rachel forced the cancellation of the annual Moab 240 and left 70 runners and volunteers stranded?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Xamuel"&gt;... that Brazilian rapper Xamuel 's first album was inspired by the idea of a court jester?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lee_Han-gyul"&gt;... that K-pop singer Lee Han-gyul was abandoned as a baby, but stated his birth parents "must have had a reason"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/El_Da%C3%B1a"&gt;... that in 2025, El Daña was named as the world's oldest drag king by the Guinness Book of Records?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2023_Shanghai_Masters"&gt;... that the 2023 Shanghai Masters was the first snooker tournament held in mainland China for four years because of the COVID-19 pandemic?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Magnolia_Petroleum_Building_(Oklahoma_City)"&gt;... that in Oklahoma City, an office building was built with a service station underneath ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Samara_(house)"&gt;... that the owner of an Indiana house was so proud of the design that he wore neckties with patterns inspired by its architect?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_the_Indus"&gt;1221 – Mongol invasion of the Khwarazmian Empire : Genghis Khan defeated Khwarazmian prince Jalal al-Din in the Battle of the Indus.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Lookout_Mountain"&gt;1863 – American Civil War : Union forces captured Lookout Mountain, helping them break the Confederate siege of Chattanooga, Tennessee.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Theresienstadt_Ghetto"&gt;1941 – The Holocaust : The Theresienstadt Ghetto (depicted) was founded as a waystation to Nazi extermination camps and a "retirement settlement" for elderly and prominent Jews to mislead their communities about the Final Solution.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1976_%C3%87ald%C4%B1ran%E2%80%93Muradiye_earthquake"&gt;1976 – A magnitude-7.3 earthquake struck eastern Turkey, destroying most of buildings in the area and causing at least 4,000 casualties.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"&gt;Nvidia Reinstates Jensen Huang as CEO&lt;/a&gt; (2616 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://ladybird.org/posts/alpha/"&gt;Ladybird is now in alpha&lt;/a&gt; (2045 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://twitter.com/ylecun/status/2124550037912920090"&gt;"Dario is hyping the dangers so OSS models are illegal and he stays in control"&lt;/a&gt; (1730 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"&gt;Jensen Huang Reinstated as Nvidia CEO&lt;/a&gt; (1708 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://arm.jonpalmisc.com/"&gt;Per Arm's request, this site will be discontinued on 4 December 2026 :(&lt;/a&gt; (1063 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/glushchenko/fsnotes/discussions/2056"&gt;Apple removed my open-source app from EU App Stores after 9 years&lt;/a&gt; (588 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://stalw.art/blog/microsoft-exchange-replacement/"&gt;Stalwart is now a drop-in replacement for Microsoft Exchange&lt;/a&gt; (501 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://blog.kagi.com/kagi-mail-public-beta"&gt;Kagi Mail (public beta)&lt;/a&gt; (436 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription"&gt;New York Bans Subscription and Post-Purchase Fees on Cars&lt;/a&gt; (402 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/4eXof4KR6d4edmcJ2/everyone-in-ai-safety-gets-fomo"&gt;Everyone in AI safety gets FOMO&lt;/a&gt; (107 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/nWRps3zxN7isngSsT/joseph-miller-actually-tried-is-that-enough"&gt;Joseph Miller Actually Tried. Is that enough?&lt;/a&gt; (93 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic"&gt;Human military relevance is more important than economic relevance&lt;/a&gt; (79 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/NyCFKxR74RgRbs7SM/thinking-is-hard-for-humans"&gt;Thinking is Hard (for Humans)&lt;/a&gt; (71 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/b5HyeFmb3mbuG3bbL/why-do-modern-people-ask-small-questions"&gt;Why do modern people ask small questions?&lt;/a&gt; (70 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/yCrcj28HdLt4yxT48/the-pythagorean-theorem-as-a-whole-with-its-own-character"&gt;The Pythagorean Theorem as a “whole,” with its own character&lt;/a&gt; (57 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/best-non-fiction-books-of-2026.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=best-non-fiction-books-of-2026"&gt;Best non-fiction books of 2026&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/94257.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=94257"&gt;The Tyranny of the Alphabet 2&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/still-unproven-can-britain-build-a-tunnel.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=still-unproven-can-britain-build-a-tunnel"&gt;Still Unproven: Can Britain Build a Tunnel?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-ai-gains-that-gdp-misses.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-ai-gains-that-gdp-misses"&gt;The AI gains that gdp misses&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-24.html"/>
-    <published>2026-11-24T07:00:00-05:00</published>
   </entry>
 </feed>
