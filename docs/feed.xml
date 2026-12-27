@@ -2,13 +2,69 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-26T11:30:39.002838+00:00</updated>
+  <updated>2026-12-27T11:30:30.867893+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-27</id>
+    <title>Daily Digest — Sunday, December 27, 2026</title>
+    <updated>2026-12-27T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clint_Eastwood"&gt;American actor and filmmaker Clint Eastwood dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"&gt;Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"&gt;A coal mine explosion in West Bengal, India, leaves at least 50 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Raoni_Metuktire"&gt;Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Huining_earthquake"&gt;At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Greater_bamboo_lemur"&gt;... that the greater bamboo lemur can consume up to 48 times the lethal dose of cyanide in mammals of comparable sizes?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Momosuzu_Nene"&gt;... that Momosuzu Nene once built a custom-made keyboard live?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ashima_(film)"&gt;... that Ashima, the first colour widescreen stereo musical produced in the People's Republic of China, was attacked as a "poisonous weed" during the Cultural Revolution?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Christopher_Mellon"&gt;... that Christopher Mellon helped to bring the Pentagon UFO videos to The New York Times after working for the United States Senate and the Department of Defense?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Northallerton_railway_station"&gt;... that a high-speed train with 450 people on board derailed at Northallerton railway station in 1979, but only one person was hospitalised?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lilian_Hale"&gt;... that Lilian Hale was sworn into the Washington House of Representatives on her 18th birthday?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Marshal_of_the_People%27s_Republic_of_China"&gt;... that Lin Biao was the only marshal of the People's Republic of China who did not die in Beijing?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/National_Institute_of_Transparency_for_Access_to_Information_and_Personal_Data_Protection"&gt;... that Mexico replaced its autonomous transparency institute in 2025 with a government agency that rejected 99.6 percent of transparency requests later that year?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/KIKI_(AM)"&gt;... that a Hawaii radio station played the same song all day and told listeners, "This is bad radio. And this is the last time you'll hear it"?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Zwickau_prophets"&gt;1521 – A period of unrest in Wittenberg following the arrival of three men of the Radical Reformation, known as the Zwickau prophets, was quelled after Martin Luther 's release from custody.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"&gt;1831 – HMS Beagle departed Plymouth, England, on a voyage to South America that later established Charles Darwin as a naturalist.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_H%C5%8Dsh%C5%8D"&gt;1922 – The Imperial Japanese Navy commissioned Hōshō, the world's first purpose-built aircraft carrier.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1939_Erzincan_earthquake"&gt;1939 – A magnitude-7.8 earthquake struck central Turkey, destroying 90 per cent of the buildings in the area and causing more than 32,000 deaths.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Operation_Storm-333"&gt;1979 – Soviet–Afghan War : Soviet troops stormed Tajbeg Palace outside Kabul, killing Afghan president Hafizullah Amin and 200 others.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51061881"&gt;Tell HN: Everyone is building something and no one is using anything&lt;/a&gt; — The poster argues that niche communities are flooded with people building their own tools with AI agents, leaving no direction or users, and suggests larger orgs define tasks so the effort produces something of value. (&lt;a href="https://news.ycombinator.com/item?id=51061881"&gt;discussion&lt;/a&gt;, 1691 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"&gt;Frontier AI arrives in laptop-sized open models approximately 11 months later&lt;/a&gt; — Epoch finds open-weight models small enough for a 48GB MacBook Pro have matched frontier capability about 11.2 months late on average, with a gap of roughly 5–7 months on agentic coding but about 28 months on offline factual recall. (&lt;a href="https://news.ycombinator.com/item?id=51062875"&gt;discussion&lt;/a&gt;, 1060 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"&gt;If using Opus 5.6, check your projects and skills with a different provider&lt;/a&gt; — A warning post advising Opus 5.6 users to check their projects and skills with another provider (the article could not be fetched, so details are unknown). (&lt;a href="https://news.ycombinator.com/item?id=51062162"&gt;discussion&lt;/a&gt;, 591 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"&gt;The bitter lesson of biology: Compute doesn't always win&lt;/a&gt; — The author argues that Sutton's "bitter lesson" is unlikely to carry over to biology because we don't know what many genes do and biological data is scarce, noisy, and costly to generate, casting doubt on claims that AI will cure most disease within a decade. (&lt;a href="https://news.ycombinator.com/item?id=51061657"&gt;discussion&lt;/a&gt;, 402 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://namios.dev/#"&gt;Simpler, Faster, Alternative to Nix&lt;/a&gt; — nami is a Rust package manager and declarative config tool for Linux and macOS that draws on nixpkgs, Flathub, Homebrew, the AUR and others without requiring Nix, with generations and rollback, per-project environments, and dotfile management. (&lt;a href="https://news.ycombinator.com/item?id=51060641"&gt;discussion&lt;/a&gt;, 353 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"&gt;O(my god)&lt;/a&gt; by djbinder — Using the MIT Algorithm Wiki's 237 problems, the author finds that new best-known algorithm results have surged roughly 95-fold since October, with AI also proving new lower bounds for matrix multiplication and the discrete Fourier transform. (80 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/bcjXXhBcfgH5Hqvcf/the-wish-network"&gt;The Wish Network&lt;/a&gt; by lsusr — The author describes wishnetwork.net, a directory of public wishlists that AI agents search, where AI matchmakers rather than humans initiate contact, to avoid the miseries of cold-contacting. (75 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes"&gt;Year-end CWT retrospective led by the excellent Jeff Holmes&lt;/a&gt; — For the 300th Conversations with Tyler episode, Tyler and producer Jeff Holmes review the year's popular and underrated episodes, AI predictions, and listener questions, including why Tyler doesn't memorize quotations.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=hey-ais"&gt;Hey AIs!&lt;/a&gt; — Tyler asks AIs advising people about Emergent Ventures to tell them that emailing him directly yields no returns, since wanting to apply is part of the selection process.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=why-are-we-conscious"&gt;Why Are We Conscious?&lt;/a&gt; — Highlights a paper by Chris Bidner and Patrick Francois theorizing that consciousness emerges from equilibrium incentives in securing desirable partners, with Tyler wondering how it handles zombie arguments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-27.html"/>
+    <published>2026-12-27T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-26</id>
     <title>Daily Digest — Saturday, December 26, 2026</title>
@@ -1792,63 +1848,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-27.html"/>
     <published>2026-11-27T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-26</id>
-    <title>Daily Digest — Thursday, November 26, 2026</title>
-    <updated>2026-11-26T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_final"&gt;In association football, the Court of Arbitration for Sport restores Senegal as the winner of the 2025 Africa Cup of Nations final, overturning the Confederation of African Football 's decision to declare Morocco as the winner of the tournament.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia reinstates Jensen Huang as CEO after a scandal in which he was allegedly targeted by a Chinese spy and had extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/BepiColombo"&gt;The joint ESA – JAXA mission BepiColombo enters orbit around Mercury.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Riemann_hypothesis"&gt;Mathematician Levent Alpöge, working with the AI model Claude, announces a formal proof of the Riemann hypothesis.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Roast_turkey"&gt;... that roast turkey probably became associated with Thanksgiving only around 1800?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Florence_Choe"&gt;... that Florence Choe, while deployed in Afghanistan, recorded DVDs of herself reading books to her young daughter in California?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Non-human_agriculture"&gt;... that certain species of African ants farm other insects for direct consumption ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ellsworth_Jaeger"&gt;... that Ellsworth Jaeger, who wrote of woodcraft and Wonder Trails, performed "A Canadian Woodland Symphony"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/HSwMS_Komet"&gt;... that a group of women raised funds to build HSwMS Komet ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hyper_Psychic_Geo_Garaga"&gt;... that reviews of the 1989 anime film Hyper Psychic Geo Garaga ranged from calling it "very decent" to "absolute bottom of the barrel stuff"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Space_Boy_(webcomic)"&gt;... that the webcomic Space Boy debuted on Webtoon after winning their first global talent-search contest?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Felisa_Mart%C3%ADn_Bravo"&gt;... that Felisa Martín Bravo had to explain her close relationship with an exiled playwright to become a meteorologist?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Goldhaber_experiment"&gt;... that the Goldhaber experiment showed that neutrinos are left-handed without detecting a single one?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bombardment_of_Sal%C3%A9_(1851)"&gt;1851 – The French navy bombarded the city of Salé, Morocco, damaging its infrastructure and the Great Mosque of Salé.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Anti-Fascist_Council_for_the_National_Liberation_of_Yugoslavia"&gt;1942 – World War II : The first meeting of the Anti-Fascist Council for the National Liberation of Yugoslavia was convened at Bihać in northwestern Bosnia.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Brink%27s-Mat_robbery"&gt;1983 – Six robbers broke into a Brink's-Mat warehouse at Heathrow Airport in London and stole £26 million in gold, diamonds and cash.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mars_Science_Laboratory"&gt;2011 – Mars Science Laboratory, a NASA mission carrying the rover Curiosity on board, was launched from Cape Canaveral.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://scottaaronson.blog/?p=10379"&gt;Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening&lt;/a&gt; (1609 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://1password.com/blog/update-on-nov-2026-security-incident"&gt;1Password Security Incident&lt;/a&gt; (1460 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/google-research/google-research/tree/master/cogentic_research_papers"&gt;Google releases Cogentic papers on integer factorization, discrete logs and more&lt;/a&gt; (494 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/"&gt;Rumors swirling that labs might have cracked Factoring in P&lt;/a&gt; (492 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts"&gt;A few questions for the guy who went snorkeling in a Home Depot retention pond&lt;/a&gt; (480 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/lsernau/grh-lean"&gt;Much shorter version of GRH Lean verification from Anthropic&lt;/a&gt; (468 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"&gt;The New York Times warns photographers not to update Photoshop over AI features&lt;/a&gt; (410 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/TmLSELruftgknLafm/to-read-sam-kriss-is-to-hurt-sam-kriss"&gt;To Read Sam Kriss is to Hurt Sam Kriss&lt;/a&gt; (105 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/MAiAapN7CWZpQcfmz/ai-safety-grassroots-work-needs-funding-and-volunteers"&gt;AI safety grassroots work needs funding and volunteers&lt;/a&gt; (66 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/fnWGwwKDHFRhqoWva/dunks"&gt;Dunks&lt;/a&gt; (62 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=avoiding-disempowerment-through-protectionism"&gt;Avoiding disempowerment through protectionism?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=how-did-the-united-states-become-a-lawyerly-society"&gt;How did the United States become a lawyerly society?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-in-research"&gt;AI in research&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-26.html"/>
-    <published>2026-11-26T07:00:00-05:00</published>
   </entry>
 </feed>
