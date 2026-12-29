@@ -6,7 +6,14 @@ feed via GitHub Pages.
 
 **Sources:** Wikipedia Main Page (Topics in the news · Did you know · On this day) ·
 Hacker News (≥ score threshold) · LessWrong (≥ karma threshold) · Marginal Revolution
-(previous calendar day's posts, excluding “assorted links”, with one-sentence summaries). Every
+(previous calendar day's posts, excluding “assorted links”, with one-sentence summaries) ·
+[Daily Nous](https://dailynous.com/feed/) and [Leiter Reports](https://leiterreports.com/feed/)
+(all posts since the previous digest scrape, each with a one-sentence summary).
+Each blog catches up independently after a failed fetch. Same-day reruns rebuild
+the whole edition. Without local scrape data the cutoff uses the previous Atom
+build time, then the scheduled 06:30 local time, or 24 hours for a first edition.
+
+Every
 digest ends with a link to Rate Your Music's [new music](https://rateyourmusic.com/new-music/)
 page (the page itself can't be scraped: it requires a human Cloudflare check).
 

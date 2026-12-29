@@ -56,6 +56,8 @@ def template_digest(data: dict) -> str:
         "hackernews": "Hacker News",
         "lesswrong": "LessWrong",
         "marginalrevolution": "Marginal Revolution",
+        "dailynous": "Daily Nous",
+        "leiterreports": "Leiter Reports",
     }
 
     def emit(lines: list[str], heading: str, items: list[dict]) -> None:

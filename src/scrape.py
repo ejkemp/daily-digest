@@ -6,7 +6,7 @@ import sys
 import traceback
 
 from .common import DATA_DIR, load_config
-from .sources import hackernews, lesswrong, marginalrevolution, wikipedia
+from .sources import hackernews, lesswrong, marginalrevolution, philosophy, wikipedia
 
 SOURCES = {
     "wikipedia": wikipedia.fetch,
@@ -18,23 +18,31 @@ SOURCES = {
 
 def main() -> int:
     config = load_config()
-    today = dt.date.today().isoformat()
+    until = dt.datetime.now(dt.UTC)
+    today = until.astimezone().date().isoformat()
     result = {
         "date": today,
-        "generated_at": dt.datetime.now(dt.UTC).isoformat(),
+        "generated_at": until.isoformat(),
         "sources": {},
     }
 
     any_ok = False
-    for name, fetch in SOURCES.items():
+    for name in [*SOURCES, *philosophy.FEEDS]:
+        since = None
         try:
-            items = fetch(config)
+            if name in philosophy.FEEDS:
+                since = philosophy.previous_cutoff(name, until)
+                items = philosophy.fetch(config, name, since, until)
+            else:
+                items = SOURCES[name](config)
             result["sources"][name] = {"ok": True, "items": items}
             any_ok = True
             print(f"[scrape] {name}: {len(items)} items")
         except Exception as e:
             traceback.print_exc()
             result["sources"][name] = {"ok": False, "error": str(e), "items": []}
+            if since is not None:
+                result["sources"][name]["retry_since"] = since.isoformat()
             print(f"[scrape] {name}: FAILED ({e})", file=sys.stderr)
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
