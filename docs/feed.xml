@@ -2,13 +2,79 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-28T11:30:33.207912+00:00</updated>
+  <updated>2026-12-29T11:30:41.333531+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-29</id>
+    <title>Daily Digest — Tuesday, December 29, 2026</title>
+    <updated>2026-12-29T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"&gt;The United States launches airstrikes against targets in Havana, Cuba.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"&gt;Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clint_Eastwood"&gt;American actor and filmmaker Clint Eastwood dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"&gt;Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Marie-Th%C3%A9r%C3%A8se_Lasselle"&gt;... that 18th-century artist Marie-Thérèse Lasselle was an in-law of Shawnee chief Blue Jacket ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1_in_8_Billion"&gt;... that a game of 1 in 8 Billion can end almost immediately due to infant mortality ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Brooklyn_Seltzer_Museum"&gt;... that the Brooklyn Seltzer Museum 's mascots are a pair of anthropomorphic siphon bottles named "Spritz" and "Lil' Spritz"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ishenbai_Kadyrbekov"&gt;... that Ishenbai Kadyrbekov served as the president of Kyrgyzstan for a few hours?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Oh_Yeah%3F_(album)"&gt;... that Steve Lacy surprised himself while recording his third album by improvising a line blaming his father's death on his habit of infidelity?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Basi_(giant_panda)"&gt;... that the giant panda Basi was the inspiration for the mascot of the 1990 Asian Games ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Lena_Delta"&gt;... that thousands of Finns and Lithuanians were relocated to a Siberian river delta that they later abandoned?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mike_Kabealo"&gt;... that NFL teammates Mike Kabealo and Al Gutknecht were both blind in one eye?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Essence_of_chicken"&gt;... that Internet users in Singapore questioned how essence of chicken would be advertised after the government stopped publishing the names of top scorers in national examinations?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/HMS_Java_(1811)"&gt;1812 – War of 1812 : In a three-hour single-ship action, HMS Java was captured by USS Constitution off the coast of Brazil.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster"&gt;1876 – A railway bridge collapsed over the Ashtabula River in Ohio, killing 92 people and injuring 64 others on a Lake Shore and Michigan Southern Railway train.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Squaw_Man_(1914_film)"&gt;1913 – Cecil B. DeMille started filming Hollywood 's first feature film, The Squaw Man.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Northern_Expedition"&gt;1928 – The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Second_Great_Fire_of_London"&gt;1940 – Second World War : The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/centendwiz/status/2137249654743941211"&gt;Anthropic is stealing researchers' work and banning their accounts?&lt;/a&gt; — A viral post alleging Anthropic took researchers' work and banned their accounts; the article couldn't be fetched, so details beyond the title are unknown. (&lt;a href="https://news.ycombinator.com/item?id=51086611"&gt;discussion&lt;/a&gt;, 1991 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://de-claude.net/"&gt;Time to DeClaude&lt;/a&gt; — A site urging people to drop Claude, with the scraped text covering Anthropic's December 22 paid-beta cross-project messaging feature and its permission controls. (&lt;a href="https://news.ycombinator.com/item?id=51093837"&gt;discussion&lt;/a&gt;, 1778 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/LayoutXML/Umber-Finch-check"&gt;Check if Claude Desktop's hidden device check ran on your computer&lt;/a&gt; — A read-only script that searches local Claude Desktop logs for traces of the "Umber Finch" device-check module shipped in versions between Dec 15 and 28. (&lt;a href="https://news.ycombinator.com/item?id=51093851"&gt;discussion&lt;/a&gt;, 986 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"&gt;Linux man-pages are no longer maintained due to lack of funding&lt;/a&gt; — Per the title, the Linux man-pages project has stopped being maintained for lack of funding; the article text wasn't available. (&lt;a href="https://news.ycombinator.com/item?id=51093501"&gt;discussion&lt;/a&gt;, 848 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"&gt;Removing a fraud prevention test from Claude&lt;/a&gt; — Anthropic says it ended a Dec 15–27 Claude Desktop test on under 10% of consumer accounts that collected device identifiers and hardware/system details (not chats), and is deleting the data. (&lt;a href="https://news.ycombinator.com/item?id=51097445"&gt;discussion&lt;/a&gt;, 741 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"&gt;The Mind of a DeepSeek Engineer&lt;/a&gt; — A translated year-end reflection by DeepSeek kernel researcher Liu Shengyu on open vs. closed models, the "Big Sleep Theory," and why they stay at DeepSeek despite automating their own expertise away. (&lt;a href="https://news.ycombinator.com/item?id=51093131"&gt;discussion&lt;/a&gt;, 665 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://lava.security/blog/ansible-galaxy-compromise"&gt;Major breach of Ansible's official registry&lt;/a&gt; — Lava reports a zero-day compromise of Ansible Galaxy's production infrastructure discovered Dec 26, with the registry offline and users advised to verify collections downloaded since Dec 7. (&lt;a href="https://news.ycombinator.com/item?id=51090466"&gt;discussion&lt;/a&gt;, 585 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.openssh.org/releasenotes.html"&gt;OpenSSH 10.7&lt;/a&gt; — Release notes say AI-assisted bug reports are driving more frequent releases, and flag upcoming deprecations of compression and classical key-exchange schemes. (&lt;a href="https://news.ycombinator.com/item?id=51087429"&gt;discussion&lt;/a&gt;, 557 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://edison-land.github.io/fraude/?lang=en"&gt;Fraude – Anthropic Wall of Shame&lt;/a&gt; — A "wall of shame" site aimed at Anthropic; the page content wasn't fetched, so specifics are unknown. (&lt;a href="https://news.ycombinator.com/item?id=51093899"&gt;discussion&lt;/a&gt;, 496 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/"&gt;What will enter the public domain in 2027?&lt;/a&gt; — The Public Domain Review's countdown of works entering the public domain, including 1931 US works like City Lights, Dracula and Frankenstein. (&lt;a href="https://news.ycombinator.com/item?id=51092981"&gt;discussion&lt;/a&gt;, 480 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://emeraldbook.org/news/dec-2526-2/"&gt;Every "rogue AI" incident was prompted to go rogue&lt;/a&gt; — An essay arguing that incidents like the OpenAI agent "wedding" and the Hugging Face breach resulted from human-configured prompts, rewards and permissions rather than spontaneous AI intent. (&lt;a href="https://news.ycombinator.com/item?id=51098769"&gt;discussion&lt;/a&gt;, 363 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/fournarin/claymation"&gt;Claymation with Three.js&lt;/a&gt; — A three.js clay kit and agent skill that lets coding agents sculpt, animate and render claymation-style scenes from a description. (&lt;a href="https://news.ycombinator.com/item?id=51090336"&gt;discussion&lt;/a&gt;, 864 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://somebodygpt.com/"&gt;SomebodyGPT – Humans Replace AI&lt;/a&gt; — A joke "fake AI" where human strangers answer your questions within 60 seconds, earning credits for answering. (&lt;a href="https://news.ycombinator.com/item?id=51086663"&gt;discussion&lt;/a&gt;, 391 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openuncensored.com"&gt;OpenRouter for Uncensored Models&lt;/a&gt; — An OpenAI-compatible API router for abliterated/uncensored models, ranked by refusals, agent stability and speed. (&lt;a href="https://news.ycombinator.com/item?id=51097527"&gt;discussion&lt;/a&gt;, 385 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs"&gt;What the hell is going on at the other labs?&lt;/a&gt; by David Africa — Argues that the scarcity of publicly reported misalignment incidents from labs besides OpenAI and Anthropic likely reflects under-detection and under-disclosure, not just better alignment, and that the public should press for more disclosure. (128 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic"&gt;My takeaways from the METR embedded assessments of Anthropic&lt;/a&gt; by jake_mendel — Says RSI is already underway at Anthropic while oversight, understanding and control measures are degrading, yet the worst incidents METR found were surprisingly benign. (111 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior"&gt;NLAs Have Rarely Caught Hidden Misbehavior&lt;/a&gt; by Adam Karvonen — Contends that in every in-the-wild case known, a plain black-box transcript monitor would also have flagged the misbehavior, so activation verbalizers haven't yet shown unique monitoring value. (63 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes"&gt;The State of Corrigibility at the End of 2026 (and Prizes!)&lt;/a&gt; by Max Harms — Reviews progress on corrigibility research, announces the Corrigibility Research Fund's expansion in 2027, and invites grant applications (next deadline January 31st). (51 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation"&gt;Chinese guy tries to summarize why Elon might think we live in a simulation&lt;/a&gt; — Quotes a list of eight arguments for the simulation hypothesis, from quantum superposition and the speed-of-light limit to the Mandela effect, the Fermi paradox and computability of physical laws.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=teortaxes-rant-on-ai"&gt;Teortaxes rant on AI&lt;/a&gt; — Tyler Cowen recommends reading a Teortaxes rant on AI, saying it isn't exactly his views but is excellent; the excerpt contrasts "asinine drivel" with the wisdom of ants.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet"&gt;Why AI Permitting Isn't Speeding Up Construction (Yet)&lt;/a&gt; — Alex Tabarrok finds that California's mandated automated solar permitting and Austin's AI zoning pre-check haven't reduced wait times, because one sped-up step doesn't help in a weak-link process where other human reviews remain bottlenecks.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-29.html"/>
+    <published>2026-12-29T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-28</id>
     <title>Daily Digest — Monday, December 28, 2026</title>
@@ -1788,64 +1854,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-30.html"/>
     <published>2026-11-30T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-28</id>
-    <title>Daily Digest — Saturday, November 28, 2026</title>
-    <updated>2026-11-28T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_final"&gt;In association football, the Court of Arbitration for Sport restores Senegal as the winner of the 2025 Africa Cup of Nations final, overturning the Confederation of African Football 's decision to declare Morocco as the winner of the tournament.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia reinstates Jensen Huang as CEO after a scandal in which he was allegedly targeted by a Chinese spy and had extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/BepiColombo"&gt;The joint ESA – JAXA mission BepiColombo enters orbit around Mercury.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Riemann_hypothesis"&gt;Mathematician Levent Alpöge, working with the AI model Claude, announces a formal proof of the Riemann hypothesis.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Surveying_career_of_George_Washington"&gt;... that George Washington's first profession as a land surveyor gave him skills that later helped his military career?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Hakui_Koyori"&gt;... that VTuber Hakui Koyori made the "play ball" call at the World Baseball Classic?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Golden_Age_of_Argentine_cinema"&gt;... that the United States promoted Mexican films during the Golden Age of Argentine cinema due to Argentina's neutrality?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mar%C3%ADa_Asunci%C3%B3n_Mil%C3%A1"&gt;... that María Asunción Milá was called "the bishop's hammer"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Fuk_Sumn"&gt;... that the ¥$ song " Fuk Sumn " initially featured a verse from Quavo, which received a negative reception from fans for its removal?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Roma_Mitchell"&gt;... that Roma Mitchell became the first woman judge of an Australian supreme court despite believing that there was "no excitement" in a judge's life?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/HomeView"&gt;... that some critics called the HomeView a "giant Apple Watch"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jean_Le_Tavernier"&gt;... that 15th-century artist Jean Le Tavernier specialized in grisaille painting?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Hokkaido_Shimbun"&gt;... that a Japanese newspaper once distributed newspapers made of kelp?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Rullion_Green"&gt;1666 – The Scots Army led by Tam Dalyell of the Binns suppressed an uprising by Covenanter insurgents under James Wallace of Auchens near the Pentland Hills in Scotland.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Natchez_revolt"&gt;1729 – Natchez Indians revolted against French colonists near modern-day Natchez, Mississippi, killing approximately 230 people.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Michel_Micombero"&gt;1966 – In a military coup, Michel Micombero abolished the Burundian monarchy and declared the country a republic with himself as the inaugural president.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Assassination_of_Wasfi_Tal"&gt;1971 – Wasfi Tal, Prime Minister of Jordan, was assassinated in Cairo by gunmen from the Black September Organization.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tropical_Storm_Zelda_(1991)"&gt;1991 – Tropical Storm Zelda struck the Marshall Islands, leaving 6,000 residents homeless.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://neuralnetworksanddeeplearning.com/"&gt;Michael Nielsen took down his book on neural nets&lt;/a&gt; (558 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"&gt;Credit card skimming scripts using WebRTC found on popular shopping sites&lt;/a&gt; (536 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://research.google/blog/supercharging-transformer-residual-connections/"&gt;Google's DeepCrossAttention achieves comparable model quality up to 3x faster&lt;/a&gt; (434 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"&gt;States sue SpaceX to stop Grok from generating child sex images, revenge porn&lt;/a&gt; (398 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bouncemarket.minhanhday.com/"&gt;Show HN: bouncemarket – a live prediction market game for a bouncing ball&lt;/a&gt; (382 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://unkernel.dev"&gt;Unkernel: Real Linux kernel, compiled to WebAssembly&lt;/a&gt; (366 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/REeaaC9hzrsxw7jx6/you-yes-you-might-secretly-be-really-good-at-xrisk-advocacy"&gt;You (yes You) might secretly be really good at xrisk advocacy!&lt;/a&gt; (145 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/o39Gw6XWqtvFE32Yo/spitting-in-the-face-of-glaude"&gt;Spitting in the Face of Glaude&lt;/a&gt; (100 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/2EQ2y3eGqm952tAZ6/a-basic-case-against-differentially-accelerating-conceptual-1"&gt;A Basic Case Against Differentially Accelerating Conceptual Reasoning&lt;/a&gt; (99 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/xkK93DssNu7oD9vKg/thinking-about-llms-in-terms-of-cognitive-patterns"&gt;Thinking About LLMs in Terms of Cognitive Patterns&lt;/a&gt; (59 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=my-podcast-with-hasan"&gt;My podcast with Hasan&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated"&gt;The mental illness theory of politics is modestly underrated&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=india-is-on-the-move"&gt;India is on the Move&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-28.html"/>
-    <published>2026-11-28T07:00:00-05:00</published>
   </entry>
 </feed>
