@@ -33,6 +33,18 @@ class PhilosophyTests(unittest.TestCase):
         self.assertEqual(posts[0]["content"], "Real body")
         self.assertEqual(get.call_args.kwargs["params"], {"paged": 2})
 
+    @patch.object(blogs.requests, "get")
+    def test_heap_roundups_only_excluded_from_daily_nous(self, get):
+        response = page(15, 14, 13, 12)
+        response.content = response.content.replace(b"Post 15", b"Mini-Heap").replace(
+            b"Post 14", b"Link Heap #42"
+        )
+        get.return_value = response
+        since = self.until.replace(hour=12)
+        posts = blogs.fetch({}, "dailynous", since, self.until)
+        self.assertEqual([p["title"] for p in posts], ["Post 13"])
+        self.assertEqual(len(blogs.fetch({}, "leiterreports", since, self.until)), 3)
+
     def test_rerun_and_independent_recovery(self):
         with tempfile.TemporaryDirectory() as tmp, patch.multiple(
             blogs, DATA_DIR=Path(tmp), DIGESTS_DIR=Path(tmp)

@@ -8,7 +8,8 @@ feed via GitHub Pages.
 Hacker News (≥ score threshold) · LessWrong (≥ karma threshold) · Marginal Revolution
 (previous calendar day's posts, excluding “assorted links”, with one-sentence summaries) ·
 [Daily Nous](https://dailynous.com/feed/) and [Leiter Reports](https://leiterreports.com/feed/)
-(all posts since the previous digest scrape, each with a one-sentence summary).
+(all posts since the previous digest scrape except Daily Nous’s Mini-Heap link
+roundups, each with a one-sentence summary).
 Each blog catches up independently after a failed fetch. Same-day reruns rebuild
 the whole edition. Without local scrape data the cutoff uses the previous Atom
 build time, then the scheduled 06:30 local time, or 24 hours for a first edition.

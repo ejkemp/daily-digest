@@ -2,6 +2,7 @@
 
 import datetime as dt
 import json
+import re
 from email.utils import parsedate_to_datetime
 from xml.etree import ElementTree
 
@@ -67,6 +68,11 @@ def fetch(config: dict, source: str, since: dt.datetime, until: dt.datetime) -> 
                 raise ValueError("Missing publication timezone")
             reached_cutoff |= published <= since
             if not since < published <= until or entry.link in items:
+                continue
+            # Daily Nous announces additions to its Heap of Links as "Mini-Heap".
+            if source == "dailynous" and re.match(
+                r"^(?:mini[-–—\s]+heap|link[-\s]+heap|heap of links)\b", entry.title, re.I
+            ):
                 continue
             body = entry.get("content", [{}])[0].get("value")
             text = html_to_text(body, limit) if body else fetch_article_text(entry.link, limit, timeout)
