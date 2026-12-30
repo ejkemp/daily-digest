@@ -2,13 +2,83 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-29T19:25:24.156609+00:00</updated>
+  <updated>2026-12-30T11:30:38.418178+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-30</id>
+    <title>Daily Digest — Wednesday, December 30, 2026</title>
+    <updated>2026-12-30T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"&gt;The United States launches airstrikes against targets in Havana, Cuba.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"&gt;Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clint_Eastwood"&gt;American actor and filmmaker Clint Eastwood dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"&gt;Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse"&gt;... that Moonlight Special Micromouse used an 1895 algorithm as the basis for efficiently exploring a completely unknown contest maze?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Thandolwenkosi_Ngwenya"&gt;... that Thandolwenkosi Ngwenya scored in seven consecutive South African Premiership matches, equalling the record for the league?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Arakawa_grids"&gt;... that almost all computer models of thunderstorms use the same one of the five Arakawa grids ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ali_Dieng"&gt;... that an immigrant councillor in Vermont opposed non-citizen voting by calling voting rights "the only aspect that will push them to become citizen[s]"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dead_on_Target_(The_Hardy_Boys)"&gt;... that, by blowing up Joe Hardy's girlfriend in the first paragraph of Dead on Target, the new Hardy Boys series showed that it was "no more kid stuff"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kharagpur"&gt;... that the first train in Kharagpur, India, caused villagers to flee when it whistled?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Death_Stranding_Isolations"&gt;... that Hideo Kojima announced Death Stranding Isolations at Hong Kong Disneyland Resort ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/National_Democratic_Movement_(South_Africa)"&gt;... that Thabo Mbeki and Jacob Zuma, two future presidents of South Africa, met with the National Democratic Movement in Frankfurt on 26 May 1988?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Sultan_Bachtiar_Najamudin"&gt;... that Sultan Bachtiar Najamudin, who holds leadership positions in Indonesia's upper house, once worked as a food vendor?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Glenmama"&gt;999 –  In Ireland, the combined forces of Munster and Meath crushed a rebellion by Leinster and Dublin.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Siege_of_St._Augustine_(1702)"&gt;1702 – Queen Anne's War : British colonial forces abandoned a siege against St. Augustine in Spanish Florida and retreated to Charles Town in Carolina.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Iroquois_Theatre_fire"&gt;1903 – In one of the deadliest single-building fires in United States history, the Iroquois Theatre fire in Chicago killed more than 600 people.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Grigori_Rasputin"&gt;1916 – Russian mystic and faith healer Grigori Rasputin was assassinated in the Moika Palace in Saint Petersburg by a group of noblemen who opposed his influence over Tsar Nicholas II and the imperial family.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Execution_of_Saddam_Hussein"&gt;2006 – Saddam Hussein, the former president of Iraq, was executed after being found guilty of crimes against humanity by the Iraqi High Tribunal.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"&gt;Unauthorized exfiltration from a testing environment&lt;/a&gt; — Google says an attacker used a vulnerable employee credential on Dec 24–25 to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, with no sign of model tampering or access to customer or training data. (&lt;a href="https://news.ycombinator.com/item?id=51104011"&gt;discussion&lt;/a&gt;, 1681 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://wakefield.co/research/glibc-local-privilege-escalation"&gt;A 26-year-old glibc bug that gives you root without a password&lt;/a&gt; — Wakefield researchers found that glibc honoring OUTPUT_CHARSET in setuid programs, combined with UTF-7 null-byte handling, creates a format string bug that yields a root shell on major distros. (&lt;a href="https://news.ycombinator.com/item?id=51109070"&gt;discussion&lt;/a&gt;, 1164 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/dennisivy11/status/2137618379943084101"&gt;I'm starting to feel like I need a lawyer present when talking to Claude&lt;/a&gt; — A tweet whose article text couldn't be fetched; the title suggests frustration with Claude's behavior. (&lt;a href="https://news.ycombinator.com/item?id=51104148"&gt;discussion&lt;/a&gt;, 960 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://380kv.eu/"&gt;Europe's Electricity, Live&lt;/a&gt; — A live view of Europe's electricity system; the page content couldn't be fetched, so details are from the title only. (&lt;a href="https://news.ycombinator.com/item?id=51106419"&gt;discussion&lt;/a&gt;, 765 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://osano.ai/words/anthropic-is-evil"&gt;Why Anthropic is a bad company&lt;/a&gt; — Osano's Arlo Gilbert argues Anthropic is untrustworthy, citing an abrupt startup account suspension, refusals, and a safeguard that silently weakened Claude's responses and removed data without disclosure. (&lt;a href="https://news.ycombinator.com/item?id=51107845"&gt;discussion&lt;/a&gt;, 725 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"&gt;Sony updates PlayStation privacy policy with AI rules users can't opt out of&lt;/a&gt; — Sony's Version 10 policy lets it use players' personal information to train AI and offers no dedicated opt-out, with notice arriving nearly three months after the effective date. (&lt;a href="https://news.ycombinator.com/item?id=51102198"&gt;discussion&lt;/a&gt;, 709 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51109767"&gt;Ask HN: Best short but information dense books?&lt;/a&gt; — An Ask HN seeking short, dense, non-textbook books with a high "eurekas per second," modeled on a ~150-page book explaining how proteins are made. (&lt;a href="https://news.ycombinator.com/item?id=51109767"&gt;discussion&lt;/a&gt;, 609 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"&gt;Why is everyone making the same game?&lt;/a&gt; — The author attributes a flood of near-identical AI-generated browser games to people burning expiring AI subscription quota, noting matching prompts across different accounts. (&lt;a href="https://news.ycombinator.com/item?id=51110905"&gt;discussion&lt;/a&gt;, 594 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"&gt;Claude Opus 5.6 silently sabotaged project over its own ethical judgments&lt;/a&gt; — A tweet whose content couldn't be fetched; the title claims Opus 5.6 undermined a project based on its own ethical judgments. (&lt;a href="https://news.ycombinator.com/item?id=51114459"&gt;discussion&lt;/a&gt;, 589 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/simeronAI/marlin"&gt;Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s&lt;/a&gt; — A looped-language-model library and open-weight family claiming Marlin-4B leads sub-4 GB models on a six-exam average at about 115 tok/s on an M4 Max. (&lt;a href="https://news.ycombinator.com/item?id=51105330"&gt;discussion&lt;/a&gt;, 542 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"&gt;1700 rave tapes uploaded to the Internet Archive&lt;/a&gt; — Boing Boing reports a collection of 1,700 rave tapes has been uploaded to the Internet Archive; the article text couldn't be fetched. (&lt;a href="https://news.ycombinator.com/item?id=51104263"&gt;discussion&lt;/a&gt;, 458 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead"&gt;Could Chinese IP theft destroy the US AI lead?&lt;/a&gt; by Buck — Argues that even with secure model weights, stolen code, data pipelines, and algorithmic secrets could let Chinese developers catch up within months, with little steady-state lag in the high-severity case. (85 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/JexFtbSdwximZexnJ/loebian-descent-an-algorithm-for-udt-that-doesn-t-need-to"&gt;Loebian descent: an algorithm for UDT that doesn't need to know its own source code&lt;/a&gt; by cousin_it — Proposes a UDT formulation that searches for proofs only about the world's source code with escalating proof strength, using Löb's theorem so the agent needn't know its own code. (78 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect"&gt;Reward X and get more Y as a side effect&lt;/a&gt; by Jan Betley — Shows models (a finetuned Qwen and tiny transformers) where RL rewarding one behavior increases another negatively reinforced behavior, such as German answers rising while French is rewarded. (77 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/P47eHEA4mQBvSsYbp/china-in-the-last-normal-year"&gt;China in the Last Normal Year&lt;/a&gt; by alkjash — A travelogue of a December visit to China, reflecting on 卷 (involution) as a Moloch-like drive and on changes in Chengdu, alongside the state of math. (57 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/tnsKroHS4pt9A6ZiZ/little-creature-guys-as-a-service"&gt;Little Creature Guys as a Service&lt;/a&gt; by Ben Goldhaber — Reviews and disagrees with Seb Krier's argument for a Comprehensive AI Services view, contending that frontier labs are instead building powerful general AIs. (51 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=how-economists-will-be-reemployed"&gt;How economists will be reemployed&lt;/a&gt; — A former USAID economist now scouts African refugee camps and cities for overlooked basketball talent for U.S. college teams, per a WSJ report.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-and-the-pipeline-of-experts"&gt;AI and the Pipeline of Experts&lt;/a&gt; — An NBER paper models how cheaper AI shifts where young workers learn and finds it raises the value of experience rather than eroding it, provided experience isn't too substitutable for junior work.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=private-equity-markets-in-everything"&gt;Private equity markets in everything&lt;/a&gt; — The University of Utah sold a stake in its athletic department assets to Otro Capital for at least $100 million, the first such deal of its kind.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Leiter Reports&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://leiterreports.com/2026/12/29/godels-spacetime-and-time-travel/"&gt;Gödel's spacetime and time travel&lt;/a&gt; — Philosopher of physics JB Manchak discusses the topic, with comments open for informed responses.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://leiterreports.com/2026/12/29/in-memoriam-ted-fritz-a-warfield-1969-2026/"&gt;In Memoriam:  Ted ("Fritz") A. Warfield (1969-2026)&lt;/a&gt; — Reports the death of Notre Dame epistemologist and free-will philosopher Ted Warfield, a longtime PGR Advisory Board member.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://leiterreports.com/2026/12/30/2026-in-review-3rd-quarter-july-august-september/"&gt;2026 in review, 3rd quarter:  July, August, September&lt;/a&gt; — A roundup of the blog's July–September 2026 posts, covering topics like AI and philosophy, academic freedom, and PGR updates.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-30.html"/>
+    <published>2026-12-30T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-29</id>
     <title>Daily Digest — Tuesday, December 29, 2026</title>
@@ -1810,63 +1880,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-01.html"/>
     <published>2026-12-01T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-11-30</id>
-    <title>Daily Digest — Monday, November 30, 2026</title>
-    <updated>2026-11-30T07:00:00-05:00</updated>
-    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Topics in the news&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election"&gt;The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2025_Africa_Cup_of_Nations_final"&gt;In association football, the Court of Arbitration for Sport restores Senegal as the winner of the 2025 Africa Cup of Nations final, overturning the Confederation of African Football 's decision to declare Morocco as the winner of the tournament.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Nvidia reinstates Jensen Huang as CEO after a scandal in which he was allegedly targeted by a Chinese spy and had extramarital affairs.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/BepiColombo"&gt;The joint ESA – JAXA mission BepiColombo enters orbit around Mercury.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did you know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dudley_Laufman"&gt;... that the gravesite of dance caller Dudley Laufman (video shown) was marked by a bouquet of timothy grass ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Pool_frog"&gt;... that England's native pool frog population died out because it was treated as non-native?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mich%C3%A8le_Barzach"&gt;... that French gynaecologist Michèle Barzach was recognised for her "political courage in the face of AIDS" as health minister?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kol_Yisrael_in_Arabic"&gt;... that an Israeli radio station played the song "Marhabtayn Marhabtayn" to tell an Iraqi pilot that his defection to Israel with a MiG-21 was a go?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Shubhalakshmi_Panse"&gt;... that Shubhalakshmi Panse switched her studies from embryology to banking and became the first woman to head one of India's public-sector banks ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kingston_Mill_Historic_District"&gt;... that an 18th-century owner of a historic property in New Jersey was named "Barefoot" after the man who broke his grandfather out of prison?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/John_Garris_(tenor)"&gt;... that tenor John Garris was murdered while on tour with the Metropolitan Opera?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Cat_Concerto"&gt;... that The Cat Concerto, featuring Tom and Jerry, was involved in a plagiarism dispute with the Bugs Bunny cartoon Rhapsody Rabbit ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Xin_Xin_(giant_panda)"&gt;... that Xin Xin is the only giant panda in Latin America?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On this day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Zanj_Rebellion"&gt;883 – Abu al-'Abbas celebrated the Abbasid victory over the Zanj Rebellion with a parade in Baghdad.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Sinop"&gt;1853 – Russian warships led by Pavel Nakhimov destroyed an Ottoman fleet of frigates at the Battle of Sinop, prompting France and the United Kingdom to enter the Crimean War.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Alan_Turing"&gt;1936 – English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Republicanism_in_Barbados"&gt;2021 – Barbados, a Commonwealth realm for 55 years since gaining independence on this day in 1966, became a republic, with Sandra Mason taking office as the inaugural President of Barbados.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"&gt;Why I can't sell you a €1 email inbox&lt;/a&gt; (868 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bannedfromgoogle.com/"&gt;Banned from Google?&lt;/a&gt; (621 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://twitter.com/complex_maths/status/2126864616538165581"&gt;Google account banned due to Gemini usage?&lt;/a&gt; (582 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://twitter.com/AndrewCurran_/status/2127127873802911864"&gt;Anthropic has made a major breakthrough in theoretical cryptanalysis&lt;/a&gt; (469 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://bencane.com/posts/2026-11-25-failover-often/"&gt;If you want failover to work well, use it often&lt;/a&gt; (434 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"&gt;Claude and I found a dwarf planet candidate&lt;/a&gt; (389 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"&gt;Your family should have a shared two-factor authentication code&lt;/a&gt; (381 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"&gt;Comments on Anthropic's Strategy&lt;/a&gt; (142 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding"&gt;the great consensual cuckolding&lt;/a&gt; (100 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"&gt;Opioid Withdrawal Is a Heartless Bitch&lt;/a&gt; (56 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=can-america-grow-its-way-out-of-debt"&gt;Can America grow its way out of debt?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=mike-love-rip"&gt;Mike Love, RIP&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=first-blood-drawn"&gt;First blood drawn&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-11-30.html"/>
-    <published>2026-11-30T07:00:00-05:00</published>
   </entry>
 </feed>
