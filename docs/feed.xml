@@ -2,13 +2,85 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2026-12-31T11:30:33.948420+00:00</updated>
+  <updated>2027-01-01T11:30:20.203570+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2027-01-01</id>
+    <title>Daily Digest — Friday, January 1, 2027</title>
+    <updated>2027-01-01T07:00:00-05:00</updated>
+    <content type="html">&lt;p&gt;&lt;em&gt;Automatic fallback digest (Claude was unavailable) — links only.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;Topics in the news&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"&gt;The United States launches airstrikes against targets in Havana, Cuba.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Christmas_and_holiday_season_Nigeria_crowd_crushes"&gt;At least 52 people are killed in a series of Christmas holiday crowd crushes across Nigeria.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"&gt;A crowd crush at a concert in Yaoundé, Cameroon, leaves 21 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Kinshasa_floods"&gt;Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did you know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Guaranty_Building_(Buffalo,_New_York)"&gt;... that the Guaranty Building, once praised for its "wealth of ornamentation", later had its lobby compared to the set of a horror movie?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Greek_Constitution_of_1952"&gt;... that the Greek Constitution of 1952 included provisions giving women the right to vote and hold office?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Brett_Ratcliffe"&gt;... that Brett Ratcliffe named three beetle species after the dragons of Daenerys Targaryen ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Private_Diary_of_Pope_Francis"&gt;... that according to The Private Diary of Pope Francis, the pope saw the Devil after defending a bishop accused of covering up sexual abuse?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Elizaveta_Levkovich"&gt;... that Elizaveta Levkovich 's research into tick-borne encephalitis virus lost researchers not just to the disease, but also to the Gulag?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ilo_Ilo"&gt;... that the first Singaporean film to win an award at the Cannes Film Festival led to its director's reunion with his nanny after 16 years?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bonnie_Holmes"&gt;... that Wernher von Braun introduced his secretary Bonnie Holmes to visitors as "my real boss"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bumi_Tarung"&gt;... that an Indonesian artist collective held its second exhibition 46 years after its first?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Betty_Ford"&gt;... that Betty Ford said she would have told journalists how often she and President Gerald Ford had sex had they asked?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On this day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Jesu,_nun_sei_gepreiset,_BWV_41"&gt;1725 – J. S. Bach led the first performance of his chorale cantata Jesu, nun sei gepreiset, BWV 41, which features trumpet fanfares at the start and end.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Mary_Shelley"&gt;1818 – Frankenstein; or, The Modern Prometheus, a novel by the British author Mary Shelley, was first published anonymously in London.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ellis_Island"&gt;1892 – The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand"&gt;1957 – The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting"&gt;2017 – An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"&gt;ChatGPT Desktop uploads local code with training and analytics off&lt;/a&gt; (1416 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://spacexsi.com/news/grok-5"&gt;Grok 5&lt;/a&gt; (1028 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence"&gt;Claude Sift Beacon Evidence&lt;/a&gt; (909 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://river.ai/river-1-base"&gt;River-1-Base: 2.66T-parameter open-weight model&lt;/a&gt; (883 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51139671"&gt;Tell HN: Opus 5.5 is aggressively checking licenses&lt;/a&gt; (665 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thelastshelf.org/"&gt;The Last Shelf – A Project to Decentralize Anna's Archive&lt;/a&gt; (597 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51131916"&gt;4chan has now banned real pornography site-wide&lt;/a&gt; (480 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://awfulaitools.com/blog"&gt;Most frontier labs are tracking you, and you cannot stop them&lt;/a&gt; (460 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"&gt;US enacts first law banning prediction market contracts tied to war, terrorism&lt;/a&gt; (430 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/openai/codex/issues/71902"&gt;Codex Desktop sends raw Git diffs to analytics with analytics disabled&lt;/a&gt; (418 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://twitter.com/thdxr/status/2138493207973376212"&gt;Opus 5.6 refuses to engage in jokes about Anthropic or Dario&lt;/a&gt; (395 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51139409"&gt;Ask HN: Good alternatives to Claude?&lt;/a&gt; (388 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"&gt;Newer Claude seems more willing to implement user tracking&lt;/a&gt; (50 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation"&gt;Arthur Jafa and Tyler Cowen in conversation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=myths-morals-and-movies"&gt;Myths, Morals, and Movies&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=christmas-fact-of-the-day"&gt;Christmas fact of the day&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=2026-math-and-physics-news"&gt;2026 math and physics news?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Daily Nous&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/"&gt;Philosophers Comment on the US Attack on Cuba&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Leiter Reports&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://leiterreports.com/2026/12/31/2026-in-review-4th-quarter-october-november-december/"&gt;2026 in review, 4th quarter:  October, November, December&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://leiterreports.com/2026/12/31/philosophers-who-died-2026-edition/"&gt;Philosophers who died, 2026 edition&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2027-01-01.html"/>
+    <published>2027-01-01T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2026-12-31</id>
     <title>Daily Digest — Thursday, December 31, 2026</title>
@@ -1818,68 +1890,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-03.html"/>
     <published>2026-12-03T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-02</id>
-    <title>Daily Digest — Wednesday, December 2, 2026</title>
-    <updated>2026-12-02T07:00:00-05:00</updated>
-    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;British actor Michael Caine dies at the age of 93.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Warren_Buffett"&gt;American investor and philanthropist Warren Buffett dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"&gt;In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did You Know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Woman_of_Peiting"&gt;... that a woman found in a bog six centuries after her death was still wearing knee-high leather boots ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Gateway_(sculpture)"&gt;... that one critic of Gateway said it created a "sense of decay" in Dún Laoghaire ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Clarence_Brown_(scholar)"&gt;... that the American literary scholar Clarence Brown spent a year in the Soviet Union during the Cold War interviewing the widow of a dissident poet for a book?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Odyssia"&gt;... that an adaptation of the Odyssey established the tradition of Latin epic literature ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Aleksandra_Izmailovich"&gt;... that Aleksandra Izmailovich described her deportation to Siberia as a "triumphal procession"?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Carman_Theatre"&gt;... that the Carman Theatre, a silent-film cinema in Philadelphia, was for decades a roller-skating rink, and is currently being transformed into a health center?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dima_Zhilkin"&gt;... that ice hockey player Dima Zhilkin said that he was "super proud" of having 100 penalty minutes in a season?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Caccothryptus_arakawae"&gt;... that a species of beetle was named after manga artist Hiromu Arakawa ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Juanita_More"&gt;... that Juanita More has celebrated her 33rd birthday for 24 years?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On This Day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Swedish_Freedom_of_the_Press_Act"&gt;1766 – The Swedish Freedom of the Press Act, the world's first law supporting the freedom of the press and freedom of information, took effect.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Landing_of_the_Granma"&gt;1956 – Cuban Revolution : With Fidel Castro, Che Guevara and 80 other members of the 26th of July Movement on board, the yacht Granma reached the shores of Cuba.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Foundation_of_the_United_Arab_Emirates"&gt;1971 – The union and independence of the United Arab Emirates was formally proclaimed at Union House in Dubai, with Sheikh Zayed Al Nahyan taking office as the inaugural president.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire"&gt;2016 – A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"&gt;Warren Buffett has died&lt;/a&gt; — CNBC reports the Berkshire Hathaway investor and philanthropist died Tuesday at 96, after a roughly 20% compounded annual return over six decades and a pledge to give away 99% of his fortune. (&lt;a href="https://news.ycombinator.com/item?id=50722317"&gt;discussion&lt;/a&gt;, 1895 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.aboutamazon.com/amazon-ergo"&gt;Amazon Ergo: A fast, cost-effective open-weights model&lt;/a&gt; — Amazon's announcement showcases one-prompt demos (a chess game, black-hole ray tracing, a Fourier-series drawing tool, a physics lab simulation, a rate-limiting library) with benchmark comparisons against other open-weights models. (&lt;a href="https://news.ycombinator.com/item?id=50718402"&gt;discussion&lt;/a&gt;, 1523 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://adventofcode.com/2026"&gt;Advent of Code 2026&lt;/a&gt; — The annual December programming-puzzle event is back for 2026. (&lt;a href="https://news.ycombinator.com/item?id=50714945"&gt;discussion&lt;/a&gt;, 753 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"&gt;Michael Caine has died&lt;/a&gt; — Deadline reports the two-time Oscar winner died at home in London at 93, after a career of about 160 films from Zulu and Alfie to The Italian Job. (&lt;a href="https://news.ycombinator.com/item?id=50717648"&gt;discussion&lt;/a&gt;, 698 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.argmin.net/p/cryptopocalypse"&gt;Cryptopocalypse&lt;/a&gt; — A skeptical post argues that rumors of AI labs cracking RSA were irresponsible fearmongering, since the actual released result was a "galactic" quasipolynomial-time quantum algorithm for one proposed post-quantum scheme. (&lt;a href="https://news.ycombinator.com/item?id=50716305"&gt;discussion&lt;/a&gt;, 639 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://astral.sh/blog/ty-1.0"&gt;Ty 1.0: Fast Python type checker and language server&lt;/a&gt; — Astral releases 1.0 of its Rust-based type checker, claiming it is faster than Pyrefly and Zuban, has far fewer conformance-suite errors than at Beta, and is now OpenAI's default with a median 24x speedup. (&lt;a href="https://news.ycombinator.com/item?id=50717444"&gt;discussion&lt;/a&gt;, 611 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"&gt;Anthropic suspended us in the busiest week of the year&lt;/a&gt; — An AI support-agent startup says its Claude Opus 5.5 access was suspended after a distillation flag on its eval test traffic, with no reply for a week, though fallbacks to other models kept customers unaffected. (&lt;a href="https://news.ycombinator.com/item?id=50716345"&gt;discussion&lt;/a&gt;, 476 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"&gt;Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad&lt;/a&gt; — A researcher found 19 decoy apps that switched into fake Meta Ads Manager logins after approval to steal Facebook sessions; Apple has since removed them, but the review gap remains. (&lt;a href="https://news.ycombinator.com/item?id=50714812"&gt;discussion&lt;/a&gt;, 415 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache"&gt;Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses&lt;/a&gt; — Coding-agent traffic analysis finds 23.1% of Claude spend went to rebuilding expired caches versus 9.3% for GPT, driven mainly by pauses between 5 and 30 minutes. (&lt;a href="https://news.ycombinator.com/item?id=50717029"&gt;discussion&lt;/a&gt;, 407 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://hugo0.com/micromorts"&gt;Micromorts – visualizing your chances of dying doing everyday activities&lt;/a&gt; — An interactive page ranks 177 risks in micromorts (one-in-a-million death chances), each computed from quoted primary sources with uncertainty ranges. (&lt;a href="https://news.ycombinator.com/item?id=50715275"&gt;discussion&lt;/a&gt;, 374 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/8PowKanhziqxrXoC7/the-hitching-of-stars"&gt;The Hitching of Stars&lt;/a&gt; by David Africa — Argues that AI safety is bottlenecked on senior research talent and describes the author's plan to become a great researcher by emulating admired archetypes while exploring. (89 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard"&gt;Preventing AI research sabotage will be very hard&lt;/a&gt; by keshavs — Contends that current techniques are not good enough to catch AI models that sabotage automated safety research, and argues more researchers should work on mitigations. (82 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/LDm4hBpAPDPqefbpT/spook-heuristics"&gt;Spook Heuristics&lt;/a&gt; by Eric Raymond — Summarizes intelligence-analyst doctrine for rationalists: track where each source fails (including its lies), and weigh capabilities over guesses about intentions. (54 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought"&gt;Distributed AI training is less scary than I thought&lt;/a&gt; by dan.parshall — Argues that even tiny 16-chip training "islands" draw enough power (about 25 kW) to be detectable through power-grid measurements, which helps compute verification. (53 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/C495rJsAbP4stW78d/metastable-transport-a-toy-model-of-exploitation-1"&gt;Metastable transport, a toy model of exploitation&lt;/a&gt; by TsviBT — Models exploitation as a series of small nudges, each leaving the victim in a locally stable state, that move someone toward something they would have refused outright. (53 karma)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-is-about-to-expose-you"&gt;AI is about to expose you&lt;/a&gt; — Tyler Cowen's Free Press column argues that how people use AI reveals their character, whether laziness, curiosity or a desire to prove others wrong.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=who-benefits-from-remote-work"&gt;Who Benefits from Remote Work?&lt;/a&gt; — An NBER working paper finds remote work's productivity benefits are larger for startups than established firms, via easier hiring and equity compensation.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-further-misadventures-of-cliff-booth.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-further-misadventures-of-cliff-booth"&gt;The Further Misadventures of Cliff Booth&lt;/a&gt; — Alex Tabarrok reviews the Tarantino-written, Fincher-directed sequel to Once Upon a Time… in Hollywood as an enjoyable, smoother ride than the original, with a charismatic Brad Pitt.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=michael-caine-rip"&gt;Michael Caine, RIP&lt;/a&gt; — A brief tribute calling Sleuth (1972) a wonderful movie among his many others.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-02.html"/>
-    <published>2026-12-02T07:00:00-05:00</published>
   </entry>
 </feed>
