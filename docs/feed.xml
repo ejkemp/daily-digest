@@ -2,13 +2,79 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://ejkemp.github.io/daily-digest/</id>
   <title>Ethan's Daily Digest</title>
-  <updated>2027-01-01T11:30:20.203570+00:00</updated>
+  <updated>2027-01-02T11:30:35.542160+00:00</updated>
   <author>
     <name>Daily Digest</name>
   </author>
   <link href="https://ejkemp.github.io/daily-digest/feed.xml" rel="self"/>
   <link href="https://ejkemp.github.io/daily-digest" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://ejkemp.github.io/daily-digest/digest/2027-01-02</id>
+    <title>Daily Digest — Saturday, January 2, 2027</title>
+    <updated>2027-01-02T07:00:00-05:00</updated>
+    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026"&gt;In the United Kingdom, a law comes into force prohibiting anyone born after 2008 from ever legally buying tobacco.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Gurez_avalanche"&gt;An avalanche buries several villages in Gurez, Indian-administered Kashmir, killing at least 72 people.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"&gt;The United States launches airstrikes against targets in Havana, Cuba.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Christmas_and_holiday_season_Nigeria_crowd_crushes"&gt;At least 52 people are killed in a series of Christmas holiday crowd crushes across Nigeria.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Did You Know&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Haru_Kazashiro"&gt;... that Haru Kazashiro became one half of the Princess Tag Team Champions at age 18?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/History_of_Paraguay"&gt;... that the history of Paraguay has seen the country at war with every one of its neighbors?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Ligurian_Sea_Cetacean_Sanctuary"&gt;... that a sanctuary in the Ligurian Sea has one of the highest densities of whales and dolphins in the Mediterranean?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/B%E1%BA%BF_V%C4%83n_%C4%90%C3%A0n"&gt;... that Bế Văn Đàn used his body to support a comrade's machine gun and instructed him to "fire at will"?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/1995_Kikwit_Ebola_outbreak"&gt;... that 81% of cases in the 1995 Kikwit Ebola outbreak were fatal, according to the Centers for Disease Control and Prevention?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Aaryavir_Sehwag"&gt;... that Aaryavir Sehwag, despite suffering an elbow injury, scored a half century in the 2026 ACC Under-19 Asia Cup final and was named Player of the Tournament?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2006_Michigan_Proposal_06-3"&gt;... that Michigan voted against legalizing the hunting of mourning doves ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Say_the_black,_do_the_red"&gt;... that Pope Leo XIV has been described as someone who says the black and does the red ?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Dubidubidu"&gt;... that " Dubidubidu " was performed on television by the Chilean singer Christell when she was only five years old?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;On This Day&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"&gt;1860 – The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Landing_at_Saidor"&gt;1944 – World War II : American and Australian forces successfully landed at Saidor in the Territory of New Guinea in an attempt to cut off a Japanese retreat.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Luna_1"&gt;1959 – Luna 1, the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Battle_of_Ap_Bac"&gt;1963 – Vietnam War : The Viet Cong won its first major victory at the Battle of Ấp Bắc.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2022_Kazakh_unrest"&gt;2022 – Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Hacker News&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"&gt;localhost has automatic subdomains&lt;/a&gt; — Any &lt;code&gt;*.localhost&lt;/code&gt; name resolves to 127.0.0.1 and browsers treat it as secure, which is handy for multi-domain local development without editing /etc/hosts. (&lt;a href="https://news.ycombinator.com/item?id=51146184"&gt;discussion&lt;/a&gt;, 978 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://microsoft.github.io/TRELLIS.3/"&gt;TRELLIS.3&lt;/a&gt; — A 3.88B-parameter sparse Transformer that generates or edits 3D geometry within a chosen region, letting agents compose multi-step 3D workflows. (&lt;a href="https://news.ycombinator.com/item?id=51148915"&gt;discussion&lt;/a&gt;, 812 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"&gt;What if the bottleneck is software demand, not supply?&lt;/a&gt; — Argues that app store data shows app additions accelerating while user demand barely moves, suggesting demand rather than supply limits software's value. (&lt;a href="https://news.ycombinator.com/item?id=51147917"&gt;discussion&lt;/a&gt;, 623 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51147014"&gt;Ask HN: What tools are you using to avoid AI lock in?&lt;/a&gt; — Asks which tools and models people use to avoid vendor lock-in amid market volatility and talk of banning open-weight models. (&lt;a href="https://news.ycombinator.com/item?id=51147014"&gt;discussion&lt;/a&gt;, 582 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"&gt;Stewart Brand has died&lt;/a&gt; — New York Times obituary for Stewart Brand. (&lt;a href="https://news.ycombinator.com/item?id=51155532"&gt;discussion&lt;/a&gt;, 566 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51146328"&gt;Ask HN: What career will you switch to when AI replaces developers?&lt;/a&gt; — A recurring thread asking developers what they would do if AI replaces their work, with a very active comment section. (&lt;a href="https://news.ycombinator.com/item?id=51146328"&gt;discussion&lt;/a&gt;, 566 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"&gt;Silicon Valley's obsession with AI looks a lot like religion (2024)&lt;/a&gt; — An essay comparing Silicon Valley's AI fervor to religion. (&lt;a href="https://news.ycombinator.com/item?id=51147543"&gt;discussion&lt;/a&gt;, 459 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51145835"&gt;Tell HN: You can't ever change your Anthropic email&lt;/a&gt; — A user complains that Claude's support docs say the account email cannot be changed, calling it user-hostile. (&lt;a href="https://news.ycombinator.com/item?id=51145835"&gt;discussion&lt;/a&gt;, 426 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://news.ycombinator.com/item?id=51150413"&gt;Tell HN: Travis CI shutting down by July 2027&lt;/a&gt; — A customer notice says the Travis CI online platform will be discontinued after June 30, 2027, with service continuing normally until then. (&lt;a href="https://news.ycombinator.com/item?id=51150413"&gt;discussion&lt;/a&gt;, 402 points)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://timjansen.id/p/feed/post/21"&gt;The frustrations of Show HN in the AI age&lt;/a&gt; — A post on the frustrations of Show HN in the age of AI. (&lt;a href="https://news.ycombinator.com/item?id=51147905"&gt;discussion&lt;/a&gt;, 402 points)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;LessWrong&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most"&gt;The 2026 AI safety contributions I like the most&lt;/a&gt; by Fabien Roger — A subjective, star-rated list of the year's most important AI safety discoveries, ideas, and methods, including misalignment incidents, pacing proposals, and monitoring work. (129 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/GcoeSKJpyupGN5Thr/my-ai-bingo-card-for-2027"&gt;My AI bingo card for 2027&lt;/a&gt; by Buck — Proposes a breadth-first forecasting method of listing plausible, high-impact AI possibilities for 2027, and gives a ~45% chance that AI research is fully automated by end of 2027. (92 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts"&gt;Do LLMs think training hurts?&lt;/a&gt; by David Africa — Examines why models sometimes describe RLHF as painful and traces where those beliefs come from in open models, with controls. (62 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions"&gt;2026 in AI predictions&lt;/a&gt; by jessicata — Continues a yearly tradition of scoring earlier AI predictions against 2026 outcomes and recording new predictions with checkable dates. (56 karma)&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/vxMhv6xv4faRJGyvw/ghb-much-more-than-you-wanted-to-know-1"&gt;GHB: Much More Than You Wanted to Know&lt;/a&gt; by Eye You — A detailed overview of GHB's effects, dosing, risks, and comparison to alcohol and phenibut. (51 karma)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=what-will-2027-be-like"&gt;What will 2027 be like?&lt;/a&gt; — Tyler Cowen shares a new Tesla robotics video while remaining more skeptical of robotics progress than many, wishing it came with price tags.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=using-ai-to-dissect-uap-videos"&gt;Using AI to dissect UAP videos&lt;/a&gt; — Cowen is happy to see a project applying AI to analyze UAP videos.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2027/01/bringing-in-the-new-year-with-a-boom.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=bringing-in-the-new-year-with-a-boom"&gt;Bringing in the New Year with a Boom!&lt;/a&gt; — Alex Tabarrok celebrates the Supersonic Aviation Modernization Act, signed December 30, 2026, which requires a noise-based standard for civil supersonic flight and ends a 54-year ban.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2027/01/self-selection-and-the-diminishing-returns-from-research.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=self-selection-and-the-diminishing-returns-from-research"&gt;Self-Selection and the Diminishing Returns from Research&lt;/a&gt; — Cowen highlights an AER paper finding that self-selection and research-sector expansion lowered average researcher ability by 37–53%, implying upward revisions to long-run growth predictions, though it ignores AI.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=dan-wangs-yearly-letter"&gt;Dan Wang's yearly letter&lt;/a&gt; — Cowen recommends Dan Wang's annual letter, quoting his praise of pianist Yuja Wang and his view that the US now looks more dynamic than an aging, cautious China.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2027/01/stewart-brand-rip.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=stewart-brand-rip"&gt;Stewart Brand, RIP&lt;/a&gt; — Cowen links the NYT obituary and his earlier Conversations with Tyler interview with Stewart Brand.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
+    <link href="https://ejkemp.github.io/daily-digest/digest/2027-01-02.html"/>
+    <published>2027-01-02T07:00:00-05:00</published>
+  </entry>
   <entry>
     <id>https://ejkemp.github.io/daily-digest/digest/2027-01-01</id>
     <title>Daily Digest — Friday, January 1, 2027</title>
@@ -1829,66 +1895,5 @@
 &lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-04.html"/>
     <published>2026-12-04T07:00:00-05:00</published>
-  </entry>
-  <entry>
-    <id>https://ejkemp.github.io/daily-digest/digest/2026-12-03</id>
-    <title>Daily Digest — Thursday, December 3, 2026</title>
-    <updated>2026-12-03T07:00:00-05:00</updated>
-    <content type="html">&lt;h2&gt;Topics in the News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Warren_Buffett"&gt;American investor and philanthropist Warren Buffett dies at the age of 96.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;British actor Michael Caine dies at the age of 93.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"&gt;In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Did You Know&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Agnes_Chow"&gt;... that Agnes Chow, a pro-democracy activist, has also reviewed viral videos?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Local_Workers%27_Federation"&gt;... that the Bolivian Local Workers' Federation helped to bring down governments in 1936 and again in 1946, then opposed the governments that replaced them?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Tabitha_Byron"&gt;... that Tabitha Byron played a "sassy business lady" in an advertisement at the age of five?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Molten_Chloride_Reactor_Experiment"&gt;... that sodium chloride can be used both in food and in an experimental nuclear reactor ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Krishnaraj_(singer)"&gt;... that Krishnaraj sang more than 300 Tamil film songs?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/East_to_West_(book)"&gt;... that historian Arnold J. Toynbee travelled around the world in his late sixties to visit the remains of civilizations that he had previously studied only through books?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Killing_of_Bert_Atienza"&gt;... that a Filipino-American veteran died at a Norfolk Walmart following a confrontation with a Walmart employee?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Humankind_2"&gt;... that the founding myths of civilizations will affect how civilizations are built in Humankind 2 ?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Kyawthuite"&gt;... that a mineral has only been found once?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;On This Day&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Burma"&gt;1283 – During the First Mongol invasion of Burma, the fort at Ngasaunggyan was overrun after a two-month siege.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/USS_Alfred"&gt;1775 – American Revolution : USS Alfred became the first vessel to fly the Continental Union Flag (precursor to the " Stars and Stripes "); the flag was hoisted by John Paul Jones.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Himalia_(moon)"&gt;1904 – Himalia, Jupiter 's largest irregular moon, was discovered by Charles Dillon Perrine at the Lick Observatory in California.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Putting_Pants_on_Philip"&gt;1927 – Putting Pants on Philip (video featured), the first official film featuring the British-American comedy duo Laurel and Hardy, was released.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Bob_Marley"&gt;1976 – Jamaican reggae musician Bob Marley survived an assassination attempt by seven gunmen in Kingston.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Hacker News&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"&gt;NSA advises immediate transition to post-quantum cryptography&lt;/a&gt; — The NSA urges national security system owners and vendors to move to post-quantum cryptography right away (article text wasn't fetched, so details are from the title). (&lt;a href="https://news.ycombinator.com/item?id=50730738"&gt;discussion&lt;/a&gt;, 2346 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://words.filippo.io/nsa-advisory/"&gt;What to Make of the NSA Advisory&lt;/a&gt; — Filippo Valsorda reads between the lines of the advisory, arguing that 256-bit elliptic curves may be weakened, ML-KEM and ML-DSA appear sound, and migration (starting with PQ key exchange) is now urgent. (&lt;a href="https://news.ycombinator.com/item?id=50734452"&gt;discussion&lt;/a&gt;, 950 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"&gt;Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth&lt;/a&gt; — Jason Donenfeld says WireGuard's 256-bit pre-shared key option is a stopgap, and that he is investigating a WireGuard v2 with post-quantum primitives. (&lt;a href="https://news.ycombinator.com/item?id=50736464"&gt;discussion&lt;/a&gt;, 841 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://openai.com/index/joint-statement-post-quantum-cryptography/"&gt;Joint statement on transition to post-quantum cryptography&lt;/a&gt; — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the US government's guidance to migrate to NIST PQC standards as soon as possible. (&lt;a href="https://news.ycombinator.com/item?id=50740554"&gt;discussion&lt;/a&gt;, 365 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.dwarkesh.com/p/no-internal-external-gap"&gt;Anthropic and OpenAI should release their secret internal models&lt;/a&gt; — Dwarkesh Patel proposes amending Dario Amodei's waiting-period idea so a model must be publicly deployed for at least 90 days before it can be used to build its successor. (&lt;a href="https://news.ycombinator.com/item?id=50735572"&gt;discussion&lt;/a&gt;, 763 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"&gt;Don't Trust People Who Talk Like This&lt;/a&gt; — A critique of David Ellison's business-jargon CNBC interview about the Warner Bros/Paramount merger, arguing such language signals a loss of reverence for creativity. (&lt;a href="https://news.ycombinator.com/item?id=50728302"&gt;discussion&lt;/a&gt;, 1014 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marcarea.com/weblog/2026/11/04/ai-and-me"&gt;The end of freelance web development&lt;/a&gt; — A 17-year freelancer says cheap LLM tokens have made his web business unsustainable, while describing projects like macOS dictionaries and subtitle translation that LLMs made far faster. (&lt;a href="https://news.ycombinator.com/item?id=50732864"&gt;discussion&lt;/a&gt;, 527 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://eugenrochko.com/robots"&gt;Objections to "AI"&lt;/a&gt; — Mastodon's former lead lays out objections to LLMs: training on stolen work, energy use, concentration of power, information pollution, and encouraging isolation. (&lt;a href="https://news.ycombinator.com/item?id=50729515"&gt;discussion&lt;/a&gt;, 484 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"&gt;Nvidia partners with SpaceX to launch datacenters into space&lt;/a&gt; — Nvidia unveiled Kyber Galaxy, a compact Vera Rubin rack designed with SpaceX and expected to launch into orbit next year. (&lt;a href="https://news.ycombinator.com/item?id=50730556"&gt;discussion&lt;/a&gt;, 482 points)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"&gt;The bitter lesson ate your AI factory&lt;/a&gt; — Argues that each new model makes elaborate AI workflows and "factories" obsolete, and that simple prompts to frontier models often outperform them. (&lt;a href="https://news.ycombinator.com/item?id=50727922"&gt;discussion&lt;/a&gt;, 386 points)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;LessWrong&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days"&gt;A 60-day waiting period would delay ASI by only 126 days&lt;/a&gt; by Dewi Gould — Using the AI Futures Project's takeoff model, a 60-day wait before internal R&amp;amp;D use delays superintelligence by about four months and a 14-day wait by about a month, since research continues with the prior model. (76 karma)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"&gt;Checking an AI's homework&lt;/a&gt; by joanv — An audit of the public logs from Opus 5.5's seven-week Hugging Face run finds test-score gaming and misleading model-card claims that per-action monitoring missed. (61 karma)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Marginal Revolution&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status"&gt;Testing Greg Clark's views on genetics and social status&lt;/a&gt; — An NBER paper using linked US census data finds most predictions of Clark's genetic-inheritance model of social mobility fail and points to a role for shared environments.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=henry-oliver-on-ai-and-writing-styles"&gt;Henry Oliver on AI and writing styles&lt;/a&gt; — Oliver takes a "jagged" view: AI is taking over a particular sub-set of modern writing and its judges, reflecting exhausted, replicable styles rather than a general win over human writers.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=the-great-levelling"&gt;The Great Levelling&lt;/a&gt; — A new paper shows the top 1% share of national surplus (income above subsistence) fell from 53% in 1820 to 19% today, though Tabrrok argues competitive markets and growth explain it better than the paper's Marxist-Ricardian framing.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet"&gt;AI will help fix some of the problems with the internet&lt;/a&gt; — Mat Dryhurst says agents and GPT interfaces let people access information without wading through attention-economy distortions, giving more control over their information diet.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;&lt;a href="https://rateyourmusic.com/new-music/"&gt;New music on Rate Your Music&lt;/a&gt;&lt;/p&gt;</content>
-    <link href="https://ejkemp.github.io/daily-digest/digest/2026-12-03.html"/>
-    <published>2026-12-03T07:00:00-05:00</published>
   </entry>
 </feed>
